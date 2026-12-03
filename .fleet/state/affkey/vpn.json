@@ -3,7 +3,7 @@
   "label": "VPN",
   "domain": "vpn.adbles.com",
   "repo": "playskang-svg/vpn",
-  "updatedAt": "2026-12-02T15:18:44.302Z",
+  "updatedAt": "2026-12-03T19:57:32.470Z",
   "updatedBy": "actions",
   "networks": [
     "NordVPN",
@@ -18,13 +18,6 @@
   },
   "needs": [],
   "history": [
-    {
-      "at": "2026-11-03T01:14:01.571Z",
-      "by": "actions",
-      "open": 0,
-      "new": 0,
-      "resolved": 0
-    },
     {
       "at": "2026-11-03T23:40:31.151Z",
       "by": "actions",
@@ -223,6 +216,13 @@
     },
     {
       "at": "2026-12-02T15:18:44.302Z",
+      "by": "actions",
+      "open": 0,
+      "new": 0,
+      "resolved": 0
+    },
+    {
+      "at": "2026-12-03T19:57:32.470Z",
       "by": "actions",
       "open": 0,
       "new": 0,
