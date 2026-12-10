@@ -3,25 +3,16 @@
   "label": "VPN",
   "domain": "vpn.adbles.com",
   "repo": "playskang-svg/vpn",
-  "scannedAt": "2026-12-09T06:45:56.321Z",
+  "scannedAt": "2026-12-10T10:37:53.809Z",
   "pagesCrawled": 138,
   "sitemapUrls": 72,
-  "externalChecked": 1391,
+  "externalChecked": 1401,
   "summary": {
-    "high": 1,
     "medium": 3,
     "low": 2
   },
-  "occurrences": 6,
+  "occurrences": 5,
   "findings": [
-    {
-      "severity": "high",
-      "kind": "page-dead",
-      "page": "https://vpn.adbles.com/info/vpn-unlimited-devices-myth",
-      "status": 503,
-      "error": null,
-      "note": "사이트맵이나 내부 링크가 가리키는데 열리지 않는다"
-    },
     {
       "severity": "medium",
       "kind": "no-meta-description",
