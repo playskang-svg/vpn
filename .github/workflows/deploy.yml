@@ -4,6 +4,9 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    # 예약 글(date 가 미래인 info 글)을 매일 공개한다. 00:10 UTC = 09:10 KST, 12:10 UTC = 21:10 KST
+    - cron: '10 0,12 * * *'
 
 permissions:
   contents: read

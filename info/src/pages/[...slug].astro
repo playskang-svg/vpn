@@ -2,9 +2,10 @@
 import { getCollection, render } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { infoLinks } from '../lib/affiliate.mjs';
+import { isLive } from '../lib/live.mjs';
 
 export async function getStaticPaths() {
-  const posts = await getCollection('posts');
+  const posts = (await getCollection('posts')).filter(isLive);
   return posts.map((post) => ({
     params: { slug: post.id },
     props: { post },
@@ -16,7 +17,7 @@ const { Content } = await render(post);
 
 const dateFmt = new Intl.DateTimeFormat('ko-KR', { year: 'numeric', month: 'long', day: 'numeric' });
 
-const allPosts = await getCollection('posts');
+const allPosts = (await getCollection('posts')).filter(isLive);
 const related = allPosts
   .filter((p) => p.id !== post.id)
   .map((p) => ({
