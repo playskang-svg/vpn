@@ -3,21 +3,29 @@
   "label": "VPN",
   "domain": "vpn.adbles.com",
   "repo": "playskang-svg/vpn",
-  "scannedAt": "2026-12-11T11:12:21.843Z",
-  "pagesCrawled": 164,
+  "scannedAt": "2026-12-12T11:35:24.783Z",
+  "pagesCrawled": 173,
   "sitemapUrls": 72,
-  "externalChecked": 250,
+  "externalChecked": 270,
   "summary": {
-    "high": 9,
+    "high": 4,
     "medium": 3,
-    "low": 2
+    "low": 3
   },
-  "occurrences": 14,
+  "occurrences": 10,
   "findings": [
     {
       "severity": "high",
+      "kind": "page-dead",
+      "page": "https://vpn.adbles.com/info/nordvpn-windows-download-install",
+      "status": 404,
+      "error": null,
+      "note": "사이트맵이나 내부 링크가 가리키는데 열리지 않는다"
+    },
+    {
+      "severity": "high",
       "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/southeast-asia-travel-vpn-guide",
+      "page": "https://vpn.adbles.com/info/nordvpn-speed-slow-fix",
       "status": 404,
       "note": "내부 링크 대상이 404다"
     },
@@ -32,48 +40,6 @@
       "severity": "high",
       "kind": "dead-internal-link",
       "page": "https://vpn.adbles.com/info/uzbekistan-vpn-guide",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/nordvpn-mac-install-guide",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/nordvpn-referral-discount-guide",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/nordvpn-login-error-fix",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/nordvpn-meshnet-guide",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/nordvpn-speed-slow-fix",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/nordvpn-windows-download-install",
       "status": 404,
       "note": "내부 링크 대상이 404다"
     },
@@ -103,6 +69,15 @@
       "page": "https://vpn.adbles.com/info/vpn-brands-comparison-chart",
       "title": "VPN 4개 브랜드 한눈에 비교: NordVPN·Surfshark·CyberGhost·ExpressVPN | VPN Good Choice",
       "length": 76
+    },
+    {
+      "severity": "low",
+      "kind": "external-unreachable",
+      "page": "https://vpn.adbles.com/info/japan-travel-esim-ip-vpn-guide",
+      "href": "https://roamtell.com/blog/esim-ip-address-different-country",
+      "status": 0,
+      "error": "The operation was aborted due to timeout",
+      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
     },
     {
       "severity": "low",
