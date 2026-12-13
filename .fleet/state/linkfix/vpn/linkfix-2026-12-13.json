@@ -1,0 +1,162 @@
+{
+  "site": "vpn",
+  "label": "VPN",
+  "domain": "vpn.adbles.com",
+  "repo": "playskang-svg/vpn",
+  "scannedAt": "2026-12-13T09:21:57.850Z",
+  "pagesCrawled": 182,
+  "sitemapUrls": 72,
+  "externalChecked": 291,
+  "summary": {
+    "high": 9,
+    "medium": 5,
+    "low": 3
+  },
+  "occurrences": 17,
+  "findings": [
+    {
+      "severity": "high",
+      "kind": "page-dead",
+      "page": "https://vpn.adbles.com/info/nordvpn-iphone-setup-guide",
+      "status": 503,
+      "error": null,
+      "note": "사이트맵이나 내부 링크가 가리키는데 열리지 않는다"
+    },
+    {
+      "severity": "high",
+      "kind": "page-dead",
+      "page": "https://vpn.adbles.com/info/tver-korea-guide",
+      "status": 404,
+      "error": null,
+      "note": "사이트맵이나 내부 링크가 가리키는데 열리지 않는다"
+    },
+    {
+      "severity": "high",
+      "kind": "page-dead",
+      "page": "https://vpn.adbles.com/info/nhk-world-japan-korea-guide",
+      "status": 404,
+      "error": null,
+      "note": "사이트맵이나 내부 링크가 가리키는데 열리지 않는다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/crunchyroll-korea-guide",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/vpn-mobile-data-5g-disconnect-fix",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/iphone-vpn-on-off-guide",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/windows-hotspot-vpn-share-console",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/surfshark-tv-setup-guide",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/expressvpn-mediastreamer-smart-tv-guide",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "medium",
+      "kind": "http-to-https",
+      "page": "https://vpn.adbles.com/info/android-vpn-screen-off-disconnect-fix",
+      "href": "http://protonvpn.com/support/always-on-vpn",
+      "text": "Proton VPN: 항상 켜기",
+      "nav": false,
+      "note": "http 링크. https로 올려야 한다"
+    },
+    {
+      "severity": "medium",
+      "kind": "no-meta-description",
+      "page": "https://vpn.adbles.com/info/japan-vpn-server-direction-guide"
+    },
+    {
+      "severity": "medium",
+      "kind": "no-meta-description",
+      "page": "https://vpn.adbles.com/info/youtube-vpn-three-different-problems"
+    },
+    {
+      "severity": "medium",
+      "kind": "dead-external-link",
+      "page": "https://vpn.adbles.com/info/nordvpn-free-guide",
+      "href": "https://support.nordvpn.com/hc/en-us/articles/19476991311121-What-is-your-money-back-policy",
+      "status": 404,
+      "refs": 1,
+      "text": "money-back policy",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
+    },
+    {
+      "severity": "medium",
+      "kind": "dead-external-link",
+      "page": "https://vpn.adbles.com/info/youtube-vpn-three-different-problems",
+      "href": "https://support.google.com/youtube",
+      "status": 404,
+      "refs": 1,
+      "text": "유튜브 고객센터",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
+    },
+    {
+      "severity": "low",
+      "kind": "title-too-long",
+      "page": "https://vpn.adbles.com/info/vpn-brands-comparison-chart",
+      "title": "VPN 4개 브랜드 한눈에 비교: NordVPN·Surfshark·CyberGhost·ExpressVPN | VPN Good Choice",
+      "length": 76
+    },
+    {
+      "severity": "low",
+      "kind": "title-too-long",
+      "page": "https://vpn.adbles.com/info/nordvpn-threat-protection-pro-guide",
+      "title": "노드VPN 위협 방지 프로, 지금은 &#39;차세대 안티바이러스&#39;: 이름 바뀐 기능 정리 | VPN Good Choice",
+      "length": 71
+    },
+    {
+      "severity": "low",
+      "kind": "external-unreachable",
+      "page": "https://vpn.adbles.com/info/computer-vpn-pc-setup-3-ways",
+      "href": "https://support.apple.com/ko-kr/guide/mac-help/mchlp2963/mac",
+      "status": 429,
+      "error": null,
+      "note": "429 — 일시적일 수 있어 다음 회차에 다시 본다"
+    }
+  ],
+  "detail": {},
+  "autoFixable": [
+    "dead-anchor",
+    "empty-href",
+    "javascript-void",
+    "placeholder-url",
+    "http-to-https",
+    "double-slash"
+  ],
+  "reportOnly": [
+    "dead-external-link",
+    "external-unreachable",
+    "orphan-page",
+    "redirect-chain",
+    "noindex"
+  ]
+}
