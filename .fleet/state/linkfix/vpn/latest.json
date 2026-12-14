@@ -3,29 +3,21 @@
   "label": "VPN",
   "domain": "vpn.adbles.com",
   "repo": "playskang-svg/vpn",
-  "scannedAt": "2026-12-13T09:21:57.850Z",
-  "pagesCrawled": 182,
+  "scannedAt": "2026-12-14T09:48:41.059Z",
+  "pagesCrawled": 190,
   "sitemapUrls": 72,
-  "externalChecked": 291,
+  "externalChecked": 320,
   "summary": {
-    "high": 9,
-    "medium": 5,
-    "low": 3
+    "high": 13,
+    "medium": 6,
+    "low": 4
   },
-  "occurrences": 17,
+  "occurrences": 23,
   "findings": [
     {
       "severity": "high",
       "kind": "page-dead",
-      "page": "https://vpn.adbles.com/info/nordvpn-iphone-setup-guide",
-      "status": 503,
-      "error": null,
-      "note": "사이트맵이나 내부 링크가 가리키는데 열리지 않는다"
-    },
-    {
-      "severity": "high",
-      "kind": "page-dead",
-      "page": "https://vpn.adbles.com/info/tver-korea-guide",
+      "page": "https://vpn.adbles.com/info/brazil-vpn-guide",
       "status": 404,
       "error": null,
       "note": "사이트맵이나 내부 링크가 가리키는데 열리지 않는다"
@@ -33,7 +25,7 @@
     {
       "severity": "high",
       "kind": "page-dead",
-      "page": "https://vpn.adbles.com/info/nhk-world-japan-korea-guide",
+      "page": "https://vpn.adbles.com/info/mexico-vpn-guide",
       "status": 404,
       "error": null,
       "note": "사이트맵이나 내부 링크가 가리키는데 열리지 않는다"
@@ -41,7 +33,42 @@
     {
       "severity": "high",
       "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/crunchyroll-korea-guide",
+      "page": "https://vpn.adbles.com/info/kbo-abroad-watch-guide",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/expressvpn-refund-guide",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/protonvpn-price-plans-guide",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/windscribe-price-build-a-plan-guide",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/tver-korea-guide",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/nhk-world-japan-korea-guide",
       "status": 404,
       "note": "내부 링크 대상이 404다"
     },
@@ -83,6 +110,15 @@
     {
       "severity": "medium",
       "kind": "http-to-https",
+      "page": "https://vpn.adbles.com/info/argentina-vpn-guide",
+      "href": "http://www.enacom.gob.ar/bloqueo-de-sitios-web-y-lineas-telefonicas-2026_p6725",
+      "text": "ENACOM 차단 목록 2026",
+      "nav": false,
+      "note": "http 링크. https로 올려야 한다"
+    },
+    {
+      "severity": "medium",
+      "kind": "http-to-https",
       "page": "https://vpn.adbles.com/info/android-vpn-screen-off-disconnect-fix",
       "href": "http://protonvpn.com/support/always-on-vpn",
       "text": "Proton VPN: 항상 켜기",
@@ -102,11 +138,11 @@
     {
       "severity": "medium",
       "kind": "dead-external-link",
-      "page": "https://vpn.adbles.com/info/nordvpn-free-guide",
-      "href": "https://support.nordvpn.com/hc/en-us/articles/19476991311121-What-is-your-money-back-policy",
+      "page": "https://vpn.adbles.com/info/chzzk-abroad-watch-guide",
+      "href": "https://notice.naver.com/notices/CHZZK/16137",
       "status": 404,
       "refs": 1,
-      "text": "money-back policy",
+      "text": "치지직 공지",
       "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
     },
     {
@@ -132,6 +168,15 @@
       "page": "https://vpn.adbles.com/info/nordvpn-threat-protection-pro-guide",
       "title": "노드VPN 위협 방지 프로, 지금은 &#39;차세대 안티바이러스&#39;: 이름 바뀐 기능 정리 | VPN Good Choice",
       "length": 71
+    },
+    {
+      "severity": "low",
+      "kind": "external-unreachable",
+      "page": "https://vpn.adbles.com/info/argentina-vpn-guide",
+      "href": "http://www.enacom.gob.ar/bloqueo-de-sitios-web-y-lineas-telefonicas-2026_p6725",
+      "status": 0,
+      "error": "fetch failed",
+      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
     },
     {
       "severity": "low",
