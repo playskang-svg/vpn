@@ -3,32 +3,121 @@
   "label": "VPN",
   "domain": "vpn.adbles.com",
   "repo": "playskang-svg/vpn",
-  "scannedAt": "2026-12-14T09:48:41.059Z",
-  "pagesCrawled": 190,
-  "sitemapUrls": 72,
-  "externalChecked": 320,
+  "scannedAt": "2026-12-15T15:49:18.441Z",
+  "pagesCrawled": 200,
+  "sitemapUrls": 226,
+  "externalChecked": 346,
   "summary": {
-    "high": 13,
-    "medium": 6,
-    "low": 4
+    "high": 26,
+    "medium": 8,
+    "low": 2
   },
-  "occurrences": 23,
+  "occurrences": 36,
   "findings": [
     {
       "severity": "high",
-      "kind": "page-dead",
-      "page": "https://vpn.adbles.com/info/brazil-vpn-guide",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/mexico-vpn-guide",
       "status": 404,
-      "error": null,
-      "note": "사이트맵이나 내부 링크가 가리키는데 열리지 않는다"
+      "note": "내부 링크 대상이 404다"
     },
     {
       "severity": "high",
-      "kind": "page-dead",
-      "page": "https://vpn.adbles.com/info/mexico-vpn-guide",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/surfshark-browser-extension-guide",
       "status": 404,
-      "error": null,
-      "note": "사이트맵이나 내부 링크가 가리키는데 열리지 않는다"
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/edge-secure-network-vpn-guide",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/kbs-abroad-watch-guide",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/mbc-abroad-watch-guide",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/expressvpn-not-connecting-fix",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/expressvpn-windows-mac-install-guide",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/expressvpn-device-limit-guide",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/expressvpn-price-2026-12",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/expressvpn-router-setup-guide",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/protonvpn-free-plan-guide",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/windscribe-free-10gb-guide",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/hide-me-free-plan-guide",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/hotspot-shield-free-limits-guide",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/vpn-hotspot-tethering-not-shared",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
     },
     {
       "severity": "high",
@@ -110,6 +199,15 @@
     {
       "severity": "medium",
       "kind": "http-to-https",
+      "page": "https://vpn.adbles.com/info/brazil-vpn-guide",
+      "href": "http://freedomhouse.org/country/brazil/freedom-net/2026",
+      "text": "Freedom House 브라질 2026",
+      "nav": false,
+      "note": "http 링크. https로 올려야 한다"
+    },
+    {
+      "severity": "medium",
+      "kind": "http-to-https",
       "page": "https://vpn.adbles.com/info/argentina-vpn-guide",
       "href": "http://www.enacom.gob.ar/bloqueo-de-sitios-web-y-lineas-telefonicas-2026_p6725",
       "text": "ENACOM 차단 목록 2026",
@@ -148,19 +246,22 @@
     {
       "severity": "medium",
       "kind": "dead-external-link",
+      "page": "https://vpn.adbles.com/info/nordvpn-threat-protection-pro-guide",
+      "href": "https://support.nordvpn.com/hc/en-us/articles/19508765521425",
+      "status": 404,
+      "refs": 2,
+      "text": "차세대 안티바이러스와 실시간 보호",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
+    },
+    {
+      "severity": "medium",
+      "kind": "dead-external-link",
       "page": "https://vpn.adbles.com/info/youtube-vpn-three-different-problems",
       "href": "https://support.google.com/youtube",
       "status": 404,
       "refs": 1,
       "text": "유튜브 고객센터",
       "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
-    },
-    {
-      "severity": "low",
-      "kind": "title-too-long",
-      "page": "https://vpn.adbles.com/info/vpn-brands-comparison-chart",
-      "title": "VPN 4개 브랜드 한눈에 비교: NordVPN·Surfshark·CyberGhost·ExpressVPN | VPN Good Choice",
-      "length": 76
     },
     {
       "severity": "low",
@@ -177,15 +278,6 @@
       "status": 0,
       "error": "fetch failed",
       "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
-    },
-    {
-      "severity": "low",
-      "kind": "external-unreachable",
-      "page": "https://vpn.adbles.com/info/computer-vpn-pc-setup-3-ways",
-      "href": "https://support.apple.com/ko-kr/guide/mac-help/mchlp2963/mac",
-      "status": 429,
-      "error": null,
-      "note": "429 — 일시적일 수 있어 다음 회차에 다시 본다"
     }
   ],
   "detail": {},
