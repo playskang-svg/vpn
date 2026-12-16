@@ -4,8 +4,8 @@
   "domain": "vpn.adbles.com",
   "repo": "playskang-svg/vpn",
   "type": "affiliate",
-  "createdAt": "2026-12-15T14:23:46.056Z",
-  "createdBy": "actions/49561742620",
+  "createdAt": "2026-12-16T08:50:34.587Z",
+  "createdBy": "actions/49756793125",
   "networks": [
     "NordVPN",
     "ExpressVPN",
@@ -14,460 +14,351 @@
   "disclosure": "이 글에는 제휴 링크가 포함되어 있으며, 가입 시 일정액의 수수료를 받을 수 있습니다.",
   "coupangEnabled": false,
   "slice": {
-    "day": 5,
+    "day": 6,
     "of": 7,
-    "files": 70
+    "files": 71
   },
   "existingLinks": [
     {
-      "file": "info/src/content/posts/android-free-vpn-guide.md",
+      "file": "info/src/content/posts/apple-tv-vpn-setup-guide.md",
       "network": "vpn",
       "label": "VPN 제휴",
-      "url": "https://lpweb.kr/click.php?m=surfshark&a=A100710018&l=9999&l_cd1=3&l_cd2=0&u_id=vpninfobodyandroidfreevpnguide&tu=https%3A%2F%2Fsurfshark.com%2Fko%2Fpricing"
+      "url": "https://nordvpn.com/download/apple-tv/"
     },
     {
-      "file": "info/src/content/posts/child-phone-vpn-app-parental-control-guide.md",
+      "file": "info/src/content/posts/apple-tv-vpn-setup-guide.md",
       "network": "vpn",
       "label": "VPN 제휴",
-      "url": "https://lpweb.kr/click.php?m=surfshark&a=A100710018&l=9999&l_cd1=3&l_cd2=0&u_id=vpninfobodychildphonevpnappparentalcontrolguide&tu=https%3A%2F%2Fsurfshark.com%2Fko%2Fpricing"
+      "url": "https://support.nordvpn.com/hc/en-us/articles/19482241203217-Set-up-NordVPN-on-a-Smart-TV-or-Console"
     },
     {
-      "file": "info/src/content/posts/chrome-vpn-extension-guide.md",
+      "file": "info/src/content/posts/chrome-remote-desktop-vs-vpn-guide.md",
       "network": "vpn",
       "label": "VPN 제휴",
-      "url": "https://nordvpn.com/download/chrome-extension/"
+      "url": "https://lpweb.kr/click.php?m=surfshark&a=A100710018&l=9999&l_cd1=3&l_cd2=0&u_id=vpninfobodychromeremotedesktopvsvpnguide&tu=https%3A%2F%2Fsurfshark.com%2Fko%2Fpricing"
     },
     {
-      "file": "info/src/content/posts/chrome-vpn-extension-guide.md",
+      "file": "info/src/content/posts/cyberghost-price-plans-guide.md",
       "network": "vpn",
       "label": "VPN 제휴",
-      "url": "https://support.surfshark.com/hc/en-us/articles/26485139456530-What-is-the-Surfshark-browser-extension"
+      "url": "https://lpweb.kr/click.php?m=exvpn&a=A100710018&l=9999&l_cd1=3&l_cd2=0&u_id=vpninfobodycyberghostpriceplansguide&tu=https%3A%2F%2Fwww.expressvpn.com%2Fkr%2Fpricing%3Fproduct_type%3Dvpn"
     },
     {
-      "file": "info/src/content/posts/cloudflare-warp-vs-vpn-guide.md",
+      "file": "info/src/content/posts/expressvpn-network-lock-kill-switch-guide.md",
       "network": "vpn",
       "label": "VPN 제휴",
-      "url": "https://lpweb.kr/click.php?m=exvpn&a=A100710018&l=9999&l_cd1=3&l_cd2=0&u_id=vpninfobodycloudflarewarpvsvpnguide&tu=https%3A%2F%2Fwww.expressvpn.com%2Fkr%2Fpricing%3Fproduct_type%3Dvpn"
+      "url": "https://lpweb.kr/click.php?m=exvpn&a=A100710018&l=9999&l_cd1=3&l_cd2=0&u_id=vpninfobodyexpressvpnnetworklockkillswitchguide&tu=https%3A%2F%2Fwww.expressvpn.com%2Fkr%2Fpricing%3Fproduct_type%3Dvpn"
     },
     {
-      "file": "info/src/content/posts/expressvpn-cancel-auto-renewal-check.md",
+      "file": "info/src/content/posts/forticlient-vpn-remote-work-guide.md",
       "network": "vpn",
       "label": "VPN 제휴",
-      "url": "https://lpweb.kr/click.php?m=exvpn&a=A100710018&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.expressvpn.com%2F"
+      "url": "https://lpweb.kr/click.php?m=nordvpn2&a=A100710018&l=0000&u_id=vpninfobodyforticlientvpnremoteworkguide"
     },
     {
-      "file": "info/src/content/posts/expressvpn-install-pc-mac-iphone.md",
+      "file": "info/src/content/posts/google-tv-chromecast-vpn-guide.md",
       "network": "vpn",
       "label": "VPN 제휴",
-      "url": "https://lpweb.kr/click.php?m=exvpn&a=A100710018&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.expressvpn.com%2F"
+      "url": "https://nordvpn.com/download/chromecast/"
     },
     {
-      "file": "info/src/content/posts/expressvpn-mediastreamer-smart-tv-guide.md",
+      "file": "info/src/content/posts/google-tv-chromecast-vpn-guide.md",
       "network": "vpn",
       "label": "VPN 제휴",
-      "url": "https://lpweb.kr/click.php?m=exvpn&a=A100710018&l=9999&l_cd1=3&l_cd2=0&u_id=vpninfobodyexpressvpnmediastreamersmarttvguide&tu=https%3A%2F%2Fwww.expressvpn.com%2Fkr%2Fpricing%3Fproduct_type%3Dvpn"
+      "url": "https://support.nordvpn.com/hc/en-us/articles/19482241203217-Set-up-NordVPN-on-a-Smart-TV-or-Console"
     },
     {
-      "file": "info/src/content/posts/expressvpn-money-back-checklist.md",
+      "file": "info/src/content/posts/hulu-korea-availability-guide.md",
       "network": "vpn",
       "label": "VPN 제휴",
-      "url": "https://lpweb.kr/click.php?m=exvpn&a=A100710018&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.expressvpn.com%2F"
+      "url": "https://lpweb.kr/click.php?m=nordvpn2&a=A100710018&l=0000&u_id=vpninfobodyhulukoreaavailabilityguide"
     },
     {
-      "file": "info/src/content/posts/expressvpn-vs-surfshark-beginner.md",
+      "file": "info/src/content/posts/nordvpn-china-connection-guide.md",
       "network": "vpn",
       "label": "VPN 제휴",
-      "url": "https://lpweb.kr/click.php?m=exvpn&a=A100710018&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.expressvpn.com%2F"
+      "url": "https://support.nordvpn.com/hc/en-us/sections/38457567461905-I-can-t-connect-from-China"
     },
     {
-      "file": "info/src/content/posts/f1-tv-pro-korea-guide.md",
+      "file": "info/src/content/posts/nordvpn-china-connection-guide.md",
       "network": "vpn",
       "label": "VPN 제휴",
-      "url": "https://lpweb.kr/click.php?m=nordvpn2&a=A100710018&l=0000&u_id=vpninfobodyf1tvprokoreaguide"
+      "url": "https://support.nordvpn.com/hc/en-us/articles/38297825243665-I-can-t-connect-from-China-on-iOS"
     },
     {
-      "file": "info/src/content/posts/family-ott-vpn-sharing-cost.md",
+      "file": "info/src/content/posts/nordvpn-china-connection-guide.md",
+      "network": "vpn",
+      "label": "VPN 제휴",
+      "url": "https://support.nordvpn.com/hc/en-us/articles/38297934721809-I-can-t-connect-from-China-on-Android"
+    },
+    {
+      "file": "info/src/content/posts/nordvpn-china-connection-guide.md",
+      "network": "vpn",
+      "label": "VPN 제휴",
+      "url": "https://support.nordvpn.com/hc/en-us/articles/38299506505489-I-can-t-connect-from-China-on-Windows"
+    },
+    {
+      "file": "info/src/content/posts/nordvpn-china-connection-guide.md",
+      "network": "vpn",
+      "label": "VPN 제휴",
+      "url": "https://lpweb.kr/click.php?m=nordvpn2&a=A100710018&l=0000&u_id=vpninfobodynordvpnchinaconnectionguide"
+    },
+    {
+      "file": "info/src/content/posts/nordvpn-speed-slow-fix.md",
+      "network": "vpn",
+      "label": "VPN 제휴",
+      "url": "https://support.nordvpn.com/hc/en-us/articles/20379736354961-My-internet-is-slow-when-using-NordVPN-on-Windows"
+    },
+    {
+      "file": "info/src/content/posts/nordvpn-speed-slow-fix.md",
+      "network": "vpn",
+      "label": "VPN 제휴",
+      "url": "https://support.nordvpn.com/hc/en-us/articles/19482810153745-Which-NordVPN-protocol-should-I-choose"
+    },
+    {
+      "file": "info/src/content/posts/nordvpn-speed-slow-fix.md",
+      "network": "vpn",
+      "label": "VPN 제휴",
+      "url": "https://lpweb.kr/click.php?m=nordvpn2&a=A100710018&l=0000&u_id=vpninfobodynordvpnspeedslowfix"
+    },
+    {
+      "file": "info/src/content/posts/nordvpn-vs-protonvpn.md",
       "network": "vpn",
       "label": "VPN 제휴",
       "url": "https://nordvpn.com/ko/pricing/"
     },
     {
-      "file": "info/src/content/posts/family-ott-vpn-sharing-cost.md",
+      "file": "info/src/content/posts/obfuscated-servers-vpn-guide.md",
       "network": "vpn",
       "label": "VPN 제휴",
-      "url": "https://lpweb.kr/click.php?m=surfshark&a=A100710018&l=9999&l_cd1=3&l_cd2=0&u_id=vpninfobodyfamilyottvpnsharingcost&tu=https%3A%2F%2Fsurfshark.com%2Fko%2Fpricing"
+      "url": "https://support.nordvpn.com/hc/en-us/articles/19615332252561-How-to-connect-and-disconnect-from-NordVPN-s-obfuscated-servers"
     },
     {
-      "file": "info/src/content/posts/free-vpn-server-countries-comparison.md",
+      "file": "info/src/content/posts/obfuscated-servers-vpn-guide.md",
       "network": "vpn",
       "label": "VPN 제휴",
-      "url": "https://lpweb.kr/click.php?m=exvpn&a=A100710018&l=9999&l_cd1=3&l_cd2=0&u_id=vpninfobodyfreevpnservercountriescomparison&tu=https%3A%2F%2Fwww.expressvpn.com%2Fkr%2Fpricing%3Fproduct_type%3Dvpn"
+      "url": "https://support.nordvpn.com/hc/en-us/articles/46609126551697-NordVPN-Obfuscated-Servers-are-getting-an-upgrade-what-changed"
     },
     {
-      "file": "info/src/content/posts/google-pixel-vpn-guide.md",
+      "file": "info/src/content/posts/obfuscated-servers-vpn-guide.md",
       "network": "vpn",
       "label": "VPN 제휴",
-      "url": "https://lpweb.kr/click.php?m=nordvpn2&a=A100710018&l=0000&u_id=vpninfobodygooglepixelvpnguide"
+      "url": "https://lpweb.kr/click.php?m=nordvpn2&a=A100710018&l=0000&u_id=vpninfobodyobfuscatedserversvpnguide"
     },
     {
-      "file": "info/src/content/posts/google-search-other-country-results-guide.md",
+      "file": "info/src/content/posts/paramount-plus-korea-guide.md",
       "network": "vpn",
       "label": "VPN 제휴",
-      "url": "https://lpweb.kr/click.php?m=nordvpn2&a=A100710018&l=0000&u_id=vpninfobodygooglesearchothercountryresultsguide"
+      "url": "https://lpweb.kr/click.php?m=nordvpn2&a=A100710018&l=0000&u_id=vpninfobodyparamountpluskoreaguide"
     },
     {
-      "file": "info/src/content/posts/ikev2-ipsec-vpn-guide.md",
+      "file": "info/src/content/posts/post-quantum-vpn-encryption-guide.md",
       "network": "vpn",
       "label": "VPN 제휴",
-      "url": "https://lpweb.kr/click.php?m=surfshark&a=A100710018&l=9999&l_cd1=3&l_cd2=0&u_id=vpninfobodyikev2ipsecvpnguide&tu=https%3A%2F%2Fsurfshark.com%2Fko%2Fpricing"
+      "url": "https://www.expressvpn.com/lightway"
     },
     {
-      "file": "info/src/content/posts/ip-camera-remote-view-vpn-guide.md",
+      "file": "info/src/content/posts/post-quantum-vpn-encryption-guide.md",
       "network": "vpn",
       "label": "VPN 제휴",
-      "url": "https://lpweb.kr/click.php?m=nordvpn2&a=A100710018&l=0000&u_id=vpninfobodyipcameraremoteviewvpnguide"
+      "url": "https://support.nordvpn.com/hc/en-us/articles/30046321712529-NordVPN-Post-quantum-encryption-explained"
     },
     {
-      "file": "info/src/content/posts/itvx-korea-guide.md",
+      "file": "info/src/content/posts/post-quantum-vpn-encryption-guide.md",
       "network": "vpn",
       "label": "VPN 제휴",
-      "url": "https://lpweb.kr/click.php?m=nordvpn2&a=A100710018&l=0000&u_id=vpninfobodyitvxkoreaguide"
+      "url": "https://lpweb.kr/click.php?m=exvpn&a=A100710018&l=9999&l_cd1=3&l_cd2=0&u_id=vpninfobodypostquantumvpnencryptionguide&tu=https%3A%2F%2Fwww.expressvpn.com%2Fkr%2Fpricing%3Fproduct_type%3Dvpn"
     },
     {
-      "file": "info/src/content/posts/jlvpn-service-check-guide.md",
-      "network": "vpn",
-      "label": "VPN 제휴",
-      "url": "https://lpweb.kr/click.php?m=nordvpn2&a=A100710018&l=0000&u_id=vpninfobodyjlvpnservicecheckguide"
-    },
-    {
-      "file": "info/src/content/posts/nordvpn-android-tv-setup.md",
-      "network": "vpn",
-      "label": "VPN 제휴",
-      "url": "https://support.nordvpn.com/hc/en-us/articles/19482835731345-How-to-download-NordVPN-software"
-    },
-    {
-      "file": "info/src/content/posts/nordvpn-android-tv-setup.md",
-      "network": "vpn",
-      "label": "VPN 제휴",
-      "url": "https://support.nordvpn.com/hc/en-us/articles/19928244437777-Installing-and-using-NordVPN-on-Android-TV-or-Nvidia-Shield"
-    },
-    {
-      "file": "info/src/content/posts/nordvpn-android-tv-setup.md",
-      "network": "vpn",
-      "label": "VPN 제휴",
-      "url": "https://lpweb.kr/click.php?m=nordvpn2&a=A100710018&l=0000&u_id=vpninfobodynordvpnandroidtvsetup"
-    },
-    {
-      "file": "info/src/content/posts/nordvpn-free-guide.md",
-      "network": "vpn",
-      "label": "VPN 제휴",
-      "url": "https://support.nordvpn.com/hc/en-us/articles/19744837091217-Does-NordVPN-have-a-free-trial"
-    },
-    {
-      "file": "info/src/content/posts/nordvpn-free-guide.md",
-      "network": "vpn",
-      "label": "VPN 제휴",
-      "url": "https://support.nordvpn.com/hc/en-us/articles/19476991311121-What-is-your-money-back-policy"
-    },
-    {
-      "file": "info/src/content/posts/nordvpn-free-guide.md",
-      "network": "vpn",
-      "label": "VPN 제휴",
-      "url": "https://lpweb.kr/click.php?m=nordvpn2&a=A100710018&l=0000&u_id=vpninfobodynordvpnfreeguide"
-    },
-    {
-      "file": "info/src/content/posts/nordvpn-kill-switch-setup.md",
-      "network": "vpn",
-      "label": "VPN 제휴",
-      "url": "https://support.nordvpn.com/hc/en-us/articles/19509682644369-NordVPN-Kill-Switch-how-does-it-work"
-    },
-    {
-      "file": "info/src/content/posts/nordvpn-kill-switch-setup.md",
-      "network": "vpn",
-      "label": "VPN 제휴",
-      "url": "https://support.nordvpn.com/hc/en-us/articles/46236661588497-How-Kill-Switch-and-Split-Tunneling-interact-in-NordVPN"
-    },
-    {
-      "file": "info/src/content/posts/nordvpn-kill-switch-setup.md",
-      "network": "vpn",
-      "label": "VPN 제휴",
-      "url": "https://lpweb.kr/click.php?m=nordvpn2&a=A100710018&l=0000&u_id=vpninfobodynordvpnkillswitchsetup"
-    },
-    {
-      "file": "info/src/content/posts/nordvpn-mac-install-guide.md",
-      "network": "vpn",
-      "label": "VPN 제휴",
-      "url": "https://support.nordvpn.com/hc/en-us/articles/19508765521425"
-    },
-    {
-      "file": "info/src/content/posts/nordvpn-mac-install-guide.md",
-      "network": "vpn",
-      "label": "VPN 제휴",
-      "url": "https://support.nordvpn.com/hc/en-us/articles/19509682644369-NordVPN-Kill-Switch-how-does-it-work"
-    },
-    {
-      "file": "info/src/content/posts/nordvpn-mac-install-guide.md",
-      "network": "vpn",
-      "label": "VPN 제휴",
-      "url": "https://nordvpn.com/refer-a-friend/"
-    },
-    {
-      "file": "info/src/content/posts/nordvpn-mac-install-guide.md",
-      "network": "vpn",
-      "label": "VPN 제휴",
-      "url": "https://lpweb.kr/click.php?m=nordvpn2&a=A100710018&l=0000&u_id=vpninfobodynordvpnmacinstallguide"
-    },
-    {
-      "file": "info/src/content/posts/nordvpn-meshnet-guide.md",
-      "network": "vpn",
-      "label": "VPN 제휴",
-      "url": "https://nordvpn.com/meshnet/"
-    },
-    {
-      "file": "info/src/content/posts/nordvpn-meshnet-guide.md",
-      "network": "vpn",
-      "label": "VPN 제휴",
-      "url": "https://meshnet.nordvpn.com/getting-started/meshnet-explained"
-    },
-    {
-      "file": "info/src/content/posts/nordvpn-meshnet-guide.md",
-      "network": "vpn",
-      "label": "VPN 제휴",
-      "url": "https://support.nordvpn.com/hc/en-us/articles/20278389297041-Guide-for-Meshnet-users"
-    },
-    {
-      "file": "info/src/content/posts/nordvpn-meshnet-guide.md",
-      "network": "vpn",
-      "label": "VPN 제휴",
-      "url": "https://lpweb.kr/click.php?m=nordvpn2&a=A100710018&l=0000&u_id=vpninfobodynordvpnmeshnetguide"
-    },
-    {
-      "file": "info/src/content/posts/nordvpn-referral-discount-guide.md",
-      "network": "vpn",
-      "label": "VPN 제휴",
-      "url": "https://nordvpn.com/refer-a-friend/"
-    },
-    {
-      "file": "info/src/content/posts/nordvpn-referral-discount-guide.md",
-      "network": "vpn",
-      "label": "VPN 제휴",
-      "url": "https://lpweb.kr/click.php?m=nordvpn2&a=A100710018&l=0000&u_id=vpninfobodynordvpnreferraldiscountguide"
-    },
-    {
-      "file": "info/src/content/posts/nordvpn-refund-guide.md",
-      "network": "vpn",
-      "label": "VPN 제휴",
-      "url": "https://nordvpn.com"
-    },
-    {
-      "file": "info/src/content/posts/nordvpn-refund-guide.md",
-      "network": "vpn",
-      "label": "VPN 제휴",
-      "url": "https://www.expressvpn.com"
-    },
-    {
-      "file": "info/src/content/posts/private-wifi-address-mac-randomization-guide.md",
-      "network": "vpn",
-      "label": "VPN 제휴",
-      "url": "https://lpweb.kr/click.php?m=surfshark&a=A100710018&l=9999&l_cd1=3&l_cd2=0&u_id=vpninfobodyprivatewifiaddressmacrandomizationguide&tu=https%3A%2F%2Fsurfshark.com%2Fko%2Fpricing"
-    },
-    {
-      "file": "info/src/content/posts/surfshark-refund-guide.md",
-      "network": "vpn",
-      "label": "VPN 제휴",
-      "url": "https://support.surfshark.com/hc/en-us/articles/360003103653-What-is-Surfshark-s-refund-policy"
-    },
-    {
-      "file": "info/src/content/posts/surfshark-refund-guide.md",
-      "network": "vpn",
-      "label": "VPN 제휴",
-      "url": "https://lpweb.kr/click.php?m=surfshark&a=A100710018&l=9999&l_cd1=3&l_cd2=0&u_id=vpninfobodysurfsharkrefundguide&tu=https%3A%2F%2Fsurfshark.com%2Fko%2Fpricing"
-    },
-    {
-      "file": "info/src/content/posts/surfshark-router-home-setup.md",
+      "file": "info/src/content/posts/surfshark-bypasser-split-tunneling.md",
       "network": "vpn",
       "label": "VPN 제휴",
       "url": "https://lpweb.kr/click.php?m=surfshark&a=A100710018&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fsurfshark.com%2F"
     },
     {
-      "file": "info/src/content/posts/surfshark-vs-expressvpn.md",
+      "file": "info/src/content/posts/surfshark-cancel-auto-renewal-guide.md",
+      "network": "vpn",
+      "label": "VPN 제휴",
+      "url": "https://support.surfshark.com/hc/en-us/articles/360003069694-How-to-cancel-auto-renewal-for-your-Surfshark-subscription"
+    },
+    {
+      "file": "info/src/content/posts/surfshark-cancel-auto-renewal-guide.md",
+      "network": "vpn",
+      "label": "VPN 제휴",
+      "url": "https://lpweb.kr/click.php?m=surfshark&a=A100710018&l=9999&l_cd1=3&l_cd2=0&u_id=vpninfobodysurfsharkcancelautorenewalguide&tu=https%3A%2F%2Fsurfshark.com%2Fko%2Fpricing"
+    },
+    {
+      "file": "info/src/content/posts/surfshark-dedicated-ip-who-needs.md",
+      "network": "vpn",
+      "label": "VPN 제휴",
+      "url": "https://lpweb.kr/click.php?m=surfshark&a=A100710018&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fsurfshark.com%2F"
+    },
+    {
+      "file": "info/src/content/posts/surfshark-install-pc-iphone-galaxy.md",
+      "network": "vpn",
+      "label": "VPN 제휴",
+      "url": "https://lpweb.kr/click.php?m=surfshark&a=A100710018&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fsurfshark.com%2F"
+    },
+    {
+      "file": "info/src/content/posts/surfshark-login-fix-2026.md",
+      "network": "vpn",
+      "label": "VPN 제휴",
+      "url": "https://lpweb.kr/click.php?m=surfshark&a=A100710018&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fsurfshark.com%2F"
+    },
+    {
+      "file": "info/src/content/posts/surfshark-tving-guide.md",
+      "network": "vpn",
+      "label": "VPN 제휴",
+      "url": "https://surfshark.com/servers/south-korea"
+    },
+    {
+      "file": "info/src/content/posts/surfshark-tving-guide.md",
+      "network": "vpn",
+      "label": "VPN 제휴",
+      "url": "https://support.surfshark.com/hc/en-us/articles/360017349293-How-to-use-Surfshark-Bypasser-on-Windows"
+    },
+    {
+      "file": "info/src/content/posts/surfshark-tving-guide.md",
+      "network": "vpn",
+      "label": "VPN 제휴",
+      "url": "https://lpweb.kr/click.php?m=surfshark&a=A100710018&l=9999&l_cd1=3&l_cd2=0&u_id=vpninfobodysurfsharktvingguide&tu=https%3A%2F%2Fsurfshark.com%2Fko%2Fpricing"
+    },
+    {
+      "file": "info/src/content/posts/surfshark-vs-protonvpn.md",
       "network": "vpn",
       "label": "VPN 제휴",
       "url": "https://surfshark.com/ko/blog/surfshark-plans"
     },
     {
-      "file": "info/src/content/posts/surfshark-vs-expressvpn.md",
+      "file": "info/src/content/posts/surfshark-vs-protonvpn.md",
       "network": "vpn",
       "label": "VPN 제휴",
-      "url": "https://www.expressvpn.com/kr/pricing"
+      "url": "https://lpweb.kr/click.php?m=surfshark&a=A100710018&l=9999&l_cd1=3&l_cd2=0&u_id=vpninfobodysurfsharkvsprotonvpn&tu=https%3A%2F%2Fsurfshark.com%2Fko%2Fpricing"
     },
     {
-      "file": "info/src/content/posts/surfshark-vs-expressvpn.md",
+      "file": "info/src/content/posts/surfshark-windows-pc-install-guide.md",
       "network": "vpn",
       "label": "VPN 제휴",
-      "url": "https://lpweb.kr/click.php?m=surfshark&a=A100710018&l=9999&l_cd1=3&l_cd2=0&u_id=vpninfobodysurfsharkvsexpressvpn&tu=https%3A%2F%2Fsurfshark.com%2Fko%2Fpricing"
+      "url": "https://support.surfshark.com/hc/en-us/articles/360009416914-How-to-set-up-Surfshark-VPN-on-Windows"
     },
     {
-      "file": "info/src/content/posts/team-vpn-small-business-comparison.md",
+      "file": "info/src/content/posts/surfshark-windows-pc-install-guide.md",
+      "network": "vpn",
+      "label": "VPN 제휴",
+      "url": "https://lpweb.kr/click.php?m=surfshark&a=A100710018&l=9999&l_cd1=3&l_cd2=0&u_id=vpninfobodysurfsharkwindowspcinstallguide&tu=https%3A%2F%2Fsurfshark.com%2Fko%2Fpricing"
+    },
+    {
+      "file": "info/src/content/posts/tubi-korea-guide.md",
+      "network": "vpn",
+      "label": "VPN 제휴",
+      "url": "https://lpweb.kr/click.php?m=surfshark&a=A100710018&l=9999&l_cd1=3&l_cd2=0&u_id=vpninfobodytubikoreaguide&tu=https%3A%2F%2Fsurfshark.com%2Fko%2Fpricing"
+    },
+    {
+      "file": "info/src/content/posts/tunnelbear-price-refund-guide.md",
+      "network": "vpn",
+      "label": "VPN 제휴",
+      "url": "https://lpweb.kr/click.php?m=exvpn&a=A100710018&l=9999&l_cd1=3&l_cd2=0&u_id=vpninfobodytunnelbearpricerefundguide&tu=https%3A%2F%2Fwww.expressvpn.com%2Fkr%2Fpricing%3Fproduct_type%3Dvpn"
+    },
+    {
+      "file": "info/src/content/posts/vpn-2year-vs-1year-plan.md",
+      "network": "vpn",
+      "label": "VPN 제휴",
+      "url": "https://surfshark.com/ko/blog/surfshark-plans"
+    },
+    {
+      "file": "info/src/content/posts/vpn-2year-vs-1year-plan.md",
+      "network": "vpn",
+      "label": "VPN 제휴",
+      "url": "https://lpweb.kr/click.php?m=surfshark&a=A100710018&l=9999&l_cd1=3&l_cd2=0&u_id=vpninfobodyvpn2yearvs1yearplan&tu=https%3A%2F%2Fsurfshark.com%2Fko%2Fpricing"
+    },
+    {
+      "file": "info/src/content/posts/vpn-nat-type-strict-fix.md",
+      "network": "vpn",
+      "label": "VPN 제휴",
+      "url": "https://support.nordvpn.com/hc/en-us/articles/19483392309649-Does-NordVPN-offer-port-forwarding"
+    },
+    {
+      "file": "info/src/content/posts/vpn-nat-type-strict-fix.md",
+      "network": "vpn",
+      "label": "VPN 제휴",
+      "url": "https://support.nordvpn.com/hc/en-us/articles/19684449567121-What-open-ports-does-NordVPN-offer"
+    },
+    {
+      "file": "info/src/content/posts/vpn-one-month-plan-comparison.md",
+      "network": "vpn",
+      "label": "VPN 제휴",
+      "url": "https://surfshark.com/ko/blog/surfshark-plans"
+    },
+    {
+      "file": "info/src/content/posts/vpn-price-comparison-2026.md",
       "network": "vpn",
       "label": "VPN 제휴",
       "url": "https://nordvpn.com/ko/pricing/"
     },
     {
-      "file": "info/src/content/posts/team-vpn-small-business-comparison.md",
-      "network": "vpn",
-      "label": "VPN 제휴",
-      "url": "https://surfshark.com/ko/blog/surfshark-plans"
-    },
-    {
-      "file": "info/src/content/posts/team-vpn-small-business-comparison.md",
+      "file": "info/src/content/posts/vpn-price-comparison-2026.md",
       "network": "vpn",
       "label": "VPN 제휴",
       "url": "https://www.expressvpn.com/kr/pricing"
     },
     {
-      "file": "info/src/content/posts/tunnelbear-free-plan-guide.md",
+      "file": "info/src/content/posts/vpn-restricted-countries-list.md",
       "network": "vpn",
       "label": "VPN 제휴",
-      "url": "https://lpweb.kr/click.php?m=surfshark&a=A100710018&l=9999&l_cd1=3&l_cd2=0&u_id=vpninfobodytunnelbearfreeplanguide&tu=https%3A%2F%2Fsurfshark.com%2Fko%2Fpricing"
+      "url": "https://lpweb.kr/click.php?m=nordvpn2&a=A100710018&l=0000&u_id=vpninfobodyvpnrestrictedcountrieslist"
     },
     {
-      "file": "info/src/content/posts/tver-korea-guide.md",
-      "network": "vpn",
-      "label": "VPN 제휴",
-      "url": "https://lpweb.kr/click.php?m=surfshark&a=A100710018&l=9999&l_cd1=3&l_cd2=0&u_id=vpninfobodytverkoreaguide&tu=https%3A%2F%2Fsurfshark.com%2Fko%2Fpricing"
-    },
-    {
-      "file": "info/src/content/posts/vpn-auto-reconnect-unwanted-fix.md",
-      "network": "vpn",
-      "label": "VPN 제휴",
-      "url": "https://support.nordvpn.com/hc/en-us/articles/48557553837969-How-to-log-in-to-a-captive-portal-Wi-Fi-network-while-using-NordVPN"
-    },
-    {
-      "file": "info/src/content/posts/vpn-refund-policy-comparison-2026.md",
-      "network": "vpn",
-      "label": "VPN 제휴",
-      "url": "https://lpweb.kr/click.php?m=nordvpn2&a=A100710018&l=0000&u_id=vpninfobodyvpnrefundpolicycomparison2026"
-    },
-    {
-      "file": "info/src/content/posts/web-proxy-site-vs-vpn-guide.md",
-      "network": "vpn",
-      "label": "VPN 제휴",
-      "url": "https://lpweb.kr/click.php?m=nordvpn2&a=A100710018&l=0000&u_id=vpninfobodywebproxysitevsvpnguide"
-    },
-    {
-      "file": "info/src/content/posts/windscribe-price-build-a-plan-guide.md",
-      "network": "vpn",
-      "label": "VPN 제휴",
-      "url": "https://lpweb.kr/click.php?m=nordvpn2&a=A100710018&l=0000&u_id=vpninfobodywindscribepricebuildaplanguide"
-    },
-    {
-      "file": "info/src/content/posts/wireguard-app-setup-guide.md",
-      "network": "vpn",
-      "label": "VPN 제휴",
-      "url": "https://lpweb.kr/click.php?m=nordvpn2&a=A100710018&l=0000&u_id=vpninfobodywireguardappsetupguide"
-    },
-    {
-      "file": "info/src/content/posts/working-holiday-subscription-budget.md",
-      "network": "vpn",
-      "label": "VPN 제휴",
-      "url": "https://nordvpn.com/ko/pricing/"
-    },
-    {
-      "file": "info/src/content/posts/working-holiday-subscription-budget.md",
+      "file": "info/src/content/posts/youtube-ads-cleanweb-vs-premium.md",
       "network": "vpn",
       "label": "VPN 제휴",
       "url": "https://surfshark.com/ko/blog/surfshark-plans"
     },
     {
-      "file": "info/src/content/posts/working-holiday-subscription-budget.md",
+      "file": "info/src/content/posts/youtube-ads-cleanweb-vs-premium.md",
       "network": "vpn",
       "label": "VPN 제휴",
-      "url": "https://lpweb.kr/click.php?m=nordvpn2&a=A100710018&l=0000&u_id=vpninfobodyworkingholidaysubscriptionbudget"
+      "url": "https://lpweb.kr/click.php?m=surfshark&a=A100710018&l=9999&l_cd1=3&l_cd2=0&u_id=vpninfobodyyoutubeadscleanwebvspremium&tu=https%3A%2F%2Fsurfshark.com%2Fko%2Fpricing"
     },
     {
-      "file": "src/data/dealLinks.ts",
+      "file": "info/src/content/posts/youtube-other-country-trending-guide.md",
       "network": "vpn",
       "label": "VPN 제휴",
-      "url": "https://surfshark.com/ko/pricing"
-    },
-    {
-      "file": "src/data/dealLinks.ts",
-      "network": "vpn",
-      "label": "VPN 제휴",
-      "url": "https://www.expressvpn.com/kr/pricing?product_type=vpn"
+      "url": "https://lpweb.kr/click.php?m=exvpn&a=A100710018&l=9999&l_cd1=3&l_cd2=0&u_id=vpninfobodyyoutubeothercountrytrendingguide&tu=https%3A%2F%2Fwww.expressvpn.com%2Fkr%2Fpricing%3Fproduct_type%3Dvpn"
     }
   ],
   "productIds": [],
   "barePages": [
-    "info/src/content/posts/android-free-vpn-guide.md",
-    "info/src/content/posts/best-vpn-for-netflix-checklist.md",
-    "info/src/content/posts/child-phone-vpn-app-parental-control-guide.md",
-    "info/src/content/posts/chile-vpn-guide.md",
-    "info/src/content/posts/china-android-vpn-setup-guide.md",
-    "info/src/content/posts/china-iphone-vpn-setup-guide.md",
-    "info/src/content/posts/chrome-vpn-extension-guide.md",
-    "info/src/content/posts/chromebook-vpn-setup-guide.md",
-    "info/src/content/posts/cloudflare-warp-vs-vpn-guide.md",
-    "info/src/content/posts/computer-vpn-pc-setup-3-ways.md",
-    "info/src/content/posts/console-vpn-setup-guide.md",
-    "info/src/content/posts/egypt-vpn-guide.md",
-    "info/src/content/posts/expressvpn-cancel-auto-renewal-check.md",
-    "info/src/content/posts/expressvpn-install-pc-mac-iphone.md",
-    "info/src/content/posts/expressvpn-mediastreamer-smart-tv-guide.md",
-    "info/src/content/posts/expressvpn-money-back-checklist.md",
-    "info/src/content/posts/expressvpn-vs-surfshark-beginner.md",
-    "info/src/content/posts/f1-tv-pro-korea-guide.md",
-    "info/src/content/posts/family-ott-vpn-sharing-cost.md",
-    "info/src/content/posts/free-vpn-server-countries-comparison.md",
-    "info/src/content/posts/galaxy-secure-wifi-guide.md",
-    "info/src/content/posts/gaming-vpn-ping-guide.md",
-    "info/src/content/posts/germany-vpn-guide.md",
-    "info/src/content/posts/google-pixel-vpn-guide.md",
-    "info/src/content/posts/google-search-other-country-results-guide.md",
-    "info/src/content/posts/http-451-error-vpn-fix.md",
-    "info/src/content/posts/ikev2-ipsec-vpn-guide.md",
-    "info/src/content/posts/ip-camera-remote-view-vpn-guide.md",
-    "info/src/content/posts/iptime-router-vpn-setup-guide.md",
-    "info/src/content/posts/itvx-korea-guide.md"
+    "info/src/content/posts/apple-tv-vpn-setup-guide.md",
+    "info/src/content/posts/asus-router-vpn-client-setup.md",
+    "info/src/content/posts/bangladesh-business-trip-vpn-guide.md",
+    "info/src/content/posts/bbc-iplayer-korea-vpn-guide.md",
+    "info/src/content/posts/cambodia-vpn-guide.md",
+    "info/src/content/posts/china-travel-vpn-guide.md",
+    "info/src/content/posts/china-vpn-recommendation-top3.md",
+    "info/src/content/posts/china-vpn-safe-download-guide.md",
+    "info/src/content/posts/chrome-remote-desktop-vs-vpn-guide.md",
+    "info/src/content/posts/chzzk-abroad-watch-guide.md",
+    "info/src/content/posts/coupang-login-abroad-vpn-fix.md",
+    "info/src/content/posts/cyberghost-price-plans-guide.md",
+    "info/src/content/posts/czech-vpn-guide.md",
+    "info/src/content/posts/disney-plus-region-lock-guide.md",
+    "info/src/content/posts/europe-travel-vpn-guide.md",
+    "info/src/content/posts/expressvpn-network-lock-kill-switch-guide.md",
+    "info/src/content/posts/forticlient-vpn-remote-work-guide.md",
+    "info/src/content/posts/galaxy-vpn-settings-guide.md",
+    "info/src/content/posts/google-tv-chromecast-vpn-guide.md",
+    "info/src/content/posts/hong-kong-vpn-guide.md",
+    "info/src/content/posts/hulu-korea-availability-guide.md",
+    "info/src/content/posts/indonesia-vpn-guide.md",
+    "info/src/content/posts/ipad-vpn-connection-fix.md",
+    "info/src/content/posts/italy-vpn-guide.md",
+    "info/src/content/posts/kakao-abroad-vpn-fix.md",
+    "info/src/content/posts/korean-banking-app-abroad-vpn.md",
+    "info/src/content/posts/mexico-vpn-guide.md",
+    "info/src/content/posts/mongolia-vpn-guide.md",
+    "info/src/content/posts/morocco-vpn-guide.md",
+    "info/src/content/posts/naver-whale-vpn-guide.md"
   ],
-  "newKeywords": [
-    {
-      "keyword": "개인정보보호교육자료",
-      "volume": 1290
-    },
-    {
-      "keyword": "NORDVPN환불",
-      "volume": 540
-    },
-    {
-      "keyword": "한국무료VPN",
-      "volume": 370
-    },
-    {
-      "keyword": "PC무료VPN",
-      "volume": 250
-    },
-    {
-      "keyword": "무료PCVPN",
-      "volume": 230
-    },
-    {
-      "keyword": "넷플릭스VPN",
-      "volume": 550
-    },
-    {
-      "keyword": "PCVPN",
-      "volume": 500
-    },
-    {
-      "keyword": "한전VPN",
-      "volume": 490
-    },
-    {
-      "keyword": "VPN가격",
-      "volume": 330
-    }
-  ],
-  "instructions": "# 제휴링크 갱신 — VPN\n\n너는 맥에서 무인으로 돌고 있다. 사람에게 물어볼 수 없다.\n\n## 규칙\n\n1. **제휴 URL을 지어내지 않는다.** 새 링크가 필요하면 반드시 아래 명령으로 실제 링크를 받아온다:\n   ```\n   node /home/runner/work/vpn/vpn/_agents/agents/linkmgr/scripts/linkmgr.mjs collect --site vpn --kw \"<키워드>\"\n   ```\n2. 가격·재고를 본문에 단정해 쓰지 않는다. \"현재 39,900원\" 같은 문장은 다음 주에 거짓이 된다.\n   가격대나 조건으로 쓴다 — \"3만 원대\", \"로켓배송 여부는 링크에서 확인\".\n3. 제휴링크를 넣은 글에는 고지 문구가 반드시 있어야 한다:\n   > 이 글에는 제휴 링크가 포함되어 있으며, 가입 시 일정액의 수수료를 받을 수 있습니다.\n4. **한 글에 제휴링크는 최대 2개.** 이미 그만큼 있으면 추가하지 말고 교체만 한다.\n   링크 하나당 본문 700자 이상이어야 한다 — 짧은 글에 여러 개 넣지 않는다.\n5. 글의 흐름과 무관한 자리에 링크를 끼워 넣지 않는다. 독자가 그 상품을 필요로 하는 문단에만 넣는다.\n   링크가 촘촘하면 독자는 광고글로 읽고 되돌아간다.\n6. 커밋하지 않는다. 배포하지 않는다.\n\n## 1. 제휴링크가 없는 글 (66건)\n\n아래 글에는 제휴링크가 하나도 없다. 글 주제에 **자연스럽게 맞는 것만** 붙인다.\n맞는 상품이 없으면 붙이지 않는다 — 억지로 넣은 링크는 이탈률만 올린다.\n\n- `info/src/content/posts/android-free-vpn-guide.md`\n- `info/src/content/posts/best-vpn-for-netflix-checklist.md`\n- `info/src/content/posts/child-phone-vpn-app-parental-control-guide.md`\n- `info/src/content/posts/chile-vpn-guide.md`\n- `info/src/content/posts/china-android-vpn-setup-guide.md`\n- `info/src/content/posts/china-iphone-vpn-setup-guide.md`\n- `info/src/content/posts/chrome-vpn-extension-guide.md`\n- `info/src/content/posts/chromebook-vpn-setup-guide.md`\n- `info/src/content/posts/cloudflare-warp-vs-vpn-guide.md`\n- `info/src/content/posts/computer-vpn-pc-setup-3-ways.md`\n- `info/src/content/posts/console-vpn-setup-guide.md`\n- `info/src/content/posts/egypt-vpn-guide.md`\n- `info/src/content/posts/expressvpn-cancel-auto-renewal-check.md`\n- `info/src/content/posts/expressvpn-install-pc-mac-iphone.md`\n- `info/src/content/posts/expressvpn-mediastreamer-smart-tv-guide.md`\n- `info/src/content/posts/expressvpn-money-back-checklist.md`\n- `info/src/content/posts/expressvpn-vs-surfshark-beginner.md`\n- `info/src/content/posts/f1-tv-pro-korea-guide.md`\n- `info/src/content/posts/family-ott-vpn-sharing-cost.md`\n- `info/src/content/posts/free-vpn-server-countries-comparison.md`\n- `info/src/content/posts/galaxy-secure-wifi-guide.md`\n- `info/src/content/posts/gaming-vpn-ping-guide.md`\n- `info/src/content/posts/germany-vpn-guide.md`\n- `info/src/content/posts/google-pixel-vpn-guide.md`\n- `info/src/content/posts/google-search-other-country-results-guide.md`\n- `info/src/content/posts/http-451-error-vpn-fix.md`\n- `info/src/content/posts/ikev2-ipsec-vpn-guide.md`\n- `info/src/content/posts/ip-camera-remote-view-vpn-guide.md`\n- `info/src/content/posts/iptime-router-vpn-setup-guide.md`\n- `info/src/content/posts/itvx-korea-guide.md`\n\n## 2. 이미 붙어 있는 제휴링크 (63건 — VPN 제휴 63건)\n\n아래 링크가 걸린 문단을 확인한다. **품절·단종된 상품을 가리키는 문장**이 있으면\nlinkmgr 로 대체 상품을 받아 교체한다. 대체할 것이 없으면 그 링크와 상품 설명을 걷어낸다.\n\n가격·재고를 단정한 문장(\"현재 O원\", \"품절 임박\", \"단 O개 남음\")은 전부 조건 표현으로 바꾼다.\n\n- `info/src/content/posts/android-free-vpn-guide.md` — VPN 제휴\n- `info/src/content/posts/child-phone-vpn-app-parental-control-guide.md` — VPN 제휴\n- `info/src/content/posts/chrome-vpn-extension-guide.md` — VPN 제휴\n- `info/src/content/posts/chrome-vpn-extension-guide.md` — VPN 제휴\n- `info/src/content/posts/cloudflare-warp-vs-vpn-guide.md` — VPN 제휴\n- `info/src/content/posts/expressvpn-cancel-auto-renewal-check.md` — VPN 제휴\n- `info/src/content/posts/expressvpn-install-pc-mac-iphone.md` — VPN 제휴\n- `info/src/content/posts/expressvpn-mediastreamer-smart-tv-guide.md` — VPN 제휴\n- `info/src/content/posts/expressvpn-money-back-checklist.md` — VPN 제휴\n- `info/src/content/posts/expressvpn-vs-surfshark-beginner.md` — VPN 제휴\n- `info/src/content/posts/f1-tv-pro-korea-guide.md` — VPN 제휴\n- `info/src/content/posts/family-ott-vpn-sharing-cost.md` — VPN 제휴\n- `info/src/content/posts/family-ott-vpn-sharing-cost.md` — VPN 제휴\n- `info/src/content/posts/free-vpn-server-countries-comparison.md` — VPN 제휴\n- `info/src/content/posts/google-pixel-vpn-guide.md` — VPN 제휴\n- `info/src/content/posts/google-search-other-country-results-guide.md` — VPN 제휴\n- `info/src/content/posts/ikev2-ipsec-vpn-guide.md` — VPN 제휴\n- `info/src/content/posts/ip-camera-remote-view-vpn-guide.md` — VPN 제휴\n- `info/src/content/posts/itvx-korea-guide.md` — VPN 제휴\n- `info/src/content/posts/jlvpn-service-check-guide.md` — VPN 제휴\n- `info/src/content/posts/nordvpn-android-tv-setup.md` — VPN 제휴\n- `info/src/content/posts/nordvpn-android-tv-setup.md` — VPN 제휴\n- `info/src/content/posts/nordvpn-android-tv-setup.md` — VPN 제휴\n- `info/src/content/posts/nordvpn-free-guide.md` — VPN 제휴\n- `info/src/content/posts/nordvpn-free-guide.md` — VPN 제휴\n- `info/src/content/posts/nordvpn-free-guide.md` — VPN 제휴\n- `info/src/content/posts/nordvpn-kill-switch-setup.md` — VPN 제휴\n- `info/src/content/posts/nordvpn-kill-switch-setup.md` — VPN 제휴\n- `info/src/content/posts/nordvpn-kill-switch-setup.md` — VPN 제휴\n- `info/src/content/posts/nordvpn-mac-install-guide.md` — VPN 제휴\n- `info/src/content/posts/nordvpn-mac-install-guide.md` — VPN 제휴\n- `info/src/content/posts/nordvpn-mac-install-guide.md` — VPN 제휴\n- `info/src/content/posts/nordvpn-mac-install-guide.md` — VPN 제휴\n- `info/src/content/posts/nordvpn-meshnet-guide.md` — VPN 제휴\n- `info/src/content/posts/nordvpn-meshnet-guide.md` — VPN 제휴\n- `info/src/content/posts/nordvpn-meshnet-guide.md` — VPN 제휴\n- `info/src/content/posts/nordvpn-meshnet-guide.md` — VPN 제휴\n- `info/src/content/posts/nordvpn-referral-discount-guide.md` — VPN 제휴\n- `info/src/content/posts/nordvpn-referral-discount-guide.md` — VPN 제휴\n- `info/src/content/posts/nordvpn-refund-guide.md` — VPN 제휴\n- … 외 23건\n\n## 3. 새로 발굴된 키워드 (9건)\n\ngoldkey 가 새로 찾은 키워드다. 이 주제를 다루는 **기존 글이 이미 있다면**\n그 글에 해당 키워드용 제휴링크가 붙어 있는지 보고, 없으면 붙인다.\n기존 글이 없으면 아무것도 하지 않는다 — 새 글은 postgen 몫이다.\n\n- 개인정보보호교육자료 (월 1290)\n- NORDVPN환불 (월 540)\n- 한국무료VPN (월 370)\n- PC무료VPN (월 250)\n- 무료PCVPN (월 230)\n- 넷플릭스VPN (월 550)\n- PCVPN (월 500)\n- 한전VPN (월 490)\n- VPN가격 (월 330)\n\n---\n\n끝나면 `git diff --stat` 으로 무엇을 바꿨는지 출력한다."
+  "newKeywords": [],
+  "instructions": "# 제휴링크 갱신 — VPN\n\n너는 맥에서 무인으로 돌고 있다. 사람에게 물어볼 수 없다.\n\n## 규칙\n\n1. **제휴 URL을 지어내지 않는다.** 새 링크가 필요하면 반드시 아래 명령으로 실제 링크를 받아온다:\n   ```\n   node /home/runner/work/vpn/vpn/_agents/agents/linkmgr/scripts/linkmgr.mjs collect --site vpn --kw \"<키워드>\"\n   ```\n2. 가격·재고를 본문에 단정해 쓰지 않는다. \"현재 39,900원\" 같은 문장은 다음 주에 거짓이 된다.\n   가격대나 조건으로 쓴다 — \"3만 원대\", \"로켓배송 여부는 링크에서 확인\".\n3. 제휴링크를 넣은 글에는 고지 문구가 반드시 있어야 한다:\n   > 이 글에는 제휴 링크가 포함되어 있으며, 가입 시 일정액의 수수료를 받을 수 있습니다.\n4. **한 글에 제휴링크는 최대 2개.** 이미 그만큼 있으면 추가하지 말고 교체만 한다.\n   링크 하나당 본문 700자 이상이어야 한다 — 짧은 글에 여러 개 넣지 않는다.\n5. 글의 흐름과 무관한 자리에 링크를 끼워 넣지 않는다. 독자가 그 상품을 필요로 하는 문단에만 넣는다.\n   링크가 촘촘하면 독자는 광고글로 읽고 되돌아간다.\n6. 커밋하지 않는다. 배포하지 않는다.\n\n## 1. 제휴링크가 없는 글 (67건)\n\n아래 글에는 제휴링크가 하나도 없다. 글 주제에 **자연스럽게 맞는 것만** 붙인다.\n맞는 상품이 없으면 붙이지 않는다 — 억지로 넣은 링크는 이탈률만 올린다.\n\n- `info/src/content/posts/apple-tv-vpn-setup-guide.md`\n- `info/src/content/posts/asus-router-vpn-client-setup.md`\n- `info/src/content/posts/bangladesh-business-trip-vpn-guide.md`\n- `info/src/content/posts/bbc-iplayer-korea-vpn-guide.md`\n- `info/src/content/posts/cambodia-vpn-guide.md`\n- `info/src/content/posts/china-travel-vpn-guide.md`\n- `info/src/content/posts/china-vpn-recommendation-top3.md`\n- `info/src/content/posts/china-vpn-safe-download-guide.md`\n- `info/src/content/posts/chrome-remote-desktop-vs-vpn-guide.md`\n- `info/src/content/posts/chzzk-abroad-watch-guide.md`\n- `info/src/content/posts/coupang-login-abroad-vpn-fix.md`\n- `info/src/content/posts/cyberghost-price-plans-guide.md`\n- `info/src/content/posts/czech-vpn-guide.md`\n- `info/src/content/posts/disney-plus-region-lock-guide.md`\n- `info/src/content/posts/europe-travel-vpn-guide.md`\n- `info/src/content/posts/expressvpn-network-lock-kill-switch-guide.md`\n- `info/src/content/posts/forticlient-vpn-remote-work-guide.md`\n- `info/src/content/posts/galaxy-vpn-settings-guide.md`\n- `info/src/content/posts/google-tv-chromecast-vpn-guide.md`\n- `info/src/content/posts/hong-kong-vpn-guide.md`\n- `info/src/content/posts/hulu-korea-availability-guide.md`\n- `info/src/content/posts/indonesia-vpn-guide.md`\n- `info/src/content/posts/ipad-vpn-connection-fix.md`\n- `info/src/content/posts/italy-vpn-guide.md`\n- `info/src/content/posts/kakao-abroad-vpn-fix.md`\n- `info/src/content/posts/korean-banking-app-abroad-vpn.md`\n- `info/src/content/posts/mexico-vpn-guide.md`\n- `info/src/content/posts/mongolia-vpn-guide.md`\n- `info/src/content/posts/morocco-vpn-guide.md`\n- `info/src/content/posts/naver-whale-vpn-guide.md`\n\n## 2. 이미 붙어 있는 제휴링크 (51건 — VPN 제휴 51건)\n\n아래 링크가 걸린 문단을 확인한다. **품절·단종된 상품을 가리키는 문장**이 있으면\nlinkmgr 로 대체 상품을 받아 교체한다. 대체할 것이 없으면 그 링크와 상품 설명을 걷어낸다.\n\n가격·재고를 단정한 문장(\"현재 O원\", \"품절 임박\", \"단 O개 남음\")은 전부 조건 표현으로 바꾼다.\n\n- `info/src/content/posts/apple-tv-vpn-setup-guide.md` — VPN 제휴\n- `info/src/content/posts/apple-tv-vpn-setup-guide.md` — VPN 제휴\n- `info/src/content/posts/chrome-remote-desktop-vs-vpn-guide.md` — VPN 제휴\n- `info/src/content/posts/cyberghost-price-plans-guide.md` — VPN 제휴\n- `info/src/content/posts/expressvpn-network-lock-kill-switch-guide.md` — VPN 제휴\n- `info/src/content/posts/forticlient-vpn-remote-work-guide.md` — VPN 제휴\n- `info/src/content/posts/google-tv-chromecast-vpn-guide.md` — VPN 제휴\n- `info/src/content/posts/google-tv-chromecast-vpn-guide.md` — VPN 제휴\n- `info/src/content/posts/hulu-korea-availability-guide.md` — VPN 제휴\n- `info/src/content/posts/nordvpn-china-connection-guide.md` — VPN 제휴\n- `info/src/content/posts/nordvpn-china-connection-guide.md` — VPN 제휴\n- `info/src/content/posts/nordvpn-china-connection-guide.md` — VPN 제휴\n- `info/src/content/posts/nordvpn-china-connection-guide.md` — VPN 제휴\n- `info/src/content/posts/nordvpn-china-connection-guide.md` — VPN 제휴\n- `info/src/content/posts/nordvpn-speed-slow-fix.md` — VPN 제휴\n- `info/src/content/posts/nordvpn-speed-slow-fix.md` — VPN 제휴\n- `info/src/content/posts/nordvpn-speed-slow-fix.md` — VPN 제휴\n- `info/src/content/posts/nordvpn-vs-protonvpn.md` — VPN 제휴\n- `info/src/content/posts/obfuscated-servers-vpn-guide.md` — VPN 제휴\n- `info/src/content/posts/obfuscated-servers-vpn-guide.md` — VPN 제휴\n- `info/src/content/posts/obfuscated-servers-vpn-guide.md` — VPN 제휴\n- `info/src/content/posts/paramount-plus-korea-guide.md` — VPN 제휴\n- `info/src/content/posts/post-quantum-vpn-encryption-guide.md` — VPN 제휴\n- `info/src/content/posts/post-quantum-vpn-encryption-guide.md` — VPN 제휴\n- `info/src/content/posts/post-quantum-vpn-encryption-guide.md` — VPN 제휴\n- `info/src/content/posts/surfshark-bypasser-split-tunneling.md` — VPN 제휴\n- `info/src/content/posts/surfshark-cancel-auto-renewal-guide.md` — VPN 제휴\n- `info/src/content/posts/surfshark-cancel-auto-renewal-guide.md` — VPN 제휴\n- `info/src/content/posts/surfshark-dedicated-ip-who-needs.md` — VPN 제휴\n- `info/src/content/posts/surfshark-install-pc-iphone-galaxy.md` — VPN 제휴\n- `info/src/content/posts/surfshark-login-fix-2026.md` — VPN 제휴\n- `info/src/content/posts/surfshark-tving-guide.md` — VPN 제휴\n- `info/src/content/posts/surfshark-tving-guide.md` — VPN 제휴\n- `info/src/content/posts/surfshark-tving-guide.md` — VPN 제휴\n- `info/src/content/posts/surfshark-vs-protonvpn.md` — VPN 제휴\n- `info/src/content/posts/surfshark-vs-protonvpn.md` — VPN 제휴\n- `info/src/content/posts/surfshark-windows-pc-install-guide.md` — VPN 제휴\n- `info/src/content/posts/surfshark-windows-pc-install-guide.md` — VPN 제휴\n- `info/src/content/posts/tubi-korea-guide.md` — VPN 제휴\n- `info/src/content/posts/tunnelbear-price-refund-guide.md` — VPN 제휴\n- … 외 11건\n\n---\n\n끝나면 `git diff --stat` 으로 무엇을 바꿨는지 출력한다."
 }
