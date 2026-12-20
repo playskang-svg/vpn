@@ -3,28 +3,42 @@
   "label": "VPN",
   "domain": "vpn.adbles.com",
   "repo": "playskang-svg/vpn",
-  "scannedAt": "2026-12-19T01:03:28.562Z",
+  "scannedAt": "2026-12-20T00:09:31.637Z",
   "pagesCrawled": 200,
-  "sitemapUrls": 250,
-  "externalChecked": 376,
+  "sitemapUrls": 258,
+  "externalChecked": 386,
   "summary": {
-    "high": 34,
-    "medium": 8,
+    "high": 32,
+    "medium": 9,
     "low": 4
   },
-  "occurrences": 46,
+  "occurrences": 45,
   "findings": [
     {
       "severity": "high",
       "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/expressvpn-router-setup-guide",
+      "page": "https://vpn.adbles.com/info/expressvpn-windows-mac-install-guide",
       "status": 404,
       "note": "내부 링크 대상이 404다"
     },
     {
       "severity": "high",
       "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/surfshark-tv-setup-guide",
+      "page": "https://vpn.adbles.com/info/expressvpn-lightway-protocol-guide",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/expressvpn-network-lock-kill-switch-guide",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/mbc-abroad-watch-guide",
       "status": 404,
       "note": "내부 링크 대상이 404다"
     },
@@ -38,7 +52,21 @@
     {
       "severity": "high",
       "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/surfshark-not-connecting-fix",
+      "page": "https://vpn.adbles.com/info/netflix-korean-account-abroad-guide",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/protonvpn-cancel-refund-guide",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/surfshark-tv-setup-guide",
       "status": 404,
       "note": "내부 링크 대상이 404다"
     },
@@ -87,13 +115,6 @@
     {
       "severity": "high",
       "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/protonvpn-free-plan-guide",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
       "page": "https://vpn.adbles.com/info/galaxy-secure-wifi-guide",
       "status": 404,
       "note": "내부 링크 대상이 404다"
@@ -122,13 +143,6 @@
     {
       "severity": "high",
       "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/protonvpn-cancel-refund-guide",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
       "page": "https://vpn.adbles.com/info/tunnelbear-price-refund-guide",
       "status": 404,
       "note": "내부 링크 대상이 404다"
@@ -144,13 +158,6 @@
       "severity": "high",
       "kind": "dead-internal-link",
       "page": "https://vpn.adbles.com/info/surfshark-korea-server-guide",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/expressvpn-lightway-protocol-guide",
       "status": 404,
       "note": "내부 링크 대상이 404다"
     },
@@ -178,20 +185,6 @@
     {
       "severity": "high",
       "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/mbc-abroad-watch-guide",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/expressvpn-windows-mac-install-guide",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
       "page": "https://vpn.adbles.com/info/windscribe-free-10gb-guide",
       "status": 404,
       "note": "내부 링크 대상이 404다"
@@ -200,13 +193,6 @@
       "severity": "high",
       "kind": "dead-internal-link",
       "page": "https://vpn.adbles.com/info/vpn-hotspot-tethering-not-shared",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/protonvpn-price-plans-guide",
       "status": 404,
       "note": "내부 링크 대상이 404다"
     },
@@ -297,6 +283,16 @@
       "severity": "medium",
       "kind": "no-meta-description",
       "page": "https://vpn.adbles.com/info/youtube-vpn-three-different-problems"
+    },
+    {
+      "severity": "medium",
+      "kind": "dead-external-link",
+      "page": "https://vpn.adbles.com/info/f1-tv-pro-korea-guide",
+      "href": "https://corp.formula1.com/coupang-play-extend-multi-year-partnership-with-formula-1-to-exclusively-broadcast-formula-1-in-south-korea",
+      "status": 475,
+      "refs": 1,
+      "text": "F1: Coupang Play extend multi-year partnership",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
     },
     {
       "severity": "medium",
