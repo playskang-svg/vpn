@@ -3,28 +3,105 @@
   "label": "VPN",
   "domain": "vpn.adbles.com",
   "repo": "playskang-svg/vpn",
-  "scannedAt": "2026-12-20T00:09:31.637Z",
+  "scannedAt": "2026-12-21T00:52:04.242Z",
   "pagesCrawled": 200,
-  "sitemapUrls": 258,
-  "externalChecked": 386,
+  "sitemapUrls": 266,
+  "externalChecked": 399,
   "summary": {
-    "high": 32,
+    "high": 40,
     "medium": 9,
-    "low": 4
+    "low": 5
   },
-  "occurrences": 45,
+  "occurrences": 54,
   "findings": [
     {
       "severity": "high",
       "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/expressvpn-windows-mac-install-guide",
+      "page": "https://vpn.adbles.com/info/nhk-world-japan-korea-guide",
       "status": 404,
       "note": "내부 링크 대상이 404다"
     },
     {
       "severity": "high",
       "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/expressvpn-lightway-protocol-guide",
+      "page": "https://vpn.adbles.com/info/hulu-korea-availability-guide",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/naver-overseas-login-block-guide",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/nexon-overseas-login-block-guide",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/tving-abroad-watch-guide",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/naver-series-on-abroad-guide",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/melon-abroad-guide",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/maplestory-abroad-play-guide",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/surfshark-cancel-auto-renewal-guide",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/surfshark-price-plans-guide",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/windows-vpn-error-809-691-fix",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/vpn-certificate-date-time-error-fix",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/linux-ubuntu-vpn-setup-guide",
       "status": 404,
       "note": "내부 링크 대상이 404다"
     },
@@ -73,13 +150,6 @@
     {
       "severity": "high",
       "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/surfshark-price-plans-guide",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
       "page": "https://vpn.adbles.com/info/saudi-arabia-vpn-guide",
       "status": 404,
       "note": "내부 링크 대상이 404다"
@@ -116,13 +186,6 @@
       "severity": "high",
       "kind": "dead-internal-link",
       "page": "https://vpn.adbles.com/info/galaxy-secure-wifi-guide",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/tving-abroad-watch-guide",
       "status": 404,
       "note": "내부 링크 대상이 404다"
     },
@@ -213,13 +276,6 @@
     {
       "severity": "high",
       "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/nhk-world-japan-korea-guide",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
       "page": "https://vpn.adbles.com/info/vpn-mobile-data-5g-disconnect-fix",
       "status": 404,
       "note": "내부 링크 대상이 404다"
@@ -287,21 +343,21 @@
     {
       "severity": "medium",
       "kind": "dead-external-link",
-      "page": "https://vpn.adbles.com/info/f1-tv-pro-korea-guide",
-      "href": "https://corp.formula1.com/coupang-play-extend-multi-year-partnership-with-formula-1-to-exclusively-broadcast-formula-1-in-south-korea",
-      "status": 475,
-      "refs": 1,
-      "text": "F1: Coupang Play extend multi-year partnership",
+      "page": "https://vpn.adbles.com/info/korean-sites-overseas-ip-block-guide",
+      "href": "https://notice.naver.com/notices/CHZZK/16137",
+      "status": 404,
+      "refs": 2,
+      "text": "치지직 공지",
       "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
     },
     {
       "severity": "medium",
       "kind": "dead-external-link",
-      "page": "https://vpn.adbles.com/info/chzzk-abroad-watch-guide",
-      "href": "https://notice.naver.com/notices/CHZZK/16137",
-      "status": 404,
+      "page": "https://vpn.adbles.com/info/f1-tv-pro-korea-guide",
+      "href": "https://corp.formula1.com/coupang-play-extend-multi-year-partnership-with-formula-1-to-exclusively-broadcast-formula-1-in-south-korea",
+      "status": 475,
       "refs": 1,
-      "text": "치지직 공지",
+      "text": "F1: Coupang Play extend multi-year partnership",
       "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
     },
     {
@@ -313,6 +369,13 @@
       "refs": 1,
       "text": "유튜브 고객센터",
       "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
+    },
+    {
+      "severity": "low",
+      "kind": "title-too-long",
+      "page": "https://vpn.adbles.com/info/vpn-authentication-failed-fix",
+      "title": "VPN 인증 실패(AUTH_FAILED·오류 691) 원인과 해결: 계정 비밀번호를 넣으면 안 되는 곳 | VPN Good Choice",
+      "length": 75
     },
     {
       "severity": "low",
