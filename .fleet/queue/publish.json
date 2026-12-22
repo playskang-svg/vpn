@@ -5,8 +5,8 @@
   "repo": "playskang-svg/vpn",
   "type": "publish",
   "createdAt": "2026-12-20T21:56:25.463Z",
-  "updatedAt": "2026-12-22T01:01:14.481Z",
-  "createdBy": "actions/50940071455",
+  "updatedAt": "2026-12-22T23:32:47.380Z",
+  "createdBy": "actions/51198013538",
   "titles": [
     {
       "keyword": "NORDVPN환불",
@@ -347,6 +347,106 @@
       "site": "vpn",
       "domain": "vpn.adbles.com",
       "keyword": "중국무료VPN",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "한국인터넷진흥원 (KISA 보호나라)",
+          "url": "https://www.boho.or.kr"
+        },
+        {
+          "name": "방송통신심의위원회",
+          "url": "https://www.kocsc.or.kr"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-22T23:32:47.172Z",
+      "site": "vpn",
+      "domain": "vpn.adbles.com",
+      "keyword": "NORDVPN환불",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "한국인터넷진흥원 (KISA 보호나라)",
+          "url": "https://www.boho.or.kr"
+        },
+        {
+          "name": "방송통신심의위원회",
+          "url": "https://www.kocsc.or.kr"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-22T23:32:47.220Z",
+      "site": "vpn",
+      "domain": "vpn.adbles.com",
+      "keyword": "중국여행VPN",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "한국인터넷진흥원 (KISA 보호나라)",
+          "url": "https://www.boho.or.kr"
+        },
+        {
+          "name": "방송통신심의위원회",
+          "url": "https://www.kocsc.or.kr"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-22T23:32:47.264Z",
+      "site": "vpn",
+      "domain": "vpn.adbles.com",
+      "keyword": "노드VPN무료",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "한국인터넷진흥원 (KISA 보호나라)",
+          "url": "https://www.boho.or.kr"
+        },
+        {
+          "name": "방송통신심의위원회",
+          "url": "https://www.kocsc.or.kr"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-22T23:32:47.305Z",
+      "site": "vpn",
+      "domain": "vpn.adbles.com",
+      "keyword": "중국무료VPN",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "한국인터넷진흥원 (KISA 보호나라)",
+          "url": "https://www.boho.or.kr"
+        },
+        {
+          "name": "방송통신심의위원회",
+          "url": "https://www.kocsc.or.kr"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-22T23:32:47.346Z",
+      "site": "vpn",
+      "domain": "vpn.adbles.com",
+      "keyword": "PC무료VPN",
       "slug": null,
       "internal": [],
       "external": [
