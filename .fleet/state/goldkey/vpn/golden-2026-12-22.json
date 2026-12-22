@@ -1,6 +1,6 @@
 {
   "site": "vpn",
-  "scoredAt": "2026-12-22T01:01:13.659Z",
+  "scoredAt": "2026-12-22T23:32:46.656Z",
   "rows": [
     {
       "keyword": "NORDVPN환불",
@@ -32,9 +32,9 @@
     {
       "keyword": "중국여행VPN",
       "from": "VPN",
-      "volume": 380,
+      "volume": 370,
       "volumePc": 70,
-      "volumeMobile": 310,
+      "volumeMobile": 300,
       "adComp": "높음",
       "adDepth": 10,
       "hasWebBlock": true,
@@ -55,8 +55,8 @@
     {
       "keyword": "노드VPN무료",
       "from": "VPN",
-      "volume": 260,
-      "volumePc": 90,
+      "volume": 270,
+      "volumePc": 100,
       "volumeMobile": 170,
       "adComp": "낮음",
       "adDepth": 1,
@@ -80,10 +80,33 @@
       "incumbent": "전문사이트"
     },
     {
+      "keyword": "중국무료VPN",
+      "from": "VPN",
+      "volume": 260,
+      "volumePc": 40,
+      "volumeMobile": 220,
+      "adComp": "중간",
+      "adDepth": 8,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.trvlogue.com",
+          5
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 0,
+      "ourRank": null,
+      "domainCount": 1,
+      "grade": "1위가능",
+      "why": "질의어를 정면으로 겨냥한 글이 없다 · 1위 전문사이트(www.trvlogue.com)",
+      "incumbent": "전문사이트"
+    },
+    {
       "keyword": "PC무료VPN",
       "from": "VPN",
-      "volume": 210,
-      "volumePc": 180,
+      "volume": 200,
+      "volumePc": 170,
       "volumeMobile": 30,
       "adComp": "높음",
       "adDepth": 8,
@@ -109,51 +132,28 @@
     {
       "keyword": "아이폰무료VPN",
       "from": "VPN",
-      "volume": 210,
+      "volume": 200,
       "volumePc": 40,
-      "volumeMobile": 170,
+      "volumeMobile": 160,
       "adComp": "높음",
       "adDepth": 10,
       "hasWebBlock": true,
       "top": [
         [
-          "ko.a7la-home.com",
-          2
+          "www.top10vpn.com",
+          8
         ],
         [
-          "www.top10vpn.com",
-          7
+          "tip.sinnyeosa.com",
+          9
         ]
       ],
       "bigCount": 0,
-      "targeted": 1,
+      "targeted": 2,
       "ourRank": null,
       "domainCount": 2,
       "grade": "상위가능",
-      "why": "겨냥한 글 1건 · 1위 전문사이트(ko.a7la-home.com)",
-      "incumbent": "전문사이트"
-    },
-    {
-      "keyword": "중국무료VPN",
-      "from": "VPN",
-      "volume": 260,
-      "volumePc": 40,
-      "volumeMobile": 220,
-      "adComp": "중간",
-      "adDepth": 8,
-      "hasWebBlock": true,
-      "top": [
-        [
-          "www.trvlogue.com",
-          5
-        ]
-      ],
-      "bigCount": 0,
-      "targeted": 1,
-      "ourRank": null,
-      "domainCount": 1,
-      "grade": "상위가능",
-      "why": "겨냥한 글 1건 · 1위 전문사이트(www.trvlogue.com)",
+      "why": "겨냥한 글 2건 · 1위 전문사이트(www.top10vpn.com)",
       "incumbent": "전문사이트"
     },
     {
@@ -171,16 +171,16 @@
           1
         ],
         [
-          "veepn.com",
-          1
+          "surfshark.com",
+          2
         ],
         [
           "freevpnplanet.com",
           2
         ],
         [
-          "turbovpn.com",
-          3
+          "veepn.com",
+          4
         ]
       ],
       "bigCount": 0,
@@ -194,8 +194,8 @@
     {
       "keyword": "노트북VPN",
       "from": "VPN",
-      "volume": 230,
-      "volumePc": 140,
+      "volume": 240,
+      "volumePc": 150,
       "volumeMobile": 90,
       "adComp": "높음",
       "adDepth": 8,
@@ -215,41 +215,10 @@
       "incumbent": "전문사이트"
     },
     {
-      "keyword": "PCVPN",
-      "from": "VPN",
-      "volume": 550,
-      "volumePc": 490,
-      "volumeMobile": 60,
-      "adComp": "높음",
-      "adDepth": 10,
-      "hasWebBlock": true,
-      "top": [
-        [
-          "nordvpn.com",
-          1
-        ],
-        [
-          "www.avg.com",
-          2
-        ],
-        [
-          "www.itopvpn.com",
-          3
-        ]
-      ],
-      "bigCount": 0,
-      "targeted": 1,
-      "ourRank": null,
-      "domainCount": 3,
-      "grade": "상위가능",
-      "why": "겨냥한 글 1건 · 1위 전문사이트(nordvpn.com)",
-      "incumbent": "전문사이트"
-    },
-    {
       "keyword": "한전VPN",
       "from": "VPN",
-      "volume": 550,
-      "volumePc": 500,
+      "volume": 570,
+      "volumePc": 520,
       "volumeMobile": 50,
       "adComp": "중간",
       "adDepth": 2,
@@ -297,38 +266,61 @@
       "incumbent": "전문사이트"
     },
     {
+      "keyword": "PCVPN",
+      "from": "VPN",
+      "volume": 550,
+      "volumePc": 490,
+      "volumeMobile": 60,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "nordvpn.com",
+          1
+        ],
+        [
+          "www.avg.com",
+          2
+        ],
+        [
+          "www.itopvpn.com",
+          3
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 1,
+      "ourRank": null,
+      "domainCount": 3,
+      "grade": "상위가능",
+      "why": "겨냥한 글 1건 · 1위 전문사이트(nordvpn.com)",
+      "incumbent": "전문사이트"
+    },
+    {
       "keyword": "개인정보보호교육자료",
       "from": "오픈VPN",
-      "volume": 1290,
-      "volumePc": 1260,
+      "volume": 1340,
+      "volumePc": 1310,
       "volumeMobile": 30,
       "adComp": "높음",
       "adDepth": 10,
       "hasWebBlock": true,
       "top": [
         [
-          "gnei.gne.go.kr",
+          "www.privacy.go.kr",
           1
         ],
         [
           "privacy.moe.go.kr",
-          1
-        ],
-        [
-          "www.privacy.go.kr",
           2
-        ],
-        [
-          "www.opa.or.kr",
-          5
         ]
       ],
       "bigCount": 0,
-      "targeted": 9,
+      "targeted": 7,
       "ourRank": null,
-      "domainCount": 4,
+      "domainCount": 2,
       "grade": "경쟁있음",
-      "why": "겨냥한 글 9건 · 1위 관공서(gnei.gne.go.kr)",
+      "why": "겨냥한 글 7건 · 1위 관공서(www.privacy.go.kr)",
       "incumbent": "관공서"
     },
     {
@@ -342,23 +334,31 @@
       "hasWebBlock": true,
       "top": [
         [
+          "nordvpn.com",
+          2
+        ],
+        [
+          "freevpnplanet.com",
+          3
+        ],
+        [
           "surfshark.com",
-          1
+          6
         ]
       ],
       "bigCount": 0,
       "targeted": 3,
       "ourRank": null,
-      "domainCount": 1,
+      "domainCount": 3,
       "grade": "경쟁있음",
-      "why": "겨냥한 글 3건 · 1위 전문사이트(surfshark.com)",
+      "why": "겨냥한 글 3건 · 1위 전문사이트(nordvpn.com)",
       "incumbent": "전문사이트"
     },
     {
       "keyword": "무료VPN어플",
       "from": "VPN",
-      "volume": 1360,
-      "volumePc": 350,
+      "volume": 1370,
+      "volumePc": 360,
       "volumeMobile": 1010,
       "adComp": "높음",
       "adDepth": 10,
@@ -377,55 +377,28 @@
           2
         ],
         [
-          "vpn-free.co.kr",
+          "netxhack.com",
           3
         ],
         [
-          "appbiabi.com",
+          "vpn-free.co.kr",
           4
-        ],
-        [
-          "netxhack.com",
-          5
         ]
       ],
       "bigCount": 0,
-      "targeted": 12,
+      "targeted": 7,
       "ourRank": null,
-      "domainCount": 6,
+      "domainCount": 5,
       "grade": "경쟁있음",
-      "why": "겨냥한 글 12건 · 1위 전문사이트(nordvpn.com)",
-      "incumbent": "전문사이트"
-    },
-    {
-      "keyword": "VPN무료체험",
-      "from": "VPN",
-      "volume": 540,
-      "volumePc": 260,
-      "volumeMobile": 280,
-      "adComp": "높음",
-      "adDepth": 10,
-      "hasWebBlock": true,
-      "top": [
-        [
-          "nordvpn.com",
-          1
-        ]
-      ],
-      "bigCount": 0,
-      "targeted": 9,
-      "ourRank": null,
-      "domainCount": 1,
-      "grade": "경쟁있음",
-      "why": "겨냥한 글 9건 · 1위 전문사이트(nordvpn.com)",
+      "why": "겨냥한 글 7건 · 1위 전문사이트(nordvpn.com)",
       "incumbent": "전문사이트"
     },
     {
       "keyword": "넷플릭스VPN",
       "from": "VPN할인",
-      "volume": 510,
+      "volume": 490,
       "volumePc": 60,
-      "volumeMobile": 450,
+      "volumeMobile": 430,
       "adComp": "중간",
       "adDepth": 7,
       "hasWebBlock": true,
@@ -436,18 +409,18 @@
         ]
       ],
       "bigCount": 0,
-      "targeted": 9,
+      "targeted": 6,
       "ourRank": null,
       "domainCount": 1,
       "grade": "경쟁있음",
-      "why": "겨냥한 글 9건 · 1위 전문사이트(help.netflix.com)",
+      "why": "겨냥한 글 6건 · 1위 전문사이트(help.netflix.com)",
       "incumbent": "전문사이트"
     },
     {
       "keyword": "IP주소변경",
       "from": "VPN",
-      "volume": 1160,
-      "volumePc": 650,
+      "volume": 1170,
+      "volumePc": 660,
       "volumeMobile": 510,
       "adComp": "높음",
       "adDepth": 10,
@@ -459,19 +432,19 @@
         ]
       ],
       "bigCount": 0,
-      "targeted": 12,
+      "targeted": 11,
       "ourRank": null,
       "domainCount": 1,
       "grade": "경쟁있음",
-      "why": "겨냥한 글 12건 · 1위 전문사이트(itmanual.net)",
+      "why": "겨냥한 글 11건 · 1위 전문사이트(itmanual.net)",
       "incumbent": "전문사이트"
     },
     {
       "keyword": "아이폰VPN",
       "from": "VPN",
-      "volume": 970,
-      "volumePc": 260,
-      "volumeMobile": 710,
+      "volume": 990,
+      "volumePc": 270,
+      "volumeMobile": 720,
       "adComp": "높음",
       "adDepth": 10,
       "hasWebBlock": true,
@@ -490,18 +463,18 @@
         ]
       ],
       "bigCount": 0,
-      "targeted": 7,
+      "targeted": 6,
       "ourRank": null,
       "domainCount": 3,
       "grade": "경쟁있음",
-      "why": "겨냥한 글 7건 · 1위 전문사이트(ko.vpnmentor.com)",
+      "why": "겨냥한 글 6건 · 1위 전문사이트(ko.vpnmentor.com)",
       "incumbent": "전문사이트"
     },
     {
       "keyword": "SSLVPN",
       "from": "VPN",
-      "volume": 380,
-      "volumePc": 260,
+      "volume": 400,
+      "volumePc": 280,
       "volumeMobile": 120,
       "adComp": "높음",
       "adDepth": 10,
@@ -513,23 +486,31 @@
         ],
         [
           "www.axgate.com",
+          1
+        ],
+        [
+          "www.gabiacloud.com",
+          2
+        ],
+        [
+          "www.ncloud.com",
           2
         ]
       ],
       "bigCount": 0,
-      "targeted": 22,
+      "targeted": 24,
       "ourRank": null,
-      "domainCount": 2,
+      "domainCount": 4,
       "grade": "경쟁있음",
-      "why": "겨냥한 글 22건 · 1위 관공서(evpn.sje.go.kr)",
+      "why": "겨냥한 글 24건 · 1위 관공서(evpn.sje.go.kr)",
       "incumbent": "관공서"
     },
     {
       "keyword": "모바일VPN",
       "from": "VPN",
-      "volume": 210,
+      "volume": 220,
       "volumePc": 90,
-      "volumeMobile": 120,
+      "volumeMobile": 130,
       "adComp": "높음",
       "adDepth": 10,
       "hasWebBlock": true,
@@ -540,23 +521,23 @@
         ],
         [
           "www.tenorshare.kr",
-          3
+          4
         ]
       ],
       "bigCount": 0,
-      "targeted": 6,
+      "targeted": 5,
       "ourRank": null,
       "domainCount": 2,
       "grade": "경쟁있음",
-      "why": "겨냥한 글 6건 · 1위 전문사이트(surfshark.com)",
+      "why": "겨냥한 글 5건 · 1위 전문사이트(surfshark.com)",
       "incumbent": "전문사이트"
     },
     {
       "keyword": "VPN무료",
       "from": "VPN",
-      "volume": 1230,
-      "volumePc": 730,
-      "volumeMobile": 500,
+      "volume": 1200,
+      "volumePc": 720,
+      "volumeMobile": 480,
       "adComp": "높음",
       "adDepth": 10,
       "hasWebBlock": true,
@@ -564,49 +545,26 @@
         [
           "nordvpn.com",
           1
+        ],
+        [
+          "www.opera.com",
+          1
         ]
       ],
       "bigCount": 0,
       "targeted": 3,
       "ourRank": null,
-      "domainCount": 1,
+      "domainCount": 2,
       "grade": "경쟁있음",
       "why": "겨냥한 글 3건 · 1위 전문사이트(nordvpn.com)",
       "incumbent": "전문사이트"
     },
     {
-      "keyword": "일본VPN",
-      "from": "VPN",
-      "volume": 1040,
-      "volumePc": 480,
-      "volumeMobile": 560,
-      "adComp": "높음",
-      "adDepth": 9,
-      "hasWebBlock": true,
-      "top": [
-        [
-          "protonvpn.com",
-          1
-        ],
-        [
-          "namu.wiki",
-          3
-        ]
-      ],
-      "bigCount": 1,
-      "targeted": 7,
-      "ourRank": null,
-      "domainCount": 2,
-      "grade": "경쟁있음",
-      "why": "겨냥한 글 7건 · 1위 전문사이트(protonvpn.com)",
-      "incumbent": "전문사이트"
-    },
-    {
       "keyword": "한국VPN",
       "from": "VPN",
-      "volume": 980,
+      "volume": 1010,
       "volumePc": 310,
-      "volumeMobile": 670,
+      "volumeMobile": 700,
       "adComp": "높음",
       "adDepth": 10,
       "hasWebBlock": true,
@@ -627,8 +585,8 @@
     {
       "keyword": "VPN어플",
       "from": "VPN",
-      "volume": 340,
-      "volumePc": 220,
+      "volume": 350,
+      "volumePc": 230,
       "volumeMobile": 120,
       "adComp": "높음",
       "adDepth": 10,
@@ -639,63 +597,67 @@
           1
         ],
         [
-          "www.expressvpn.com",
+          "appbiabi.com",
           1
         ],
         [
-          "appbiabi.com",
+          "surfshark.com",
           2
         ],
         [
-          "surfshark.com",
+          "hide.me",
           3
         ],
         [
-          "hide.me",
-          4
-        ],
-        [
           "kr.uptodown.com",
-          5
+          4
         ]
       ],
       "bigCount": 0,
-      "targeted": 3,
+      "targeted": 8,
       "ourRank": null,
-      "domainCount": 6,
+      "domainCount": 5,
       "grade": "경쟁있음",
-      "why": "겨냥한 글 3건 · 1위 전문사이트(nordvpn.com)",
+      "why": "겨냥한 글 8건 · 1위 전문사이트(nordvpn.com)",
       "incumbent": "전문사이트"
     },
     {
       "keyword": "인도VPN",
       "from": "VPN",
       "volume": 280,
-      "volumePc": 100,
-      "volumeMobile": 180,
+      "volumePc": 110,
+      "volumeMobile": 170,
       "adComp": "중간",
       "adDepth": 8,
       "hasWebBlock": true,
       "top": [
         [
+          "turbovpn.com",
+          1
+        ],
+        [
           "protonvpn.com",
           1
         ],
         [
-          "turbovpn.com",
+          "www.steganos.com",
           2
         ],
         [
-          "www.steganos.com",
+          "memoristar.com",
           3
+        ],
+        [
+          "www.expressvpn.com",
+          4
         ]
       ],
       "bigCount": 0,
-      "targeted": 14,
+      "targeted": 7,
       "ourRank": null,
-      "domainCount": 3,
+      "domainCount": 5,
       "grade": "경쟁있음",
-      "why": "겨냥한 글 14건 · 1위 전문사이트(protonvpn.com)",
+      "why": "겨냥한 글 7건 · 1위 전문사이트(turbovpn.com)",
       "incumbent": "전문사이트"
     },
     {
@@ -714,11 +676,11 @@
         ]
       ],
       "bigCount": 1,
-      "targeted": 15,
+      "targeted": 14,
       "ourRank": null,
       "domainCount": 1,
       "grade": "경쟁있음",
-      "why": "겨냥한 글 15건 · 1위 백과(namu.wiki)",
+      "why": "겨냥한 글 14건 · 1위 백과(namu.wiki)",
       "incumbent": "백과"
     },
     {
@@ -752,6 +714,10 @@
           3
         ],
         [
+          "youngsam.net",
+          4
+        ],
+        [
           "namu.wiki",
           5
         ]
@@ -759,7 +725,7 @@
       "bigCount": 2,
       "targeted": 18,
       "ourRank": null,
-      "domainCount": 6,
+      "domainCount": 7,
       "grade": "경쟁있음",
       "why": "겨냥한 글 18건 · 1위 전문사이트(www.wireguard.com)",
       "incumbent": "전문사이트"
@@ -777,29 +743,21 @@
         [
           "www.soosanint.com",
           1
-        ],
-        [
-          "ipmonster.net",
-          1
-        ],
-        [
-          "www.cleanip.net",
-          3
         ]
       ],
       "bigCount": 0,
-      "targeted": 8,
+      "targeted": 7,
       "ourRank": null,
-      "domainCount": 3,
+      "domainCount": 1,
       "grade": "경쟁있음",
-      "why": "겨냥한 글 8건 · 1위 전문사이트(www.soosanint.com)",
+      "why": "겨냥한 글 7건 · 1위 전문사이트(www.soosanint.com)",
       "incumbent": "전문사이트"
     },
     {
       "keyword": "미국VPN",
       "from": "VPN",
-      "volume": 220,
-      "volumePc": 110,
+      "volume": 210,
+      "volumePc": 100,
       "volumeMobile": 110,
       "adComp": "중간",
       "adDepth": 8,
@@ -824,16 +782,12 @@
         [
           "www.bohumpixel.com",
           3
-        ],
-        [
-          "hide.me",
-          4
         ]
       ],
       "bigCount": 0,
       "targeted": 13,
       "ourRank": null,
-      "domainCount": 6,
+      "domainCount": 5,
       "grade": "경쟁있음",
       "why": "겨냥한 글 13건 · 1위 전문사이트(veepn.com)",
       "incumbent": "전문사이트"
@@ -841,8 +795,8 @@
     {
       "keyword": "서프샤크",
       "from": "엑스프레스VPN",
-      "volume": 1260,
-      "volumePc": 780,
+      "volume": 1240,
+      "volumePc": 760,
       "volumeMobile": 480,
       "adComp": "중간",
       "adDepth": 2,
@@ -853,27 +807,31 @@
           1
         ],
         [
+          "support.surfshark.com",
+          1
+        ],
+        [
           "namu.wiki",
           2
         ],
         [
-          "support.surfshark.com",
-          3
+          "buffget.com",
+          2
         ]
       ],
       "bigCount": 1,
-      "targeted": 23,
+      "targeted": 22,
       "ourRank": null,
-      "domainCount": 3,
+      "domainCount": 4,
       "grade": "경쟁있음",
-      "why": "겨냥한 글 23건 · 1위 전문사이트(surfshark.com)",
+      "why": "겨냥한 글 22건 · 1위 전문사이트(surfshark.com)",
       "incumbent": "전문사이트"
     },
     {
       "keyword": "킬스위치",
       "from": "VPN느림",
-      "volume": 980,
-      "volumePc": 260,
+      "volume": 990,
+      "volumePc": 270,
       "volumeMobile": 720,
       "adComp": "낮음",
       "adDepth": 0,
@@ -888,16 +846,16 @@
           2
         ],
         [
-          "twitter.com",
-          2
-        ],
-        [
           "www.instagram.com",
           3
         ],
         [
+          "twitter.com",
+          4
+        ],
+        [
           "tv.apple.com",
-          3
+          5
         ]
       ],
       "bigCount": 2,
@@ -911,9 +869,9 @@
     {
       "keyword": "OPENVPN",
       "from": "VPN",
-      "volume": 550,
+      "volume": 560,
       "volumePc": 350,
-      "volumeMobile": 200,
+      "volumeMobile": 210,
       "adComp": "중간",
       "adDepth": 8,
       "hasWebBlock": true,
@@ -941,16 +899,12 @@
         [
           "ko.wikipedia.org",
           2
-        ],
-        [
-          "play.google.com",
-          3
         ]
       ],
       "bigCount": 3,
       "targeted": 0,
       "ourRank": null,
-      "domainCount": 7,
+      "domainCount": 6,
       "grade": "경쟁높음",
       "why": "대형 플랫폼 3곳 상위",
       "incumbent": "전문사이트"
@@ -958,9 +912,9 @@
     {
       "keyword": "해외에서한국VPN",
       "from": "VPN",
-      "volume": 550,
+      "volume": 540,
       "volumePc": 150,
-      "volumeMobile": 400,
+      "volumeMobile": 390,
       "adComp": "높음",
       "adDepth": 10,
       "hasWebBlock": false,
@@ -975,8 +929,8 @@
     {
       "keyword": "중국VPN추천",
       "from": "VPN",
-      "volume": 660,
-      "volumePc": 160,
+      "volume": 670,
+      "volumePc": 170,
       "volumeMobile": 500,
       "adComp": "높음",
       "adDepth": 10,
@@ -990,11 +944,28 @@
       "why": "웹사이트 블록 없음(블로그·카페 위주)"
     },
     {
+      "keyword": "VPN무료체험",
+      "from": "VPN",
+      "volume": 540,
+      "volumePc": 270,
+      "volumeMobile": 270,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": false,
+      "top": [],
+      "bigCount": 0,
+      "targeted": 9,
+      "ourRank": null,
+      "domainCount": 0,
+      "grade": "진입불가",
+      "why": "웹사이트 블록 없음(블로그·카페 위주)"
+    },
+    {
       "keyword": "한국무료VPN",
       "from": "VPN",
-      "volume": 390,
+      "volume": 380,
       "volumePc": 130,
-      "volumeMobile": 260,
+      "volumeMobile": 250,
       "adComp": "높음",
       "adDepth": 10,
       "hasWebBlock": false,
@@ -1009,9 +980,9 @@
     {
       "keyword": "무료한국VPN",
       "from": "VPN",
-      "volume": 360,
+      "volume": 380,
       "volumePc": 70,
-      "volumeMobile": 290,
+      "volumeMobile": 310,
       "adComp": "높음",
       "adDepth": 10,
       "hasWebBlock": false,
@@ -1026,9 +997,9 @@
     {
       "keyword": "유료VPN추천",
       "from": "VPN",
-      "volume": 350,
+      "volume": 340,
       "volumePc": 150,
-      "volumeMobile": 200,
+      "volumeMobile": 190,
       "adComp": "높음",
       "adDepth": 10,
       "hasWebBlock": false,
@@ -1043,9 +1014,9 @@
     {
       "keyword": "VPN프로그램",
       "from": "VPN",
-      "volume": 260,
+      "volume": 250,
       "volumePc": 60,
-      "volumeMobile": 200,
+      "volumeMobile": 190,
       "adComp": "높음",
       "adDepth": 10,
       "hasWebBlock": false,
@@ -1058,17 +1029,34 @@
       "why": "웹사이트 블록 없음(블로그·카페 위주)"
     },
     {
+      "keyword": "일본VPN",
+      "from": "VPN",
+      "volume": 1040,
+      "volumePc": 480,
+      "volumeMobile": 560,
+      "adComp": "높음",
+      "adDepth": 9,
+      "hasWebBlock": false,
+      "top": [],
+      "bigCount": 0,
+      "targeted": 4,
+      "ourRank": null,
+      "domainCount": 0,
+      "grade": "진입불가",
+      "why": "웹사이트 블록 없음(블로그·카페 위주)"
+    },
+    {
       "keyword": "VPN우회",
       "from": "VPN",
-      "volume": 440,
-      "volumePc": 180,
-      "volumeMobile": 260,
+      "volume": 460,
+      "volumePc": 190,
+      "volumeMobile": 270,
       "adComp": "높음",
       "adDepth": 10,
       "hasWebBlock": false,
       "top": [],
       "bigCount": 0,
-      "targeted": 3,
+      "targeted": 1,
       "ourRank": null,
       "domainCount": 0,
       "grade": "진입불가",
@@ -1078,14 +1066,14 @@
       "keyword": "VPN가격",
       "from": "VPN",
       "volume": 320,
-      "volumePc": 180,
-      "volumeMobile": 140,
+      "volumePc": 190,
+      "volumeMobile": 130,
       "adComp": "높음",
       "adDepth": 10,
       "hasWebBlock": false,
       "top": [],
       "bigCount": 0,
-      "targeted": 13,
+      "targeted": 11,
       "ourRank": null,
       "domainCount": 0,
       "grade": "진입불가",
@@ -1094,9 +1082,9 @@
     {
       "keyword": "VPN앱",
       "from": "VPN",
-      "volume": 520,
-      "volumePc": 180,
-      "volumeMobile": 340,
+      "volume": 540,
+      "volumePc": 190,
+      "volumeMobile": 350,
       "adComp": "높음",
       "adDepth": 10,
       "hasWebBlock": false,
