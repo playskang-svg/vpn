@@ -3,21 +3,21 @@
   "label": "VPN",
   "domain": "vpn.adbles.com",
   "repo": "playskang-svg/vpn",
-  "scannedAt": "2026-12-23T01:59:54.650Z",
+  "scannedAt": "2026-12-24T02:03:58.710Z",
   "pagesCrawled": 200,
-  "sitemapUrls": 282,
-  "externalChecked": 417,
+  "sitemapUrls": 290,
+  "externalChecked": 429,
   "summary": {
-    "high": 42,
-    "medium": 7,
-    "low": 11
+    "high": 38,
+    "medium": 12,
+    "low": 9
   },
-  "occurrences": 60,
+  "occurrences": 59,
   "findings": [
     {
       "severity": "high",
       "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/surfshark-refund-guide",
+      "page": "https://vpn.adbles.com/info/surfshark-iphone-android-setup-guide",
       "status": 404,
       "note": "내부 링크 대상이 404다"
     },
@@ -25,6 +25,34 @@
       "severity": "high",
       "kind": "dead-internal-link",
       "page": "https://vpn.adbles.com/info/galaxy-vpn-settings-guide",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/nexon-overseas-login-block-guide",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/windows-vpn-error-809-691-fix",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/mac-vpn-settings-guide",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/surfshark-refund-guide",
       "status": 404,
       "note": "내부 링크 대상이 404다"
     },
@@ -39,13 +67,6 @@
       "severity": "high",
       "kind": "dead-internal-link",
       "page": "https://vpn.adbles.com/info/uk-vpn-guide",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/maplestory-abroad-play-guide",
       "status": 404,
       "note": "내부 링크 대상이 404다"
     },
@@ -67,13 +88,6 @@
       "severity": "high",
       "kind": "dead-internal-link",
       "page": "https://vpn.adbles.com/info/opera-free-vpn-guide",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/nexon-overseas-login-block-guide",
       "status": 404,
       "note": "내부 링크 대상이 404다"
     },
@@ -157,20 +171,6 @@
     {
       "severity": "high",
       "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/windows-vpn-error-809-691-fix",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/vpn-certificate-date-time-error-fix",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
       "page": "https://vpn.adbles.com/info/linux-ubuntu-vpn-setup-guide",
       "status": 404,
       "note": "내부 링크 대상이 404다"
@@ -199,13 +199,6 @@
     {
       "severity": "high",
       "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/protonvpn-cancel-refund-guide",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
       "page": "https://vpn.adbles.com/info/surfshark-tv-setup-guide",
       "status": 404,
       "note": "내부 링크 대상이 404다"
@@ -221,20 +214,6 @@
       "severity": "high",
       "kind": "dead-internal-link",
       "page": "https://vpn.adbles.com/info/qatar-vpn-guide",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/nba-league-pass-korea-guide",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/mlb-tv-korea-guide",
       "status": 404,
       "note": "내부 링크 대상이 404다"
     },
@@ -263,13 +242,6 @@
       "severity": "high",
       "kind": "dead-internal-link",
       "page": "https://vpn.adbles.com/info/us-ott-korea-availability-checklist",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/mexico-vpn-guide",
       "status": 404,
       "note": "내부 링크 대상이 404다"
     },
@@ -307,6 +279,15 @@
       "page": "https://vpn.adbles.com/info/windows-hotspot-vpn-share-console",
       "status": 404,
       "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "medium",
+      "kind": "http-to-https",
+      "page": "https://vpn.adbles.com/info/mexico-vpn-guide",
+      "href": "http://freedomhouse.org/country/mexico/freedom-net/2025",
+      "text": "Freedom House 멕시코 2025",
+      "nav": false,
+      "note": "http 링크. https로 올려야 한다"
     },
     {
       "severity": "medium",
@@ -356,6 +337,46 @@
     {
       "severity": "medium",
       "kind": "dead-external-link",
+      "page": "https://vpn.adbles.com/info/mlb-tv-korea-guide",
+      "href": "https://support.mlb.com/s/article/How-do-I-purchase-MLB-TV-outside-the-US-market",
+      "status": 404,
+      "refs": 1,
+      "text": "MLB 고객센터: How do I purchase MLB.TV outside the US market?",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
+    },
+    {
+      "severity": "medium",
+      "kind": "dead-external-link",
+      "page": "https://vpn.adbles.com/info/mlb-tv-korea-guide",
+      "href": "https://support.mlb.com/s/article/MLB-TV-Game-Availability",
+      "status": 404,
+      "refs": 1,
+      "text": "MLB 고객센터: MLB.TV Game Availability",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
+    },
+    {
+      "severity": "medium",
+      "kind": "dead-external-link",
+      "page": "https://vpn.adbles.com/info/mlb-tv-korea-guide",
+      "href": "https://support.mlb.com/s/article/MLBTV-Blackout-Policy",
+      "status": 404,
+      "refs": 1,
+      "text": "MLB 고객센터: MLB.TV Blackout Policy",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
+    },
+    {
+      "severity": "medium",
+      "kind": "dead-external-link",
+      "page": "https://vpn.adbles.com/info/vpn-certain-app-not-working-fix",
+      "href": "https://support.nordvpn.com/hc/en-us/articles/19618692366865-What-is-Split-Tunneling-and-how-to-use-it-with-NordVPN",
+      "status": 404,
+      "refs": 1,
+      "text": "NordVPN 고객지원: 분할 터널링 사용법",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
+    },
+    {
+      "severity": "medium",
+      "kind": "dead-external-link",
       "page": "https://vpn.adbles.com/info/korean-sites-overseas-ip-block-guide",
       "href": "https://notice.naver.com/notices/CHZZK/16137",
       "status": 404,
@@ -372,6 +393,13 @@
       "refs": 1,
       "text": "F1: Coupang Play extend multi-year partnership",
       "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
+    },
+    {
+      "severity": "low",
+      "kind": "title-too-long",
+      "page": "https://vpn.adbles.com/info/vpn-dns-error-fix",
+      "title": "VPN DNS 오류(&#39;DNS 서버가 응답하지 않음&#39;) 해결: 캐시 비우기부터 사용자 지정 DNS까지 | VPN Good Choice",
+      "length": 81
     },
     {
       "severity": "low",
@@ -427,35 +455,8 @@
     {
       "severity": "low",
       "kind": "external-unreachable",
-      "page": "https://vpn.adbles.com/info/france-vpn-guide",
-      "href": "https://www.arcom.fr/presse/larcom-prend-acte-de-la-decision-du-groupe-aylo",
-      "status": 0,
-      "error": "fetch failed",
-      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
-    },
-    {
-      "severity": "low",
-      "kind": "external-unreachable",
       "page": "https://vpn.adbles.com/info/argentina-vpn-guide",
       "href": "http://www.enacom.gob.ar/bloqueo-de-sitios-web-y-lineas-telefonicas-2026_p6725",
-      "status": 0,
-      "error": "fetch failed",
-      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
-    },
-    {
-      "severity": "low",
-      "kind": "external-unreachable",
-      "page": "https://vpn.adbles.com/info/computer-vpn-pc-setup-3-ways",
-      "href": "https://support.apple.com/ko-kr/guide/mac-help/mchlp2963/mac",
-      "status": 429,
-      "error": null,
-      "note": "429 — 일시적일 수 있어 다음 회차에 다시 본다"
-    },
-    {
-      "severity": "low",
-      "kind": "external-unreachable",
-      "page": "https://vpn.adbles.com/info/online-tracking-vpn-guide",
-      "href": "https://kcc.go.kr",
       "status": 0,
       "error": "fetch failed",
       "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
