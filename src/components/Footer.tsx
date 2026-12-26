@@ -159,7 +159,13 @@ export const Footer: React.FC<FooterProps> = ({ lang, onNavClick, onOpenDeals })
               ? '© 2026 VPN Good Choice. 모든 권리 보유. 디지털 안전을 위한 전문가 검증.'
               : '© 2026 VPN Good Choice. All rights reserved. Expert verification for digital safety.'}
           </p>
-          <div className="flex items-center gap-6">
+          <div className="flex items-center gap-4">
+            <span>
+              {lang === 'ko' ? '협업문의 ' : 'Contact '}
+              <a href="mailto:contact@adbles.com" className="text-[#444748] hover:text-[#614abf] underline underline-offset-2">
+                contact@adbles.com
+              </a>
+            </span>
             <button
               title="Verified Shield"
               onClick={() => alert(lang === 'ko' ? 'VPN Good Choice SSL 256비트 암호화 연결 보호 중' : 'VPN Good Choice SSL 256-bit secure connection.')}
