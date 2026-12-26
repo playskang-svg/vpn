@@ -1,111 +1,111 @@
 {
   "site": "vpn",
-  "expandedAt": "2026-12-17T22:26:55.770Z",
+  "expandedAt": "2026-12-26T22:21:59.698Z",
   "candidates": [
     {
       "keyword": "VPN",
       "from": "VPN",
-      "volume": 31300,
-      "volumePc": 15100,
-      "volumeMobile": 16200,
+      "volume": 31100,
+      "volumePc": 14500,
+      "volumeMobile": 16600,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "개인정보보호법",
       "from": "오픈VPN",
-      "volume": 19560,
-      "volumePc": 14300,
-      "volumeMobile": 5260,
+      "volume": 17150,
+      "volumePc": 12400,
+      "volumeMobile": 4750,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "무료VPN",
       "from": "VPN",
-      "volume": 14190,
-      "volumePc": 7480,
-      "volumeMobile": 6710,
+      "volume": 13930,
+      "volumePc": 6940,
+      "volumeMobile": 6990,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "노드VPN",
       "from": "VPN",
-      "volume": 10610,
-      "volumePc": 5240,
-      "volumeMobile": 5370,
+      "volume": 10250,
+      "volumePc": 4860,
+      "volumeMobile": 5390,
       "adComp": "낮음",
       "adDepth": 1
     },
     {
       "keyword": "프로토콜",
       "from": "오픈VPN",
-      "volume": 7980,
-      "volumePc": 2690,
-      "volumeMobile": 5290,
+      "volume": 7550,
+      "volumePc": 2480,
+      "volumeMobile": 5070,
       "adComp": "중간",
-      "adDepth": 7
+      "adDepth": 8
     },
     {
       "keyword": "PROTONVPN",
       "from": "VPN",
-      "volume": 6530,
-      "volumePc": 4840,
-      "volumeMobile": 1690,
+      "volume": 6450,
+      "volumePc": 4620,
+      "volumeMobile": 1830,
       "adComp": "낮음",
       "adDepth": 1
     },
     {
       "keyword": "NORDVPN",
       "from": "VPN",
-      "volume": 6200,
-      "volumePc": 3500,
-      "volumeMobile": 2700,
+      "volume": 6020,
+      "volumePc": 3340,
+      "volumeMobile": 2680,
       "adComp": "낮음",
       "adDepth": 1
     },
     {
-      "keyword": "개인정보보호교육",
-      "from": "오픈VPN",
-      "volume": 3990,
-      "volumePc": 3020,
-      "volumeMobile": 970,
+      "keyword": "중국VPN",
+      "from": "VPN",
+      "volume": 3950,
+      "volumePc": 790,
+      "volumeMobile": 3160,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "무료VPN추천",
       "from": "VPN",
-      "volume": 3870,
-      "volumePc": 1760,
-      "volumeMobile": 2110,
+      "volume": 3700,
+      "volumePc": 1550,
+      "volumeMobile": 2150,
       "adComp": "높음",
       "adDepth": 10
     },
     {
-      "keyword": "중국VPN",
-      "from": "VPN",
-      "volume": 3870,
-      "volumePc": 760,
-      "volumeMobile": 3110,
+      "keyword": "개인정보보호교육",
+      "from": "오픈VPN",
+      "volume": 3550,
+      "volumePc": 2700,
+      "volumeMobile": 850,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "컴퓨터VPN",
       "from": "VPN",
-      "volume": 3580,
-      "volumePc": 2660,
-      "volumeMobile": 920,
+      "volume": 3410,
+      "volumePc": 2520,
+      "volumeMobile": 890,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "프로톤VPN",
       "from": "VPN",
-      "volume": 2980,
-      "volumePc": 1980,
+      "volume": 2880,
+      "volumePc": 1880,
       "volumeMobile": 1000,
       "adComp": "낮음",
       "adDepth": 1
@@ -113,234 +113,243 @@
     {
       "keyword": "VPN사용법",
       "from": "VPN",
-      "volume": 2200,
-      "volumePc": 570,
-      "volumeMobile": 1630,
+      "volume": 2480,
+      "volumePc": 540,
+      "volumeMobile": 1940,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "VPN추천",
       "from": "VPN",
-      "volume": 2090,
-      "volumePc": 960,
-      "volumeMobile": 1130,
+      "volume": 1950,
+      "volumePc": 850,
+      "volumeMobile": 1100,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "개인정보보호",
       "from": "오픈VPN",
-      "volume": 1860,
+      "volume": 1790,
+      "volumePc": 890,
+      "volumeMobile": 900,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "VPN다운로드",
+      "from": "VPN",
+      "volume": 1660,
       "volumePc": 990,
-      "volumeMobile": 870,
+      "volumeMobile": 670,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "JLVPN",
       "from": "VPN",
-      "volume": 1690,
-      "volumePc": 570,
-      "volumeMobile": 1120,
+      "volume": 1610,
+      "volumePc": 510,
+      "volumeMobile": 1100,
       "adComp": "중간",
       "adDepth": 3
     },
     {
-      "keyword": "VPN다운로드",
-      "from": "VPN",
-      "volume": 1670,
-      "volumePc": 1050,
-      "volumeMobile": 620,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
-      "keyword": "개인정보보호교육자료",
-      "from": "오픈VPN",
-      "volume": 1340,
-      "volumePc": 1300,
-      "volumeMobile": 40,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
       "keyword": "무료VPN어플",
       "from": "VPN",
-      "volume": 1330,
-      "volumePc": 350,
-      "volumeMobile": 980,
+      "volume": 1360,
+      "volumePc": 330,
+      "volumeMobile": 1030,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "서프샤크",
       "from": "엑스프레스VPN",
-      "volume": 1290,
-      "volumePc": 790,
-      "volumeMobile": 500,
+      "volume": 1250,
+      "volumePc": 760,
+      "volumeMobile": 490,
       "adComp": "중간",
       "adDepth": 2
     },
     {
+      "keyword": "개인정보보호교육자료",
+      "from": "오픈VPN",
+      "volume": 1180,
+      "volumePc": 1160,
+      "volumeMobile": 20,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
       "keyword": "VPN무료",
       "from": "VPN",
-      "volume": 1240,
-      "volumePc": 760,
-      "volumeMobile": 480,
+      "volume": 1170,
+      "volumePc": 670,
+      "volumeMobile": 500,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "IP주소변경",
       "from": "VPN",
-      "volume": 1140,
-      "volumePc": 650,
-      "volumeMobile": 490,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
-      "keyword": "일본VPN",
-      "from": "VPN",
       "volume": 1060,
-      "volumePc": 490,
-      "volumeMobile": 570,
-      "adComp": "높음",
-      "adDepth": 9
-    },
-    {
-      "keyword": "킬스위치",
-      "from": "VPN느림",
-      "volume": 1000,
-      "volumePc": 280,
-      "volumeMobile": 720,
-      "adComp": "낮음",
-      "adDepth": 0
-    },
-    {
-      "keyword": "아이폰VPN",
-      "from": "VPN",
-      "volume": 970,
-      "volumePc": 250,
-      "volumeMobile": 720,
+      "volumePc": 600,
+      "volumeMobile": 460,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "한국VPN",
       "from": "VPN",
-      "volume": 900,
-      "volumePc": 310,
-      "volumeMobile": 590,
+      "volume": 1050,
+      "volumePc": 270,
+      "volumeMobile": 780,
       "adComp": "높음",
       "adDepth": 10
     },
     {
+      "keyword": "일본VPN",
+      "from": "VPN",
+      "volume": 1020,
+      "volumePc": 460,
+      "volumeMobile": 560,
+      "adComp": "높음",
+      "adDepth": 9
+    },
+    {
+      "keyword": "아이폰VPN",
+      "from": "VPN",
+      "volume": 1010,
+      "volumePc": 240,
+      "volumeMobile": 770,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "킬스위치",
+      "from": "VPN느림",
+      "volume": 930,
+      "volumePc": 250,
+      "volumeMobile": 680,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
       "keyword": "컴퓨터VPN무료",
       "from": "VPN",
-      "volume": 860,
-      "volumePc": 760,
-      "volumeMobile": 100,
+      "volume": 800,
+      "volumePc": 710,
+      "volumeMobile": 90,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "중국VPN추천",
       "from": "VPN",
-      "volume": 670,
-      "volumePc": 160,
-      "volumeMobile": 510,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
-      "keyword": "해외에서한국VPN",
-      "from": "VPN",
-      "volume": 570,
-      "volumePc": 160,
-      "volumeMobile": 410,
+      "volume": 620,
+      "volumePc": 150,
+      "volumeMobile": 470,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "OPENVPN",
       "from": "VPN",
-      "volume": 560,
-      "volumePc": 350,
-      "volumeMobile": 210,
+      "volume": 540,
+      "volumePc": 340,
+      "volumeMobile": 200,
       "adComp": "중간",
       "adDepth": 8
-    },
-    {
-      "keyword": "PCVPN",
-      "from": "VPN",
-      "volume": 550,
-      "volumePc": 490,
-      "volumeMobile": 60,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
-      "keyword": "한전VPN",
-      "from": "VPN",
-      "volume": 540,
-      "volumePc": 500,
-      "volumeMobile": 40,
-      "adComp": "중간",
-      "adDepth": 2
     },
     {
       "keyword": "VPN무료체험",
       "from": "VPN",
       "volume": 530,
-      "volumePc": 260,
-      "volumeMobile": 270,
+      "volumePc": 240,
+      "volumeMobile": 290,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "PCVPN",
+      "from": "VPN",
+      "volume": 520,
+      "volumePc": 450,
+      "volumeMobile": 70,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "VPN앱",
+      "from": "VPN",
+      "volume": 520,
+      "volumePc": 160,
+      "volumeMobile": 360,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "NORDVPN환불",
       "from": "VPN",
-      "volume": 530,
-      "volumePc": 220,
+      "volume": 500,
+      "volumePc": 190,
       "volumeMobile": 310,
       "adComp": "중간",
-      "adDepth": 2
-    },
-    {
-      "keyword": "VPN앱",
-      "from": "VPN",
-      "volume": 520,
-      "volumePc": 180,
-      "volumeMobile": 340,
-      "adComp": "높음",
-      "adDepth": 10
+      "adDepth": 3
     },
     {
       "keyword": "넷플릭스VPN",
       "from": "VPN할인",
-      "volume": 520,
-      "volumePc": 50,
-      "volumeMobile": 470,
+      "volume": 500,
+      "volumePc": 60,
+      "volumeMobile": 440,
       "adComp": "중간",
-      "adDepth": 7
+      "adDepth": 6
     },
     {
       "keyword": "VPN우회",
       "from": "VPN",
-      "volume": 440,
-      "volumePc": 190,
-      "volumeMobile": 250,
+      "volume": 490,
+      "volumePc": 180,
+      "volumeMobile": 310,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "해외에서한국VPN",
+      "from": "VPN",
+      "volume": 480,
+      "volumePc": 110,
+      "volumeMobile": 370,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "한전VPN",
+      "from": "VPN",
+      "volume": 470,
+      "volumePc": 440,
+      "volumeMobile": 30,
+      "adComp": "중간",
+      "adDepth": 2
+    },
+    {
+      "keyword": "무료한국VPN",
+      "from": "VPN",
+      "volume": 450,
+      "volumePc": 90,
+      "volumeMobile": 360,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "한국무료VPN",
       "from": "VPN",
-      "volume": 380,
+      "volume": 400,
       "volumePc": 130,
-      "volumeMobile": 250,
+      "volumeMobile": 270,
       "adComp": "높음",
       "adDepth": 10
     },
@@ -348,16 +357,25 @@
       "keyword": "SSLVPN",
       "from": "VPN",
       "volume": 380,
-      "volumePc": 270,
-      "volumeMobile": 110,
+      "volumePc": 260,
+      "volumeMobile": 120,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "VPN어플",
+      "from": "VPN",
+      "volume": 350,
+      "volumePc": 220,
+      "volumeMobile": 130,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "중국여행VPN",
       "from": "VPN",
-      "volume": 360,
-      "volumePc": 70,
+      "volume": 350,
+      "volumePc": 60,
       "volumeMobile": 290,
       "adComp": "높음",
       "adDepth": 10
@@ -365,101 +383,65 @@
     {
       "keyword": "유료VPN추천",
       "from": "VPN",
-      "volume": 340,
+      "volume": 330,
       "volumePc": 140,
-      "volumeMobile": 200,
+      "volumeMobile": 190,
       "adComp": "높음",
       "adDepth": 10
     },
     {
-      "keyword": "VPN어플",
+      "keyword": "노드VPN무료",
       "from": "VPN",
-      "volume": 330,
-      "volumePc": 200,
-      "volumeMobile": 130,
-      "adComp": "높음",
-      "adDepth": 10
+      "volume": 290,
+      "volumePc": 100,
+      "volumeMobile": 190,
+      "adComp": "낮음",
+      "adDepth": 1
     },
     {
       "keyword": "VPN가격",
       "from": "VPN",
-      "volume": 320,
-      "volumePc": 190,
-      "volumeMobile": 130,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
-      "keyword": "유료VPN",
-      "from": "VPN",
       "volume": 280,
-      "volumePc": 170,
-      "volumeMobile": 110,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
-      "keyword": "무료한국VPN",
-      "from": "VPN",
-      "volume": 280,
-      "volumePc": 50,
-      "volumeMobile": 230,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
-      "keyword": "인도VPN",
-      "from": "VPN",
-      "volume": 280,
-      "volumePc": 100,
-      "volumeMobile": 180,
-      "adComp": "중간",
-      "adDepth": 7
-    },
-    {
-      "keyword": "VPN프로그램",
-      "from": "VPN",
-      "volume": 260,
-      "volumePc": 60,
-      "volumeMobile": 200,
+      "volumePc": 160,
+      "volumeMobile": 120,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "중국무료VPN",
       "from": "VPN",
-      "volume": 260,
+      "volume": 270,
       "volumePc": 40,
-      "volumeMobile": 220,
+      "volumeMobile": 230,
       "adComp": "중간",
-      "adDepth": 7
-    },
-    {
-      "keyword": "VPN장비",
-      "from": "VPN",
-      "volume": 250,
-      "volumePc": 140,
-      "volumeMobile": 110,
-      "adComp": "높음",
       "adDepth": 8
     },
     {
-      "keyword": "공용와이파이",
-      "from": "유튜브프리미엄VPN",
-      "volume": 250,
-      "volumePc": 40,
-      "volumeMobile": 210,
-      "adComp": "높음",
-      "adDepth": 9
+      "keyword": "인도VPN",
+      "from": "VPN",
+      "volume": 260,
+      "volumePc": 100,
+      "volumeMobile": 160,
+      "adComp": "중간",
+      "adDepth": 8
     },
     {
-      "keyword": "미국VPN",
+      "keyword": "노트북VPN",
       "from": "VPN",
       "volume": 240,
-      "volumePc": 120,
-      "volumeMobile": 120,
-      "adComp": "중간",
+      "volumePc": 160,
+      "volumeMobile": 80,
+      "adComp": "높음",
       "adDepth": 8
+    },
+    {
+      "keyword": "VPN프로그램",
+      "from": "VPN",
+      "volume": 240,
+      "volumePc": 60,
+      "volumeMobile": 180,
+      "adComp": "높음",
+      "adDepth": 10
     },
     {
       "keyword": "와이어가드",
@@ -471,112 +453,130 @@
       "adDepth": 1
     },
     {
-      "keyword": "PC무료VPN",
+      "keyword": "유료VPN",
       "from": "VPN",
       "volume": 230,
-      "volumePc": 200,
-      "volumeMobile": 30,
-      "adComp": "중간",
-      "adDepth": 8
-    },
-    {
-      "keyword": "노드VPN무료",
-      "from": "VPN",
-      "volume": 230,
-      "volumePc": 80,
-      "volumeMobile": 150,
-      "adComp": "낮음",
-      "adDepth": 1
-    },
-    {
-      "keyword": "노트북VPN",
-      "from": "VPN",
-      "volume": 220,
-      "volumePc": 130,
-      "volumeMobile": 90,
-      "adComp": "중간",
-      "adDepth": 8
-    },
-    {
-      "keyword": "무료PCVPN",
-      "from": "VPN",
-      "volume": 220,
-      "volumePc": 180,
-      "volumeMobile": 40,
+      "volumePc": 120,
+      "volumeMobile": 110,
       "adComp": "높음",
       "adDepth": 10
+    },
+    {
+      "keyword": "공용와이파이",
+      "from": "유튜브프리미엄VPN",
+      "volume": 230,
+      "volumePc": 30,
+      "volumeMobile": 200,
+      "adComp": "중간",
+      "adDepth": 8
     },
     {
       "keyword": "모바일VPN",
       "from": "VPN",
       "volume": 210,
-      "volumePc": 90,
-      "volumeMobile": 120,
+      "volumePc": 70,
+      "volumeMobile": 140,
       "adComp": "높음",
       "adDepth": 10
     },
     {
-      "keyword": "무료VPN다운로드",
+      "keyword": "VPN장비",
       "from": "VPN",
-      "volume": 200,
-      "volumePc": 140,
-      "volumeMobile": 60,
+      "volume": 210,
+      "volumePc": 120,
+      "volumeMobile": 90,
       "adComp": "높음",
-      "adDepth": 10
+      "adDepth": 8
     },
     {
       "keyword": "아이폰무료VPN",
       "from": "VPN",
-      "volume": 200,
+      "volume": 210,
       "volumePc": 40,
-      "volumeMobile": 160,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
-      "keyword": "VPN사이트",
-      "from": "VPN",
-      "volume": 180,
-      "volumePc": 90,
-      "volumeMobile": 90,
-      "adComp": "높음",
-      "adDepth": 9
-    },
-    {
-      "keyword": "핸드폰VPN",
-      "from": "VPN",
-      "volume": 180,
-      "volumePc": 20,
-      "volumeMobile": 160,
+      "volumeMobile": 170,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "상하이VPN",
       "from": "VPN",
-      "volume": 180,
+      "volume": 210,
       "volumePc": 30,
-      "volumeMobile": 150,
+      "volumeMobile": 180,
       "adComp": "높음",
       "adDepth": 9
     },
     {
-      "keyword": "FREEVPN",
+      "keyword": "VPN사이트",
       "from": "VPN",
-      "volume": 170,
-      "volumePc": 130,
+      "volume": 200,
+      "volumePc": 110,
+      "volumeMobile": 90,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "무료PCVPN",
+      "from": "VPN",
+      "volume": 200,
+      "volumePc": 160,
       "volumeMobile": 40,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "미국VPN",
+      "from": "VPN",
+      "volume": 200,
+      "volumePc": 90,
+      "volumeMobile": 110,
       "adComp": "중간",
       "adDepth": 8
     },
     {
-      "keyword": "원격접속프로그램",
-      "from": "공공와이파이보안",
-      "volume": 170,
-      "volumePc": 120,
-      "volumeMobile": 50,
-      "adComp": "중간",
+      "keyword": "PC무료VPN",
+      "from": "VPN",
+      "volume": 190,
+      "volumePc": 160,
+      "volumeMobile": 30,
+      "adComp": "높음",
       "adDepth": 8
+    },
+    {
+      "keyword": "핸드폰VPN",
+      "from": "VPN",
+      "volume": 180,
+      "volumePc": 30,
+      "volumeMobile": 150,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "한국VPN무료",
+      "from": "VPN",
+      "volume": 180,
+      "volumePc": 60,
+      "volumeMobile": 120,
+      "adComp": "높음",
+      "adDepth": 9
+    },
+    {
+      "keyword": "무료VPN다운로드",
+      "from": "VPN",
+      "volume": 170,
+      "volumePc": 110,
+      "volumeMobile": 60,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "VPN비교",
+      "from": "VPN",
+      "volume": 160,
+      "volumePc": 120,
+      "volumeMobile": 40,
+      "adComp": "높음",
+      "adDepth": 9
     },
     {
       "keyword": "컴퓨터무료VPN",
@@ -584,107 +584,80 @@
       "volume": 160,
       "volumePc": 140,
       "volumeMobile": 20,
-      "adComp": "중간",
-      "adDepth": 8
-    },
-    {
-      "keyword": "VPN설치",
-      "from": "VPN",
-      "volume": 160,
-      "volumePc": 100,
-      "volumeMobile": 60,
       "adComp": "높음",
       "adDepth": 8
     },
     {
-      "keyword": "한국VPN무료",
+      "keyword": "FREEVPN",
       "from": "VPN",
       "volume": 160,
-      "volumePc": 50,
-      "volumeMobile": 110,
+      "volumePc": 110,
+      "volumeMobile": 50,
       "adComp": "높음",
-      "adDepth": 9
+      "adDepth": 8
     },
     {
       "keyword": "노드VPN쿠폰",
       "from": "VPN",
       "volume": 160,
-      "volumePc": 70,
-      "volumeMobile": 90,
+      "volumePc": 80,
+      "volumeMobile": 80,
       "adComp": "낮음",
       "adDepth": 1
     },
     {
-      "keyword": "VPN일본",
-      "from": "VPN",
-      "volume": 160,
-      "volumePc": 70,
-      "volumeMobile": 90,
-      "adComp": "중간",
-      "adDepth": 7
-    },
-    {
-      "keyword": "VPN비교",
-      "from": "VPN",
-      "volume": 150,
-      "volumePc": 110,
-      "volumeMobile": 40,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
-      "keyword": "코리아VPN",
-      "from": "VPN",
-      "volume": 150,
-      "volumePc": 90,
-      "volumeMobile": 60,
-      "adComp": "낮음",
-      "adDepth": 2
-    },
-    {
-      "keyword": "원격접속",
+      "keyword": "원격접속프로그램",
       "from": "공공와이파이보안",
-      "volume": 150,
-      "volumePc": 110,
+      "volume": 160,
+      "volumePc": 120,
       "volumeMobile": 40,
-      "adComp": "높음",
-      "adDepth": 8
-    },
-    {
-      "keyword": "개인정보보호지침",
-      "from": "오픈VPN",
-      "volume": 150,
-      "volumePc": 130,
-      "volumeMobile": 20,
-      "adComp": "높음",
-      "adDepth": 8
-    },
-    {
-      "keyword": "해외VPN",
-      "from": "VPN",
-      "volume": 140,
-      "volumePc": 60,
-      "volumeMobile": 80,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
-      "keyword": "윈도우VPN",
-      "from": "VPN",
-      "volume": 130,
-      "volumePc": 110,
-      "volumeMobile": 20,
       "adComp": "높음",
       "adDepth": 8
     },
     {
       "keyword": "베트남VPN",
       "from": "VPN",
-      "volume": 130,
-      "volumePc": 40,
+      "volume": 150,
+      "volumePc": 50,
+      "volumeMobile": 100,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "VPN일본",
+      "from": "VPN",
+      "volume": 150,
+      "volumePc": 60,
+      "volumeMobile": 90,
+      "adComp": "중간",
+      "adDepth": 7
+    },
+    {
+      "keyword": "해외VPN",
+      "from": "VPN",
+      "volume": 140,
+      "volumePc": 50,
       "volumeMobile": 90,
       "adComp": "높음",
       "adDepth": 10
+    },
+    {
+      "keyword": "원격접속",
+      "from": "공공와이파이보안",
+      "volume": 140,
+      "volumePc": 110,
+      "volumeMobile": 30,
+      "adComp": "높음",
+      "adDepth": 8
+    },
+    {
+      "keyword": "컴퓨터VPN사용법",
+      "from": "VPN",
+      "volume": 130,
+      "volumePc": 70,
+      "volumeMobile": 60,
+      "adComp": "높음",
+      "adDepth": 8
     },
     {
       "keyword": "유튜브VPN",
@@ -693,16 +666,43 @@
       "volumePc": 30,
       "volumeMobile": 100,
       "adComp": "중간",
-      "adDepth": 6
+      "adDepth": 8
+    },
+    {
+      "keyword": "윈도우VPN",
+      "from": "VPN",
+      "volume": 120,
+      "volumePc": 100,
+      "volumeMobile": 20,
+      "adComp": "높음",
+      "adDepth": 8
+    },
+    {
+      "keyword": "VPN설치",
+      "from": "VPN",
+      "volume": 120,
+      "volumePc": 80,
+      "volumeMobile": 40,
+      "adComp": "높음",
+      "adDepth": 8
     },
     {
       "keyword": "VPN설정",
       "from": "VPN",
       "volume": 120,
-      "volumePc": 70,
-      "volumeMobile": 50,
+      "volumePc": 60,
+      "volumeMobile": 60,
       "adComp": "높음",
       "adDepth": 8
+    },
+    {
+      "keyword": "홍콩VPN",
+      "from": "VPN",
+      "volume": 120,
+      "volumePc": 30,
+      "volumeMobile": 90,
+      "adComp": "중간",
+      "adDepth": 7
     },
     {
       "keyword": "아이패드VPN",
@@ -712,6 +712,24 @@
       "volumeMobile": 110,
       "adComp": "중간",
       "adDepth": 3
+    },
+    {
+      "keyword": "개인정보보호지침",
+      "from": "오픈VPN",
+      "volume": 120,
+      "volumePc": 100,
+      "volumeMobile": 20,
+      "adComp": "높음",
+      "adDepth": 8
+    },
+    {
+      "keyword": "필리핀VPN",
+      "from": "VPN",
+      "volume": 110,
+      "volumePc": 70,
+      "volumeMobile": 40,
+      "adComp": "높음",
+      "adDepth": 8
     },
     {
       "keyword": "PC원격접속",
@@ -732,20 +750,11 @@
       "adDepth": 8
     },
     {
-      "keyword": "VPN순위",
-      "from": "VPN",
-      "volume": 100,
-      "volumePc": 60,
-      "volumeMobile": 40,
-      "adComp": "높음",
-      "adDepth": 9
-    },
-    {
       "keyword": "맥북VPN",
       "from": "VPN",
       "volume": 100,
-      "volumePc": 80,
-      "volumeMobile": 20,
+      "volumePc": 70,
+      "volumeMobile": 30,
       "adComp": "중간",
       "adDepth": 6
     },
@@ -759,33 +768,6 @@
       "adDepth": 8
     },
     {
-      "keyword": "홍콩VPN",
-      "from": "VPN",
-      "volume": 100,
-      "volumePc": 30,
-      "volumeMobile": 70,
-      "adComp": "중간",
-      "adDepth": 7
-    },
-    {
-      "keyword": "러시아VPN",
-      "from": "VPN",
-      "volume": 100,
-      "volumePc": 20,
-      "volumeMobile": 80,
-      "adComp": "중간",
-      "adDepth": 2
-    },
-    {
-      "keyword": "터키VPN",
-      "from": "VPN",
-      "volume": 100,
-      "volumePc": 50,
-      "volumeMobile": 50,
-      "adComp": "중간",
-      "adDepth": 5
-    },
-    {
       "keyword": "NORDVPN쿠폰",
       "from": "VPN",
       "volume": 100,
@@ -795,13 +777,13 @@
       "adDepth": 1
     },
     {
-      "keyword": "NORDVPN할인",
+      "keyword": "코리아VPN",
       "from": "VPN",
       "volume": 100,
-      "volumePc": 30,
-      "volumeMobile": 70,
-      "adComp": "중간",
-      "adDepth": 1
+      "volumePc": 60,
+      "volumeMobile": 40,
+      "adComp": "낮음",
+      "adDepth": 2
     },
     {
       "keyword": "PC방VPN",
@@ -809,35 +791,26 @@
       "volume": 100,
       "volumePc": 40,
       "volumeMobile": 60,
-      "adComp": "중간",
-      "adDepth": 8
-    },
-    {
-      "keyword": "개인정보보호방법",
-      "from": "오픈VPN",
-      "volume": 100,
-      "volumePc": 50,
-      "volumeMobile": 50,
       "adComp": "높음",
-      "adDepth": 10
+      "adDepth": 9
     },
     {
-      "keyword": "무료VPN사이트",
+      "keyword": "컴퓨터VPN우회",
       "from": "VPN",
       "volume": 90,
       "volumePc": 60,
       "volumeMobile": 30,
       "adComp": "높음",
-      "adDepth": 9
+      "adDepth": 8
     },
     {
-      "keyword": "중국에서VPN",
+      "keyword": "러시아VPN",
       "from": "VPN",
       "volume": 90,
       "volumePc": 20,
       "volumeMobile": 70,
-      "adComp": "높음",
-      "adDepth": 10
+      "adComp": "중간",
+      "adDepth": 2
     },
     {
       "keyword": "일본VPN추천",
@@ -849,22 +822,49 @@
       "adDepth": 5
     },
     {
-      "keyword": "필리핀VPN",
+      "keyword": "VPN중국",
       "from": "VPN",
       "volume": 90,
-      "volumePc": 60,
-      "volumeMobile": 30,
-      "adComp": "중간",
-      "adDepth": 8
+      "volumePc": 30,
+      "volumeMobile": 60,
+      "adComp": "높음",
+      "adDepth": 10
     },
     {
-      "keyword": "노드브이피엔",
+      "keyword": "NORDVPN할인",
       "from": "VPN",
-      "volume": 80,
-      "volumePc": 40,
-      "volumeMobile": 40,
-      "adComp": "낮음",
+      "volume": 90,
+      "volumePc": 20,
+      "volumeMobile": 70,
+      "adComp": "중간",
       "adDepth": 1
+    },
+    {
+      "keyword": "티빙VPN",
+      "from": "VPN할인",
+      "volume": 90,
+      "volumePc": 10,
+      "volumeMobile": 80,
+      "adComp": "높음",
+      "adDepth": 4
+    },
+    {
+      "keyword": "유튜브프리미엄VPN",
+      "from": "유튜브프리미엄VPN",
+      "volume": 90,
+      "volumePc": 10,
+      "volumeMobile": 80,
+      "adComp": "중간",
+      "adDepth": 3
+    },
+    {
+      "keyword": "카페와이파이",
+      "from": "공공와이파이보안",
+      "volume": 90,
+      "volumePc": 10,
+      "volumeMobile": 80,
+      "adComp": "높음",
+      "adDepth": 7
     },
     {
       "keyword": "VPN연결",
@@ -876,13 +876,22 @@
       "adDepth": 8
     },
     {
-      "keyword": "안드로이드VPN",
+      "keyword": "VPN순위",
       "from": "VPN",
       "volume": 80,
-      "volumePc": 30,
-      "volumeMobile": 50,
-      "adComp": "중간",
-      "adDepth": 8
+      "volumePc": 50,
+      "volumeMobile": 30,
+      "adComp": "높음",
+      "adDepth": 9
+    },
+    {
+      "keyword": "무료VPN사이트",
+      "from": "VPN",
+      "volume": 80,
+      "volumePc": 60,
+      "volumeMobile": 20,
+      "adComp": "높음",
+      "adDepth": 9
     },
     {
       "keyword": "VPN한국",
@@ -894,31 +903,22 @@
       "adDepth": 9
     },
     {
-      "keyword": "VPNKOREA",
+      "keyword": "중국에서VPN",
       "from": "VPN",
       "volume": 80,
-      "volumePc": 50,
-      "volumeMobile": 30,
-      "adComp": "중간",
-      "adDepth": 7
+      "volumePc": 20,
+      "volumeMobile": 60,
+      "adComp": "높음",
+      "adDepth": 10
     },
     {
       "keyword": "IPSECVPN",
       "from": "VPN",
       "volume": 80,
-      "volumePc": 60,
-      "volumeMobile": 20,
+      "volumePc": 50,
+      "volumeMobile": 30,
       "adComp": "높음",
       "adDepth": 8
-    },
-    {
-      "keyword": "VPN중국",
-      "from": "VPN",
-      "volume": 80,
-      "volumePc": 30,
-      "volumeMobile": 50,
-      "adComp": "높음",
-      "adDepth": 10
     },
     {
       "keyword": "노드VPN할인",
@@ -926,53 +926,26 @@
       "volume": 80,
       "volumePc": 30,
       "volumeMobile": 50,
-      "adComp": "낮음",
+      "adComp": "중간",
       "adDepth": 1
     },
     {
-      "keyword": "피시방VPN",
-      "from": "VPN",
+      "keyword": "개인정보보호방법",
+      "from": "오픈VPN",
       "volume": 80,
+      "volumePc": 40,
+      "volumeMobile": 40,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "노드브이피엔",
+      "from": "VPN",
+      "volume": 70,
       "volumePc": 30,
-      "volumeMobile": 50,
-      "adComp": "중간",
-      "adDepth": 8
-    },
-    {
-      "keyword": "컴퓨터VPN사용법",
-      "from": "VPN",
-      "volume": 80,
-      "volumePc": 50,
-      "volumeMobile": 30,
-      "adComp": "중간",
-      "adDepth": 6
-    },
-    {
-      "keyword": "티빙VPN",
-      "from": "VPN할인",
-      "volume": 80,
-      "volumePc": 10,
-      "volumeMobile": 70,
-      "adComp": "높음",
-      "adDepth": 4
-    },
-    {
-      "keyword": "유튜브프리미엄VPN",
-      "from": "유튜브프리미엄VPN",
-      "volume": 80,
-      "volumePc": 10,
-      "volumeMobile": 70,
-      "adComp": "높음",
-      "adDepth": 3
-    },
-    {
-      "keyword": "카페와이파이",
-      "from": "공공와이파이보안",
-      "volume": 80,
-      "volumePc": 10,
-      "volumeMobile": 70,
-      "adComp": "높음",
-      "adDepth": 7
+      "volumeMobile": 40,
+      "adComp": "낮음",
+      "adDepth": 1
     },
     {
       "keyword": "가성비VPN",
@@ -993,39 +966,48 @@
       "adDepth": 10
     },
     {
-      "keyword": "레드VPN",
+      "keyword": "휴대폰VPN",
       "from": "VPN",
       "volume": 70,
-      "volumePc": 60,
-      "volumeMobile": 10,
-      "adComp": "중간",
+      "volumePc": 10,
+      "volumeMobile": 60,
+      "adComp": "높음",
+      "adDepth": 9
+    },
+    {
+      "keyword": "VPN365",
+      "from": "VPN",
+      "volume": 70,
+      "volumePc": 40,
+      "volumeMobile": 30,
+      "adComp": "높음",
       "adDepth": 3
     },
     {
-      "keyword": "컴퓨터VPN우회",
-      "from": "VPN",
-      "volume": 70,
-      "volumePc": 50,
-      "volumeMobile": 20,
-      "adComp": "높음",
-      "adDepth": 8
-    },
-    {
-      "keyword": "KOREAVPN",
+      "keyword": "VPNKOREA",
       "from": "VPN",
       "volume": 70,
       "volumePc": 40,
       "volumeMobile": 30,
       "adComp": "중간",
-      "adDepth": 3
+      "adDepth": 7
     },
     {
-      "keyword": "외국에서한국VPN",
-      "from": "VPN할인",
+      "keyword": "터키VPN",
+      "from": "VPN",
       "volume": 70,
-      "volumePc": 10,
-      "volumeMobile": 60,
+      "volumePc": 40,
+      "volumeMobile": 30,
       "adComp": "중간",
+      "adDepth": 5
+    },
+    {
+      "keyword": "피시방VPN",
+      "from": "VPN",
+      "volume": 70,
+      "volumePc": 30,
+      "volumeMobile": 40,
+      "adComp": "높음",
       "adDepth": 8
     },
     {
@@ -1038,22 +1020,13 @@
       "adDepth": 0
     },
     {
-      "keyword": "PCVPN추천",
+      "keyword": "VPN접속",
       "from": "VPN",
       "volume": 60,
-      "volumePc": 40,
-      "volumeMobile": 20,
+      "volumePc": 50,
+      "volumeMobile": 10,
       "adComp": "높음",
       "adDepth": 8
-    },
-    {
-      "keyword": "VPN체험",
-      "from": "VPN",
-      "volume": 60,
-      "volumePc": 20,
-      "volumeMobile": 40,
-      "adComp": "높음",
-      "adDepth": 10
     },
     {
       "keyword": "스마트VPN",
@@ -1065,21 +1038,21 @@
       "adDepth": 8
     },
     {
-      "keyword": "컴퓨터VPN추천",
-      "from": "VPN",
-      "volume": 60,
-      "volumePc": 50,
-      "volumeMobile": 10,
-      "adComp": "높음",
-      "adDepth": 8
-    },
-    {
-      "keyword": "휴대폰VPN",
+      "keyword": "안전한VPN",
       "from": "VPN",
       "volume": 60,
       "volumePc": 10,
       "volumeMobile": 50,
-      "adComp": "중간",
+      "adComp": "높음",
+      "adDepth": 8
+    },
+    {
+      "keyword": "안드로이드VPN",
+      "from": "VPN",
+      "volume": 60,
+      "volumePc": 20,
+      "volumeMobile": 40,
+      "adComp": "높음",
       "adDepth": 8
     },
     {
@@ -1088,17 +1061,35 @@
       "volume": 60,
       "volumePc": 10,
       "volumeMobile": 50,
+      "adComp": "높음",
+      "adDepth": 4
+    },
+    {
+      "keyword": "KOREAVPN",
+      "from": "VPN",
+      "volume": 60,
+      "volumePc": 30,
+      "volumeMobile": 30,
       "adComp": "중간",
       "adDepth": 4
     },
     {
-      "keyword": "VPN가격비교",
-      "from": "VPN",
+      "keyword": "외국에서한국VPN",
+      "from": "VPN할인",
       "volume": 60,
-      "volumePc": 20,
-      "volumeMobile": 40,
+      "volumePc": 10,
+      "volumeMobile": 50,
+      "adComp": "중간",
+      "adDepth": 5
+    },
+    {
+      "keyword": "인터넷VPN",
+      "from": "VPN",
+      "volume": 50,
+      "volumePc": 30,
+      "volumeMobile": 20,
       "adComp": "높음",
-      "adDepth": 9
+      "adDepth": 8
     },
     {
       "keyword": "PC용VPN",
@@ -1110,13 +1101,31 @@
       "adDepth": 8
     },
     {
-      "keyword": "VPN접속",
+      "keyword": "PCVPN추천",
       "from": "VPN",
       "volume": 50,
       "volumePc": 40,
       "volumeMobile": 10,
       "adComp": "높음",
       "adDepth": 8
+    },
+    {
+      "keyword": "저렴한VPN",
+      "from": "VPN",
+      "volume": 50,
+      "volumePc": 20,
+      "volumeMobile": 30,
+      "adComp": "높음",
+      "adDepth": 8
+    },
+    {
+      "keyword": "VPN체험",
+      "from": "VPN",
+      "volume": 50,
+      "volumePc": 10,
+      "volumeMobile": 40,
+      "adComp": "높음",
+      "adDepth": 10
     },
     {
       "keyword": "VPN서버",
@@ -1128,13 +1137,22 @@
       "adDepth": 8
     },
     {
-      "keyword": "안전한VPN",
+      "keyword": "컴퓨터VPN추천",
       "from": "VPN",
       "volume": 50,
-      "volumePc": 10,
-      "volumeMobile": 40,
+      "volumePc": 40,
+      "volumeMobile": 10,
       "adComp": "높음",
       "adDepth": 8
+    },
+    {
+      "keyword": "VPN구매",
+      "from": "VPN",
+      "volume": 50,
+      "volumePc": 20,
+      "volumeMobile": 30,
+      "adComp": "높음",
+      "adDepth": 9
     },
     {
       "keyword": "VPN다운",
@@ -1146,15 +1164,6 @@
       "adDepth": 8
     },
     {
-      "keyword": "VPN고정IP",
-      "from": "VPN",
-      "volume": 50,
-      "volumePc": 40,
-      "volumeMobile": 10,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
       "keyword": "오픈VPN",
       "from": "VPN",
       "volume": 50,
@@ -1164,16 +1173,7 @@
       "adDepth": 8
     },
     {
-      "keyword": "PC용무료VPN",
-      "from": "VPN",
-      "volume": 50,
-      "volumePc": 40,
-      "volumeMobile": 10,
-      "adComp": "중간",
-      "adDepth": 7
-    },
-    {
-      "keyword": "VPN365",
+      "keyword": "레드VPN",
       "from": "VPN",
       "volume": 50,
       "volumePc": 40,
@@ -1182,13 +1182,13 @@
       "adDepth": 3
     },
     {
-      "keyword": "게임용VPN",
+      "keyword": "VPN차단",
       "from": "VPN",
       "volume": 50,
-      "volumePc": 30,
-      "volumeMobile": 20,
+      "volumePc": 10,
+      "volumeMobile": 40,
       "adComp": "중간",
-      "adDepth": 8
+      "adDepth": 3
     },
     {
       "keyword": "거상VPN",
@@ -1196,8 +1196,17 @@
       "volume": 50,
       "volumePc": 30,
       "volumeMobile": 20,
+      "adComp": "중간",
+      "adDepth": 5
+    },
+    {
+      "keyword": "VPN사용방법",
+      "from": "VPN",
+      "volume": 50,
+      "volumePc": 20,
+      "volumeMobile": 30,
       "adComp": "높음",
-      "adDepth": 4
+      "adDepth": 8
     },
     {
       "keyword": "썬더VPN",
@@ -1209,49 +1218,22 @@
       "adDepth": 2
     },
     {
-      "keyword": "SOFTVPN",
+      "keyword": "VPN가격비교",
       "from": "VPN",
-      "volume": 50,
-      "volumePc": 40,
-      "volumeMobile": 10,
-      "adComp": "중간",
-      "adDepth": 4
-    },
-    {
-      "keyword": "PROXYVPN",
-      "from": "VPN",
-      "volume": 50,
-      "volumePc": 20,
-      "volumeMobile": 30,
-      "adComp": "중간",
-      "adDepth": 8
-    },
-    {
-      "keyword": "VPN할인",
-      "from": "VPN할인",
       "volume": 50,
       "volumePc": 20,
       "volumeMobile": 30,
       "adComp": "높음",
-      "adDepth": 9
+      "adDepth": 10
     },
     {
-      "keyword": "인터넷VPN",
+      "keyword": "VPN설치방법",
       "from": "VPN",
       "volume": 40,
       "volumePc": 20,
       "volumeMobile": 20,
       "adComp": "높음",
       "adDepth": 8
-    },
-    {
-      "keyword": "VPN노드",
-      "from": "VPN",
-      "volume": 40,
-      "volumePc": 10,
-      "volumeMobile": 30,
-      "adComp": "낮음",
-      "adDepth": 1
     },
     {
       "keyword": "한국VPN추천",
@@ -1269,7 +1251,7 @@
       "volumePc": 10,
       "volumeMobile": 30,
       "adComp": "높음",
-      "adDepth": 10
+      "adDepth": 9
     },
     {
       "keyword": "무료컴퓨터VPN",
@@ -1281,13 +1263,13 @@
       "adDepth": 8
     },
     {
-      "keyword": "VPN구매",
+      "keyword": "VPN고정IP",
       "from": "VPN",
       "volume": 40,
-      "volumePc": 20,
-      "volumeMobile": 20,
+      "volumePc": 30,
+      "volumeMobile": 10,
       "adComp": "높음",
-      "adDepth": 8
+      "adDepth": 10
     },
     {
       "keyword": "국내VPN",
@@ -1296,7 +1278,7 @@
       "volumePc": 20,
       "volumeMobile": 20,
       "adComp": "높음",
-      "adDepth": 10
+      "adDepth": 9
     },
     {
       "keyword": "대한민국VPN",
@@ -1305,7 +1287,16 @@
       "volumePc": 10,
       "volumeMobile": 30,
       "adComp": "중간",
-      "adDepth": 6
+      "adDepth": 7
+    },
+    {
+      "keyword": "PC용무료VPN",
+      "from": "VPN",
+      "volume": 40,
+      "volumePc": 30,
+      "volumeMobile": 10,
+      "adComp": "중간",
+      "adDepth": 7
     },
     {
       "keyword": "VPN프록시",
@@ -1317,31 +1308,31 @@
       "adDepth": 8
     },
     {
-      "keyword": "VPN차단",
-      "from": "VPN",
-      "volume": 40,
-      "volumePc": 10,
-      "volumeMobile": 30,
-      "adComp": "중간",
-      "adDepth": 3
-    },
-    {
-      "keyword": "한국으로VPN",
-      "from": "VPN",
-      "volume": 40,
-      "volumePc": 10,
-      "volumeMobile": 30,
-      "adComp": "높음",
-      "adDepth": 8
-    },
-    {
-      "keyword": "인도네시아VPN",
+      "keyword": "CHINAVPN",
       "from": "VPN",
       "volume": 40,
       "volumePc": 20,
       "volumeMobile": 20,
       "adComp": "중간",
-      "adDepth": 4
+      "adDepth": 3
+    },
+    {
+      "keyword": "VPN한달무료",
+      "from": "VPN",
+      "volume": 40,
+      "volumePc": 10,
+      "volumeMobile": 30,
+      "adComp": "중간",
+      "adDepth": 7
+    },
+    {
+      "keyword": "차이나VPN",
+      "from": "VPN",
+      "volume": 40,
+      "volumePc": 30,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 8
     },
     {
       "keyword": "프록시VPN",
@@ -1353,40 +1344,22 @@
       "adDepth": 8
     },
     {
-      "keyword": "미국VPN추천",
+      "keyword": "SOFTVPN",
       "from": "VPN",
       "volume": 40,
-      "volumePc": 10,
-      "volumeMobile": 30,
-      "adComp": "중간",
+      "volumePc": 30,
+      "volumeMobile": 10,
+      "adComp": "높음",
       "adDepth": 4
     },
     {
-      "keyword": "카카오VPN",
-      "from": "VPN",
-      "volume": 40,
-      "volumePc": 20,
-      "volumeMobile": 20,
-      "adComp": "높음",
-      "adDepth": 3
-    },
-    {
-      "keyword": "VPN사용방법",
-      "from": "VPN",
-      "volume": 40,
-      "volumePc": 20,
-      "volumeMobile": 20,
-      "adComp": "높음",
-      "adDepth": 8
-    },
-    {
-      "keyword": "태국VPN",
+      "keyword": "PROXYVPN",
       "from": "VPN",
       "volume": 40,
       "volumePc": 10,
       "volumeMobile": 30,
-      "adComp": "중간",
-      "adDepth": 7
+      "adComp": "높음",
+      "adDepth": 9
     },
     {
       "keyword": "SSL-VPN",
@@ -1396,6 +1369,15 @@
       "volumeMobile": 10,
       "adComp": "높음",
       "adDepth": 3
+    },
+    {
+      "keyword": "VPN할인",
+      "from": "VPN할인",
+      "volume": 40,
+      "volumePc": 10,
+      "volumeMobile": 30,
+      "adComp": "높음",
+      "adDepth": 10
     },
     {
       "keyword": "VPN환불",
@@ -1416,20 +1398,11 @@
       "adDepth": 4
     },
     {
-      "keyword": "개인정보보호시스템",
-      "from": "오픈VPN",
-      "volume": 40,
-      "volumePc": 30,
-      "volumeMobile": 10,
-      "adComp": "높음",
-      "adDepth": 8
-    },
-    {
       "keyword": "VPN유료",
       "from": "VPN",
       "volume": 30,
-      "volumePc": 10,
-      "volumeMobile": 20,
+      "volumePc": 20,
+      "volumeMobile": 10,
       "adComp": "높음",
       "adDepth": 9
     },
@@ -1452,6 +1425,15 @@
       "adDepth": 8
     },
     {
+      "keyword": "VPN업체",
+      "from": "VPN",
+      "volume": 30,
+      "volumePc": 20,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 8
+    },
+    {
       "keyword": "VPN서비스",
       "from": "VPN",
       "volume": 30,
@@ -1461,22 +1443,13 @@
       "adDepth": 9
     },
     {
-      "keyword": "저렴한VPN",
+      "keyword": "VPN노드",
       "from": "VPN",
       "volume": 30,
       "volumePc": 10,
       "volumeMobile": 20,
-      "adComp": "중간",
-      "adDepth": 8
-    },
-    {
-      "keyword": "VPN설치방법",
-      "from": "VPN",
-      "volume": 30,
-      "volumePc": 10,
-      "volumeMobile": 20,
-      "adComp": "높음",
-      "adDepth": 8
+      "adComp": "낮음",
+      "adDepth": 1
     },
     {
       "keyword": "스마트폰VPN",
@@ -1524,31 +1497,22 @@
       "adDepth": 8
     },
     {
-      "keyword": "공유기VPN",
+      "keyword": "한국으로VPN",
       "from": "VPN",
       "volume": 30,
       "volumePc": 10,
       "volumeMobile": 20,
+      "adComp": "높음",
+      "adDepth": 8
+    },
+    {
+      "keyword": "게임용VPN",
+      "from": "VPN",
+      "volume": 30,
+      "volumePc": 20,
+      "volumeMobile": 10,
       "adComp": "중간",
-      "adDepth": 6
-    },
-    {
-      "keyword": "CHINAVPN",
-      "from": "VPN",
-      "volume": 30,
-      "volumePc": 20,
-      "volumeMobile": 10,
-      "adComp": "높음",
-      "adDepth": 4
-    },
-    {
-      "keyword": "365VPN",
-      "from": "VPN",
-      "volume": 30,
-      "volumePc": 20,
-      "volumeMobile": 10,
-      "adComp": "높음",
-      "adDepth": 3
+      "adDepth": 8
     },
     {
       "keyword": "PIAVPN",
@@ -1560,15 +1524,6 @@
       "adDepth": 2
     },
     {
-      "keyword": "VPN한달무료",
-      "from": "VPN",
-      "volume": 30,
-      "volumePc": 10,
-      "volumeMobile": 20,
-      "adComp": "중간",
-      "adDepth": 8
-    },
-    {
       "keyword": "게이밍VPN",
       "from": "VPN",
       "volume": 30,
@@ -1578,40 +1533,22 @@
       "adDepth": 6
     },
     {
-      "keyword": "게임VPN추천",
-      "from": "VPN",
-      "volume": 30,
-      "volumePc": 20,
-      "volumeMobile": 10,
-      "adComp": "높음",
-      "adDepth": 8
-    },
-    {
       "keyword": "메이플VPN",
       "from": "VPN",
       "volume": 30,
-      "volumePc": 20,
-      "volumeMobile": 10,
+      "volumePc": 10,
+      "volumeMobile": 20,
+      "adComp": "높음",
+      "adDepth": 8
+    },
+    {
+      "keyword": "인도네시아VPN",
+      "from": "VPN",
+      "volume": 30,
+      "volumePc": 10,
+      "volumeMobile": 20,
       "adComp": "중간",
-      "adDepth": 7
-    },
-    {
-      "keyword": "차이나VPN",
-      "from": "VPN",
-      "volume": 30,
-      "volumePc": 20,
-      "volumeMobile": 10,
-      "adComp": "높음",
-      "adDepth": 8
-    },
-    {
-      "keyword": "KTVPN",
-      "from": "VPN",
-      "volume": 30,
-      "volumePc": 20,
-      "volumeMobile": 10,
-      "adComp": "높음",
-      "adDepth": 8
+      "adDepth": 4
     },
     {
       "keyword": "아르헨티나VPN",
@@ -1623,11 +1560,38 @@
       "adDepth": 4
     },
     {
+      "keyword": "미국VPN추천",
+      "from": "VPN",
+      "volume": 30,
+      "volumePc": 10,
+      "volumeMobile": 20,
+      "adComp": "중간",
+      "adDepth": 4
+    },
+    {
+      "keyword": "카카오VPN",
+      "from": "VPN",
+      "volume": 30,
+      "volumePc": 20,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
       "keyword": "노드VPN다운로드",
       "from": "VPN",
       "volume": 30,
       "volumePc": 20,
       "volumeMobile": 10,
+      "adComp": "중간",
+      "adDepth": 1
+    },
+    {
+      "keyword": "노르드VPN",
+      "from": "VPN",
+      "volume": 30,
+      "volumePc": 10,
+      "volumeMobile": 20,
       "adComp": "낮음",
       "adDepth": 1
     },
@@ -1641,7 +1605,7 @@
       "adDepth": 1
     },
     {
-      "keyword": "무료VPN한국",
+      "keyword": "태국VPN",
       "from": "VPN",
       "volume": 30,
       "volumePc": 10,
@@ -1656,7 +1620,7 @@
       "volumePc": 20,
       "volumeMobile": 10,
       "adComp": "높음",
-      "adDepth": 8
+      "adDepth": 9
     },
     {
       "keyword": "VPN해지",
@@ -1664,8 +1628,8 @@
       "volume": 30,
       "volumePc": 10,
       "volumeMobile": 20,
-      "adComp": "높음",
-      "adDepth": 4
+      "adComp": "중간",
+      "adDepth": 3
     },
     {
       "keyword": "VPN안됨",
@@ -1675,6 +1639,15 @@
       "volumeMobile": 20,
       "adComp": "높음",
       "adDepth": 4
+    },
+    {
+      "keyword": "개인정보보호시스템",
+      "from": "오픈VPN",
+      "volume": 30,
+      "volumePc": 20,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 8
     },
     {
       "keyword": "추천VPN",
@@ -1687,15 +1660,6 @@
     },
     {
       "keyword": "개인VPN",
-      "from": "VPN",
-      "volume": 20,
-      "volumePc": 10,
-      "volumeMobile": 10,
-      "adComp": "높음",
-      "adDepth": 8
-    },
-    {
-      "keyword": "VPN업체",
       "from": "VPN",
       "volume": 20,
       "volumePc": 10,
@@ -1737,7 +1701,7 @@
       "volumePc": 10,
       "volumeMobile": 10,
       "adComp": "중간",
-      "adDepth": 3
+      "adDepth": 2
     },
     {
       "keyword": "고정VPN",
@@ -1746,7 +1710,7 @@
       "volumePc": 10,
       "volumeMobile": 10,
       "adComp": "높음",
-      "adDepth": 10
+      "adDepth": 9
     },
     {
       "keyword": "리눅스VPN",
@@ -1763,8 +1727,8 @@
       "volume": 20,
       "volumePc": 10,
       "volumeMobile": 10,
-      "adComp": "높음",
-      "adDepth": 4
+      "adComp": "낮음",
+      "adDepth": 0
     },
     {
       "keyword": "L2TPVPN",
@@ -1799,8 +1763,8 @@
       "volume": 20,
       "volumePc": 10,
       "volumeMobile": 10,
-      "adComp": "높음",
-      "adDepth": 8
+      "adComp": "낮음",
+      "adDepth": 0
     },
     {
       "keyword": "속도빠른VPN",
@@ -1817,8 +1781,8 @@
       "volume": 20,
       "volumePc": 10,
       "volumeMobile": 10,
-      "adComp": "높음",
-      "adDepth": 4
+      "adComp": "낮음",
+      "adDepth": 0
     },
     {
       "keyword": "엘리트VPN",
@@ -1826,8 +1790,8 @@
       "volume": 20,
       "volumePc": 10,
       "volumeMobile": 10,
-      "adComp": "중간",
-      "adDepth": 3
+      "adComp": "높음",
+      "adDepth": 4
     },
     {
       "keyword": "빠른VPN",
@@ -1890,7 +1854,7 @@
       "volumePc": 10,
       "volumeMobile": 10,
       "adComp": "중간",
-      "adDepth": 6
+      "adDepth": 5
     },
     {
       "keyword": "소프트웨어VPN",
@@ -1934,8 +1898,8 @@
       "volume": 20,
       "volumePc": 10,
       "volumeMobile": 10,
-      "adComp": "낮음",
-      "adDepth": 0
+      "adComp": "높음",
+      "adDepth": 8
     },
     {
       "keyword": "이집트VPN",
@@ -1979,8 +1943,8 @@
       "volume": 20,
       "volumePc": 10,
       "volumeMobile": 10,
-      "adComp": "높음",
-      "adDepth": 8
+      "adComp": "낮음",
+      "adDepth": 0
     },
     {
       "keyword": "장비형VPN",
@@ -1988,8 +1952,8 @@
       "volume": 20,
       "volumePc": 10,
       "volumeMobile": 10,
-      "adComp": "높음",
-      "adDepth": 8
+      "adComp": "낮음",
+      "adDepth": 0
     },
     {
       "keyword": "앱플레이어VPN",
@@ -2024,8 +1988,8 @@
       "volume": 20,
       "volumePc": 10,
       "volumeMobile": 10,
-      "adComp": "중간",
-      "adDepth": 7
+      "adComp": "낮음",
+      "adDepth": 0
     },
     {
       "keyword": "VPN주소",
@@ -2078,8 +2042,17 @@
       "volume": 20,
       "volumePc": 10,
       "volumeMobile": 10,
-      "adComp": "낮음",
-      "adDepth": 0
+      "adComp": "중간",
+      "adDepth": 3
+    },
+    {
+      "keyword": "공유기VPN",
+      "from": "VPN",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "중간",
+      "adDepth": 7
     },
     {
       "keyword": "슈프림VPN",
@@ -2124,7 +2097,7 @@
       "volumePc": 10,
       "volumeMobile": 10,
       "adComp": "중간",
-      "adDepth": 4
+      "adDepth": 5
     },
     {
       "keyword": "유료VPN가격",
@@ -2244,6 +2217,15 @@
       "adDepth": 0
     },
     {
+      "keyword": "365VPN",
+      "from": "VPN",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "중간",
+      "adDepth": 3
+    },
+    {
       "keyword": "아이피VPN",
       "from": "VPN",
       "volume": 20,
@@ -2322,10 +2304,19 @@
       "volumePc": 10,
       "volumeMobile": 10,
       "adComp": "중간",
-      "adDepth": 1
+      "adDepth": 3
     },
     {
       "keyword": "VPNIP변경",
+      "from": "VPN",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 8
+    },
+    {
+      "keyword": "게임VPN추천",
       "from": "VPN",
       "volume": 20,
       "volumePc": 10,
@@ -2358,7 +2349,7 @@
       "volumePc": 10,
       "volumeMobile": 10,
       "adComp": "중간",
-      "adDepth": 4
+      "adDepth": 6
     },
     {
       "keyword": "베트남무료VPN",
@@ -2366,8 +2357,8 @@
       "volume": 20,
       "volumePc": 10,
       "volumeMobile": 10,
-      "adComp": "중간",
-      "adDepth": 6
+      "adComp": "높음",
+      "adDepth": 4
     },
     {
       "keyword": "VPN베트남",
@@ -2375,8 +2366,8 @@
       "volume": 20,
       "volumePc": 10,
       "volumeMobile": 10,
-      "adComp": "중간",
-      "adDepth": 7
+      "adComp": "높음",
+      "adDepth": 8
     },
     {
       "keyword": "리니지MVPN",
@@ -2397,13 +2388,22 @@
       "adDepth": 0
     },
     {
+      "keyword": "KTVPN",
+      "from": "VPN",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "중간",
+      "adDepth": 8
+    },
+    {
       "keyword": "VPN아르헨티나",
       "from": "VPN",
       "volume": 20,
       "volumePc": 10,
       "volumeMobile": 10,
-      "adComp": "낮음",
-      "adDepth": 1
+      "adComp": "중간",
+      "adDepth": 2
     },
     {
       "keyword": "게임전용VPN",
@@ -2420,8 +2420,8 @@
       "volume": 20,
       "volumePc": 10,
       "volumeMobile": 10,
-      "adComp": "높음",
-      "adDepth": 3
+      "adComp": "중간",
+      "adDepth": 2
     },
     {
       "keyword": "해외게임VPN",
@@ -2501,8 +2501,8 @@
       "volume": 20,
       "volumePc": 10,
       "volumeMobile": 10,
-      "adComp": "낮음",
-      "adDepth": 0
+      "adComp": "높음",
+      "adDepth": 8
     },
     {
       "keyword": "유럽VPN",
@@ -2511,7 +2511,7 @@
       "volumePc": 10,
       "volumeMobile": 10,
       "adComp": "중간",
-      "adDepth": 4
+      "adDepth": 3
     },
     {
       "keyword": "미국에서한국VPN",
@@ -2519,8 +2519,8 @@
       "volume": 20,
       "volumePc": 10,
       "volumeMobile": 10,
-      "adComp": "중간",
-      "adDepth": 3
+      "adComp": "높음",
+      "adDepth": 4
     },
     {
       "keyword": "브라질VPN",
@@ -2573,8 +2573,8 @@
       "volume": 20,
       "volumePc": 10,
       "volumeMobile": 10,
-      "adComp": "낮음",
-      "adDepth": 1
+      "adComp": "중간",
+      "adDepth": 3
     },
     {
       "keyword": "하나VPN",
@@ -2587,15 +2587,6 @@
     },
     {
       "keyword": "NORDVPN한국",
-      "from": "VPN",
-      "volume": 20,
-      "volumePc": 10,
-      "volumeMobile": 10,
-      "adComp": "낮음",
-      "adDepth": 1
-    },
-    {
-      "keyword": "노르드VPN",
       "from": "VPN",
       "volume": 20,
       "volumePc": 10,
@@ -2672,8 +2663,8 @@
       "volume": 20,
       "volumePc": 10,
       "volumeMobile": 10,
-      "adComp": "낮음",
-      "adDepth": 0
+      "adComp": "높음",
+      "adDepth": 8
     },
     {
       "keyword": "VPN가입",
@@ -2699,8 +2690,8 @@
       "volume": 20,
       "volumePc": 10,
       "volumeMobile": 10,
-      "adComp": "높음",
-      "adDepth": 4
+      "adComp": "중간",
+      "adDepth": 5
     },
     {
       "keyword": "컴퓨터용VPN",
@@ -2735,8 +2726,8 @@
       "volume": 20,
       "volumePc": 10,
       "volumeMobile": 10,
-      "adComp": "중간",
-      "adDepth": 2
+      "adComp": "낮음",
+      "adDepth": 1
     },
     {
       "keyword": "VPNAUCTION",
@@ -2763,7 +2754,16 @@
       "volumePc": 10,
       "volumeMobile": 10,
       "adComp": "중간",
-      "adDepth": 2
+      "adDepth": 3
+    },
+    {
+      "keyword": "무료VPN한국",
+      "from": "VPN",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 8
     },
     {
       "keyword": "외국VPN",
@@ -2771,8 +2771,8 @@
       "volume": 20,
       "volumePc": 10,
       "volumeMobile": 10,
-      "adComp": "낮음",
-      "adDepth": 0
+      "adComp": "높음",
+      "adDepth": 4
     },
     {
       "keyword": "개인정보보호전문가",
@@ -2799,7 +2799,7 @@
       "volumePc": 10,
       "volumeMobile": 10,
       "adComp": "중간",
-      "adDepth": 4
+      "adDepth": 3
     },
     {
       "keyword": "서든어택VPN",
@@ -2816,8 +2816,8 @@
       "volume": 20,
       "volumePc": 10,
       "volumeMobile": 10,
-      "adComp": "높음",
-      "adDepth": 4
+      "adComp": "낮음",
+      "adDepth": 0
     },
     {
       "keyword": "핸드폰VPN추천",
@@ -2852,8 +2852,8 @@
       "volume": 20,
       "volumePc": 10,
       "volumeMobile": 10,
-      "adComp": "낮음",
-      "adDepth": 0
+      "adComp": "높음",
+      "adDepth": 4
     },
     {
       "keyword": "게임VPN",
@@ -2897,8 +2897,8 @@
       "volume": 20,
       "volumePc": 10,
       "volumeMobile": 10,
-      "adComp": "높음",
-      "adDepth": 4
+      "adComp": "낮음",
+      "adDepth": 0
     },
     {
       "keyword": "VPN연결오류",
@@ -2915,8 +2915,8 @@
       "volume": 20,
       "volumePc": 10,
       "volumeMobile": 10,
-      "adComp": "높음",
-      "adDepth": 4
+      "adComp": "낮음",
+      "adDepth": 0
     },
     {
       "keyword": "VPN느림",
@@ -2924,8 +2924,8 @@
       "volume": 20,
       "volumePc": 10,
       "volumeMobile": 10,
-      "adComp": "낮음",
-      "adDepth": 0
+      "adComp": "중간",
+      "adDepth": 3
     },
     {
       "keyword": "노로그",
@@ -2934,7 +2934,7 @@
       "volumePc": 10,
       "volumeMobile": 10,
       "adComp": "낮음",
-      "adDepth": 0
+      "adDepth": 1
     },
     {
       "keyword": "온라인추적",
