@@ -1,7 +1,7 @@
 {
   "site": "vpn",
   "domain": "vpn.adbles.com",
-  "checkedAt": "2026-11-13T23:50:27.250Z",
+  "checkedAt": "2026-12-27T22:38:17.367Z",
   "engine": "naver",
   "results": [
     {
@@ -58,11 +58,7 @@
     },
     {
       "keyword": "넷플릭스VPN",
-      "hit": true,
-      "rank": null,
-      "block": "본문언급(링크아님)",
-      "title": null,
-      "urls": []
+      "hit": false
     },
     {
       "keyword": "디즈니플러스VPN",
