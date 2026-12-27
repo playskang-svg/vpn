@@ -3,21 +3,91 @@
   "label": "VPN",
   "domain": "vpn.adbles.com",
   "repo": "playskang-svg/vpn",
-  "scannedAt": "2026-12-26T02:05:41.321Z",
+  "scannedAt": "2026-12-27T01:28:17.923Z",
   "pagesCrawled": 200,
-  "sitemapUrls": 306,
-  "externalChecked": 461,
+  "sitemapUrls": 314,
+  "externalChecked": 476,
   "summary": {
-    "high": 35,
-    "medium": 9,
-    "low": 13
+    "high": 33,
+    "medium": 14,
+    "low": 14
   },
-  "occurrences": 57,
+  "occurrences": 61,
   "findings": [
     {
       "severity": "high",
       "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/iphone-vpn-on-off-guide",
+      "page": "https://vpn.adbles.com/cdn-cgi/l/email-protection",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/vpn-turn-off-disconnect-guide",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/youtube-tv-korea-guide",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/surfshark-one-vs-starter",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/surfshark-refund-guide",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/surfshark-tv-setup-guide",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/surfshark-korea-server-guide",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/vpn-ip-location-not-changed-fix",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/windows-hotspot-vpn-share-console",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/nintendo-switch-vpn-guide",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/vpn-mobile-data-5g-disconnect-fix",
       "status": 404,
       "note": "내부 링크 대상이 404다"
     },
@@ -52,27 +122,6 @@
     {
       "severity": "high",
       "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/surfshark-one-vs-starter",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/surfshark-korea-server-guide",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/surfshark-refund-guide",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
       "page": "https://vpn.adbles.com/info/opera-free-vpn-guide",
       "status": 404,
       "note": "내부 링크 대상이 404다"
@@ -80,28 +129,7 @@
     {
       "severity": "high",
       "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/vpn-google-wrong-country-language-fix",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/vpn-turn-off-disconnect-guide",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
       "page": "https://vpn.adbles.com/info/vpn-stuck-connecting-fix",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/surfshark-tv-setup-guide",
       "status": 404,
       "note": "내부 링크 대상이 404다"
     },
@@ -116,13 +144,6 @@
       "severity": "high",
       "kind": "dead-internal-link",
       "page": "https://vpn.adbles.com/info/tver-korea-guide",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/cdn-cgi/l/email-protection",
       "status": 404,
       "note": "내부 링크 대상이 404다"
     },
@@ -178,20 +199,6 @@
     {
       "severity": "high",
       "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/surfshark-free-trial-guide",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/naver-overseas-login-block-guide",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
       "page": "https://vpn.adbles.com/info/tving-abroad-watch-guide",
       "status": 404,
       "note": "내부 링크 대상이 404다"
@@ -239,27 +246,6 @@
       "note": "내부 링크 대상이 404다"
     },
     {
-      "severity": "high",
-      "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/vpn-hotspot-tethering-not-shared",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/vpn-mobile-data-5g-disconnect-fix",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/windows-hotspot-vpn-share-console",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
       "severity": "medium",
       "kind": "http-to-https",
       "page": "https://vpn.adbles.com/info/argentina-vpn-guide",
@@ -267,6 +253,56 @@
       "text": "ENACOM 차단 목록 2026",
       "nav": false,
       "note": "http 링크. https로 올려야 한다"
+    },
+    {
+      "severity": "medium",
+      "kind": "dead-external-link",
+      "page": "https://vpn.adbles.com/info/peacock-korea-guide",
+      "href": "https://www.peacocktv.com/help/article/where-is-peacock-available",
+      "status": 404,
+      "refs": 1,
+      "text": "Peacock 도움말: Where is Peacock available",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
+    },
+    {
+      "severity": "medium",
+      "kind": "dead-external-link",
+      "page": "https://vpn.adbles.com/info/peacock-korea-guide",
+      "href": "https://peacocktv.com/apps/supported-devices",
+      "status": 404,
+      "refs": 1,
+      "text": "Peacock 지원 기기 안내",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
+    },
+    {
+      "severity": "medium",
+      "kind": "dead-external-link",
+      "page": "https://vpn.adbles.com/info/vpn-google-wrong-country-language-fix",
+      "href": "https://support.google.com/websearch/answer/873",
+      "status": 404,
+      "refs": 1,
+      "text": "Google 검색 고객센터: 다른 국가 결과 보기",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
+    },
+    {
+      "severity": "medium",
+      "kind": "dead-external-link",
+      "page": "https://vpn.adbles.com/info/vpn-google-wrong-country-language-fix",
+      "href": "https://support.google.com/websearch/answer/13511324",
+      "status": 404,
+      "refs": 1,
+      "text": "Google 검색 고객센터: 결과 언어가 정해지는 방식",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
+    },
+    {
+      "severity": "medium",
+      "kind": "dead-external-link",
+      "page": "https://vpn.adbles.com/info/vpn-google-wrong-country-language-fix",
+      "href": "https://support.google.com/websearch/answer/179386",
+      "status": 404,
+      "refs": 1,
+      "text": "Google 검색 고객센터: 검색 위치 관리",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
     },
     {
       "severity": "medium",
@@ -403,6 +439,15 @@
       "page": "https://vpn.adbles.com/info/nordvpn-threat-protection-pro-guide",
       "title": "노드VPN 위협 방지 프로, 지금은 &#39;차세대 안티바이러스&#39;: 이름 바뀐 기능 정리 | VPN Good Choice",
       "length": 71
+    },
+    {
+      "severity": "low",
+      "kind": "external-unreachable",
+      "page": "https://vpn.adbles.com/info/iphone-vpn-on-off-guide",
+      "href": "https://support.apple.com/guide/platform-support/set-up-a-vpn-for-iphone-and-ipad-sup7e57396ba/web",
+      "status": 429,
+      "error": null,
+      "note": "429 — 일시적일 수 있어 다음 회차에 다시 본다"
     },
     {
       "severity": "low",
