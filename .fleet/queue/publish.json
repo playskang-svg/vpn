@@ -5,8 +5,8 @@
   "repo": "playskang-svg/vpn",
   "type": "publish",
   "createdAt": "2026-12-20T21:56:25.463Z",
-  "updatedAt": "2026-12-27T22:40:12.732Z",
-  "createdBy": "actions/52182246518",
+  "updatedAt": "2026-12-29T02:06:48.517Z",
+  "createdBy": "actions/52430040612",
   "titles": [
     {
       "keyword": "NORDVPN환불",
@@ -792,6 +792,26 @@
     },
     {
       "collected_at": "2026-12-27T22:40:12.694Z",
+      "site": "vpn",
+      "domain": "vpn.adbles.com",
+      "keyword": "NORDVPN환불",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "한국인터넷진흥원 (KISA 보호나라)",
+          "url": "https://www.boho.or.kr"
+        },
+        {
+          "name": "방송통신심의위원회",
+          "url": "https://www.kocsc.or.kr"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-29T02:06:48.481Z",
       "site": "vpn",
       "domain": "vpn.adbles.com",
       "keyword": "NORDVPN환불",
