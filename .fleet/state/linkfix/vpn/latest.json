@@ -3,16 +3,16 @@
   "label": "VPN",
   "domain": "vpn.adbles.com",
   "repo": "playskang-svg/vpn",
-  "scannedAt": "2026-12-29T04:30:44.840Z",
+  "scannedAt": "2026-12-30T02:45:53.307Z",
   "pagesCrawled": 200,
-  "sitemapUrls": 330,
-  "externalChecked": 494,
+  "sitemapUrls": 338,
+  "externalChecked": 496,
   "summary": {
-    "high": 23,
-    "medium": 13,
-    "low": 17
+    "high": 18,
+    "medium": 12,
+    "low": 16
   },
-  "occurrences": 53,
+  "occurrences": 46,
   "findings": [
     {
       "severity": "high",
@@ -24,7 +24,7 @@
     {
       "severity": "high",
       "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/opera-free-vpn-guide",
+      "page": "https://vpn.adbles.com/info/windows-hotspot-vpn-share-console",
       "status": 404,
       "note": "내부 링크 대상이 404다"
     },
@@ -38,7 +38,14 @@
     {
       "severity": "high",
       "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/us-ott-korea-availability-checklist",
+      "page": "https://vpn.adbles.com/info/steam-deck-vpn-setup-guide",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/windows-vpn-error-809-691-fix",
       "status": 404,
       "note": "내부 링크 대상이 404다"
     },
@@ -52,7 +59,14 @@
     {
       "severity": "high",
       "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/steam-deck-vpn-setup-guide",
+      "page": "https://vpn.adbles.com/info/opera-free-vpn-guide",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/us-ott-korea-availability-checklist",
       "status": 404,
       "note": "내부 링크 대상이 404다"
     },
@@ -101,41 +115,6 @@
     {
       "severity": "high",
       "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/surfshark-refund-guide",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/windows-hotspot-vpn-share-console",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/nintendo-switch-vpn-guide",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/ridi-abroad-guide",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/ufc-fight-pass-korea-guide",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
       "page": "https://vpn.adbles.com/info/surfshark-browser-extension-guide",
       "status": 404,
       "note": "내부 링크 대상이 404다"
@@ -144,20 +123,6 @@
       "severity": "high",
       "kind": "dead-internal-link",
       "page": "https://vpn.adbles.com/info/sbs-abroad-watch-guide",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/tver-korea-guide",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/windows-vpn-error-809-691-fix",
       "status": 404,
       "note": "내부 링크 대상이 404다"
     },
@@ -277,16 +242,6 @@
     {
       "severity": "medium",
       "kind": "dead-external-link",
-      "page": "https://vpn.adbles.com/info/vpn-certain-app-not-working-fix",
-      "href": "https://support.nordvpn.com/hc/en-us/articles/19618692366865-What-is-Split-Tunneling-and-how-to-use-it-with-NordVPN",
-      "status": 404,
-      "refs": 1,
-      "text": "NordVPN 고객지원: 분할 터널링 사용법",
-      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
-    },
-    {
-      "severity": "medium",
-      "kind": "dead-external-link",
       "page": "https://vpn.adbles.com/info/korean-sites-overseas-ip-block-guide",
       "href": "https://notice.naver.com/notices/CHZZK/16137",
       "status": 404,
@@ -363,6 +318,15 @@
     {
       "severity": "low",
       "kind": "external-unreachable",
+      "page": "https://vpn.adbles.com/info/mac-vpn-settings-guide",
+      "href": "https://support.apple.com/guide/mac-help/set-up-a-vpn-connection-on-mac-mchlp2963/mac",
+      "status": 429,
+      "error": null,
+      "note": "429 — 일시적일 수 있어 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "external-unreachable",
       "page": "https://vpn.adbles.com/info/saudi-arabia-vpn-guide",
       "href": "https://www.cst.gov.sa/en/media-center/news/In-Response-to-User-Needs-and-in-Line-with-Global-Trends-CITC-Announces-the-Launch-of-Internet-Commu",
       "status": 0,
@@ -377,15 +341,6 @@
       "status": 429,
       "error": null,
       "note": "429 — 일시적일 수 있어 다음 회차에 다시 본다"
-    },
-    {
-      "severity": "low",
-      "kind": "external-unreachable",
-      "page": "https://vpn.adbles.com/info/mbc-abroad-watch-guide",
-      "href": "https://withmbc.imbc.com/center/opinion/best10/index.html",
-      "status": 0,
-      "error": "fetch failed",
-      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
     },
     {
       "severity": "low",
@@ -431,15 +386,6 @@
       "status": 0,
       "error": "fetch failed",
       "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
-    },
-    {
-      "severity": "low",
-      "kind": "external-unreachable",
-      "page": "https://vpn.adbles.com/info/computer-vpn-pc-setup-3-ways",
-      "href": "https://support.apple.com/ko-kr/guide/mac-help/mchlp2963/mac",
-      "status": 429,
-      "error": null,
-      "note": "429 — 일시적일 수 있어 다음 회차에 다시 본다"
     }
   ],
   "detail": {},
