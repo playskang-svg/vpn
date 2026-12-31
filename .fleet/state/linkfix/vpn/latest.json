@@ -3,77 +3,21 @@
   "label": "VPN",
   "domain": "vpn.adbles.com",
   "repo": "playskang-svg/vpn",
-  "scannedAt": "2026-12-30T02:45:53.307Z",
+  "scannedAt": "2026-12-31T02:28:31.479Z",
   "pagesCrawled": 200,
-  "sitemapUrls": 338,
+  "sitemapUrls": 346,
   "externalChecked": 496,
   "summary": {
-    "high": 18,
-    "medium": 12,
-    "low": 16
+    "high": 11,
+    "medium": 13,
+    "low": 19
   },
-  "occurrences": 46,
+  "occurrences": 43,
   "findings": [
     {
       "severity": "high",
       "kind": "dead-internal-link",
       "page": "https://vpn.adbles.com/cdn-cgi/l/email-protection",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/windows-hotspot-vpn-share-console",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/tving-abroad-watch-guide",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/steam-deck-vpn-setup-guide",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/windows-vpn-error-809-691-fix",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/vpn-stuck-connecting-fix",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/opera-free-vpn-guide",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/us-ott-korea-availability-checklist",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/vpn-printer-lan-device-not-found-fix",
       "status": 404,
       "note": "내부 링크 대상이 404다"
     },
@@ -101,14 +45,42 @@
     {
       "severity": "high",
       "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/vpn-turn-off-disconnect-guide",
+      "page": "https://vpn.adbles.com/info/youtube-tv-korea-guide",
       "status": 404,
       "note": "내부 링크 대상이 404다"
     },
     {
       "severity": "high",
       "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/youtube-tv-korea-guide",
+      "page": "https://vpn.adbles.com/info/windows-hotspot-vpn-share-console",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/steam-deck-vpn-setup-guide",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/windows-vpn-error-809-691-fix",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/vpn-stuck-connecting-fix",
+      "status": 404,
+      "note": "내부 링크 대상이 404다"
+    },
+    {
+      "severity": "high",
+      "kind": "dead-internal-link",
+      "page": "https://vpn.adbles.com/info/vpn-turn-off-disconnect-guide",
       "status": 404,
       "note": "내부 링크 대상이 404다"
     },
@@ -120,25 +92,13 @@
       "note": "내부 링크 대상이 404다"
     },
     {
-      "severity": "high",
-      "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/sbs-abroad-watch-guide",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/uk-vpn-guide",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/surfshark-unlimited-devices-guide",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
+      "severity": "medium",
+      "kind": "http-to-https",
+      "page": "https://vpn.adbles.com/info/opera-free-vpn-guide",
+      "href": "http://www.opera.com/computer/features/free-vpn",
+      "text": "Opera 무료 VPN 공식 페이지",
+      "nav": false,
+      "note": "http 링크. https로 올려야 한다"
     },
     {
       "severity": "medium",
@@ -262,6 +222,13 @@
     {
       "severity": "low",
       "kind": "title-too-long",
+      "page": "https://vpn.adbles.com/info/vpn-printer-lan-device-not-found-fix",
+      "title": "VPN 켜면 프린터·NAS·TV가 안 보일 때: &#39;LAN에서 보이지 않기&#39; 끄는 법 | VPN Good Choice",
+      "length": 72
+    },
+    {
+      "severity": "low",
+      "kind": "title-too-long",
       "page": "https://vpn.adbles.com/info/new-zealand-vpn-guide",
       "title": "뉴질랜드 VPN 필요할까? 여행·워홀 전 알아둘 차단 필터와 &#39;보기만 해도&#39; 처벌되는 콘텐츠 | VPN Good Choice",
       "length": 77
@@ -319,7 +286,7 @@
       "severity": "low",
       "kind": "external-unreachable",
       "page": "https://vpn.adbles.com/info/mac-vpn-settings-guide",
-      "href": "https://support.apple.com/guide/mac-help/set-up-a-vpn-connection-on-mac-mchlp2963/mac",
+      "href": "https://support.apple.com/guide/mac-help/change-vpn-settings-on-mac-mchlp1579/mac",
       "status": 429,
       "error": null,
       "note": "429 — 일시적일 수 있어 다음 회차에 다시 본다"
@@ -341,6 +308,15 @@
       "status": 429,
       "error": null,
       "note": "429 — 일시적일 수 있어 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "external-unreachable",
+      "page": "https://vpn.adbles.com/info/galaxy-vpn-settings-guide",
+      "href": "https://www.samsung.com/us/support/answer/ANS10002546",
+      "status": 503,
+      "error": null,
+      "note": "503 — 일시적일 수 있어 다음 회차에 다시 본다"
     },
     {
       "severity": "low",
@@ -368,6 +344,15 @@
       "status": 0,
       "error": "The operation was aborted due to timeout",
       "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "external-unreachable",
+      "page": "https://vpn.adbles.com/info/galaxy-secure-wifi-guide",
+      "href": "https://www.samsung.com/us/support/answer/ANS10003645",
+      "status": 503,
+      "error": null,
+      "note": "503 — 일시적일 수 있어 다음 회차에 다시 본다"
     },
     {
       "severity": "low",
