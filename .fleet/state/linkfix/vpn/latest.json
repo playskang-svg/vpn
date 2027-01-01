@@ -3,16 +3,16 @@
   "label": "VPN",
   "domain": "vpn.adbles.com",
   "repo": "playskang-svg/vpn",
-  "scannedAt": "2026-12-31T02:28:31.479Z",
+  "scannedAt": "2027-01-01T02:46:06.789Z",
   "pagesCrawled": 200,
-  "sitemapUrls": 346,
-  "externalChecked": 496,
+  "sitemapUrls": 354,
+  "externalChecked": 490,
   "summary": {
-    "high": 11,
-    "medium": 13,
-    "low": 19
+    "high": 6,
+    "medium": 16,
+    "low": 25
   },
-  "occurrences": 43,
+  "occurrences": 47,
   "findings": [
     {
       "severity": "high",
@@ -45,13 +45,6 @@
     {
       "severity": "high",
       "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/youtube-tv-korea-guide",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
       "page": "https://vpn.adbles.com/info/windows-hotspot-vpn-share-console",
       "status": 404,
       "note": "내부 링크 대상이 404다"
@@ -59,35 +52,7 @@
     {
       "severity": "high",
       "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/steam-deck-vpn-setup-guide",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/windows-vpn-error-809-691-fix",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/vpn-stuck-connecting-fix",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
       "page": "https://vpn.adbles.com/info/vpn-turn-off-disconnect-guide",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/surfshark-browser-extension-guide",
       "status": 404,
       "note": "내부 링크 대상이 404다"
     },
@@ -108,6 +73,36 @@
       "text": "ENACOM 차단 목록 2026",
       "nav": false,
       "note": "http 링크. https로 올려야 한다"
+    },
+    {
+      "severity": "medium",
+      "kind": "dead-external-link",
+      "page": "https://vpn.adbles.com/info/vpn-app-store-refund-exclusion-guide",
+      "href": "https://support.google.com/googleplay/answer/15574897",
+      "status": 404,
+      "refs": 1,
+      "text": "Google Play: 환불 요청",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
+    },
+    {
+      "severity": "medium",
+      "kind": "dead-external-link",
+      "page": "https://vpn.adbles.com/info/vpn-app-store-refund-exclusion-guide",
+      "href": "https://support.google.com/googleplay/answer/15574908",
+      "status": 404,
+      "refs": 1,
+      "text": "Google Play: 앱·인앱 구매 환불 정책(48시간)",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
+    },
+    {
+      "severity": "medium",
+      "kind": "dead-external-link",
+      "page": "https://vpn.adbles.com/info/youtube-tv-korea-guide",
+      "href": "https://support.google.com/youtubetv/answer/7370552",
+      "status": 404,
+      "refs": 1,
+      "text": "YouTube TV 고객센터: 제공 지역",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
     },
     {
       "severity": "medium",
@@ -286,6 +281,15 @@
       "severity": "low",
       "kind": "external-unreachable",
       "page": "https://vpn.adbles.com/info/mac-vpn-settings-guide",
+      "href": "https://support.apple.com/guide/mac-help/set-up-a-vpn-connection-on-mac-mchlp2963/mac",
+      "status": 429,
+      "error": null,
+      "note": "429 — 일시적일 수 있어 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "external-unreachable",
+      "page": "https://vpn.adbles.com/info/mac-vpn-settings-guide",
       "href": "https://support.apple.com/guide/mac-help/change-vpn-settings-on-mac-mchlp1579/mac",
       "status": 429,
       "error": null,
@@ -303,8 +307,26 @@
     {
       "severity": "low",
       "kind": "external-unreachable",
-      "page": "https://vpn.adbles.com/info/iphone-vpn-on-off-guide",
-      "href": "https://support.apple.com/guide/platform-support/set-up-a-vpn-for-iphone-and-ipad-sup7e57396ba/web",
+      "page": "https://vpn.adbles.com/info/saudi-arabia-vpn-guide",
+      "href": "https://0404.go.kr",
+      "status": 0,
+      "error": "fetch failed",
+      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "external-unreachable",
+      "page": "https://vpn.adbles.com/info/russia-vpn-guide",
+      "href": "https://0404.go.kr/ntnSafetyInfo/39/detail",
+      "status": 0,
+      "error": "fetch failed",
+      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "external-unreachable",
+      "page": "https://vpn.adbles.com/info/iphone-vpn-device-management-profile",
+      "href": "https://support.apple.com/en-us/102281",
       "status": 429,
       "error": null,
       "note": "429 — 일시적일 수 있어 다음 회차에 다시 본다"
@@ -312,11 +334,38 @@
     {
       "severity": "low",
       "kind": "external-unreachable",
-      "page": "https://vpn.adbles.com/info/galaxy-vpn-settings-guide",
-      "href": "https://www.samsung.com/us/support/answer/ANS10002546",
-      "status": 503,
-      "error": null,
-      "note": "503 — 일시적일 수 있어 다음 회차에 다시 본다"
+      "page": "https://vpn.adbles.com/info/melon-abroad-guide",
+      "href": "https://faqs2.melon.com/web/faq/content.htm?faqId=QUES20140617000036",
+      "status": 0,
+      "error": "fetch failed",
+      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "external-unreachable",
+      "page": "https://vpn.adbles.com/info/melon-abroad-guide",
+      "href": "https://info.melon.com/terms/web/terms1_2.html?SOURCE&termsType=TYPE02",
+      "status": 0,
+      "error": "fetch failed",
+      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "external-unreachable",
+      "page": "https://vpn.adbles.com/info/qatar-vpn-guide",
+      "href": "https://www.0404.go.kr/bbs/safetyNtc/ATC0000000048676/detail",
+      "status": 0,
+      "error": "fetch failed",
+      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "external-unreachable",
+      "page": "https://vpn.adbles.com/info/mbc-abroad-watch-guide",
+      "href": "https://withmbc.imbc.com/center/opinion/best10/index.html",
+      "status": 0,
+      "error": "fetch failed",
+      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
     },
     {
       "severity": "low",
@@ -348,19 +397,19 @@
     {
       "severity": "low",
       "kind": "external-unreachable",
-      "page": "https://vpn.adbles.com/info/galaxy-secure-wifi-guide",
-      "href": "https://www.samsung.com/us/support/answer/ANS10003645",
-      "status": 503,
-      "error": null,
-      "note": "503 — 일시적일 수 있어 다음 회차에 다시 본다"
-    },
-    {
-      "severity": "low",
-      "kind": "external-unreachable",
       "page": "https://vpn.adbles.com/info/itvx-korea-guide",
       "href": "https://www.itv.com/terms/articles/itvhubonlineterms",
       "status": 0,
       "error": "The operation was aborted due to timeout",
+      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "external-unreachable",
+      "page": "https://vpn.adbles.com/info/france-vpn-guide",
+      "href": "https://www.arcom.fr/presse/larcom-prend-acte-de-la-decision-du-groupe-aylo",
+      "status": 0,
+      "error": "fetch failed",
       "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
     },
     {
