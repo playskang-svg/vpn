@@ -3,14 +3,14 @@
   "label": "VPN",
   "domain": "vpn.adbles.com",
   "repo": "playskang-svg/vpn",
-  "scannedAt": "2026-12-31T02:28:31.479Z",
+  "scannedAt": "2027-01-02T02:42:46.918Z",
   "pagesCrawled": 200,
-  "sitemapUrls": 346,
-  "externalChecked": 496,
+  "sitemapUrls": 362,
+  "externalChecked": 487,
   "summary": {
-    "high": 11,
-    "medium": 13,
-    "low": 19
+    "high": 8,
+    "medium": 17,
+    "low": 18
   },
   "occurrences": 43,
   "findings": [
@@ -24,70 +24,49 @@
     {
       "severity": "high",
       "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/surfshark-windows-pc-install-guide",
+      "page": "https://vpn.adbles.com/info/google-search-other-country-results-guide",
       "status": 404,
       "note": "내부 링크 대상이 404다"
     },
     {
       "severity": "high",
       "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/surfshark-iphone-android-setup-guide",
+      "page": "https://vpn.adbles.com/info/chrome-devtools-geolocation-vpn-test-guide",
       "status": 404,
       "note": "내부 링크 대상이 404다"
     },
     {
       "severity": "high",
       "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/surfshark-tv-setup-guide",
+      "page": "https://vpn.adbles.com/info/pc-vpn-recommendation",
       "status": 404,
       "note": "내부 링크 대상이 404다"
     },
     {
       "severity": "high",
       "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/youtube-tv-korea-guide",
+      "page": "https://vpn.adbles.com/info/split-tunneling-explained-guide",
       "status": 404,
       "note": "내부 링크 대상이 404다"
     },
     {
       "severity": "high",
       "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/windows-hotspot-vpn-share-console",
+      "page": "https://vpn.adbles.com/info/app-store-country-change-guide",
       "status": 404,
       "note": "내부 링크 대상이 404다"
     },
     {
       "severity": "high",
       "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/steam-deck-vpn-setup-guide",
+      "page": "https://vpn.adbles.com/info/free-vpn-app-chinese-ownership-risk",
       "status": 404,
       "note": "내부 링크 대상이 404다"
     },
     {
       "severity": "high",
       "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/windows-vpn-error-809-691-fix",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/vpn-stuck-connecting-fix",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/vpn-turn-off-disconnect-guide",
-      "status": 404,
-      "note": "내부 링크 대상이 404다"
-    },
-    {
-      "severity": "high",
-      "kind": "dead-internal-link",
-      "page": "https://vpn.adbles.com/info/surfshark-browser-extension-guide",
+      "page": "https://vpn.adbles.com/info/google-pixel-vpn-guide",
       "status": 404,
       "note": "내부 링크 대상이 404다"
     },
@@ -108,6 +87,46 @@
       "text": "ENACOM 차단 목록 2026",
       "nav": false,
       "note": "http 링크. https로 올려야 한다"
+    },
+    {
+      "severity": "medium",
+      "kind": "dead-external-link",
+      "page": "https://vpn.adbles.com/info/android-free-vpn-guide",
+      "href": "https://support.google.com/pixelphone/answer/2819573",
+      "status": 404,
+      "refs": 1,
+      "text": "Pixel 도움말: Google VPN",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
+    },
+    {
+      "severity": "medium",
+      "kind": "dead-external-link",
+      "page": "https://vpn.adbles.com/info/vpn-app-store-refund-exclusion-guide",
+      "href": "https://support.google.com/googleplay/answer/15574897",
+      "status": 404,
+      "refs": 1,
+      "text": "Google Play: 환불 요청",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
+    },
+    {
+      "severity": "medium",
+      "kind": "dead-external-link",
+      "page": "https://vpn.adbles.com/info/vpn-app-store-refund-exclusion-guide",
+      "href": "https://support.google.com/googleplay/answer/15574908",
+      "status": 404,
+      "refs": 1,
+      "text": "Google Play: 앱·인앱 구매 환불 정책(48시간)",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
+    },
+    {
+      "severity": "medium",
+      "kind": "dead-external-link",
+      "page": "https://vpn.adbles.com/info/youtube-tv-korea-guide",
+      "href": "https://support.google.com/youtubetv/answer/7370552",
+      "status": 404,
+      "refs": 1,
+      "text": "YouTube TV 고객센터: 제공 지역",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
     },
     {
       "severity": "medium",
@@ -285,7 +304,16 @@
     {
       "severity": "low",
       "kind": "external-unreachable",
-      "page": "https://vpn.adbles.com/info/mac-vpn-settings-guide",
+      "page": "https://vpn.adbles.com/info/vpn-turn-off-disconnect-guide",
+      "href": "https://support.apple.com/guide/platform-support/set-up-a-vpn-for-iphone-and-ipad-sup7e57396ba/web",
+      "status": 429,
+      "error": null,
+      "note": "429 — 일시적일 수 있어 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "external-unreachable",
+      "page": "https://vpn.adbles.com/info/vpn-turn-off-disconnect-guide",
       "href": "https://support.apple.com/guide/mac-help/change-vpn-settings-on-mac-mchlp1579/mac",
       "status": 429,
       "error": null,
@@ -303,20 +331,11 @@
     {
       "severity": "low",
       "kind": "external-unreachable",
-      "page": "https://vpn.adbles.com/info/iphone-vpn-on-off-guide",
-      "href": "https://support.apple.com/guide/platform-support/set-up-a-vpn-for-iphone-and-ipad-sup7e57396ba/web",
-      "status": 429,
-      "error": null,
-      "note": "429 — 일시적일 수 있어 다음 회차에 다시 본다"
-    },
-    {
-      "severity": "low",
-      "kind": "external-unreachable",
-      "page": "https://vpn.adbles.com/info/galaxy-vpn-settings-guide",
-      "href": "https://www.samsung.com/us/support/answer/ANS10002546",
-      "status": 503,
-      "error": null,
-      "note": "503 — 일시적일 수 있어 다음 회차에 다시 본다"
+      "page": "https://vpn.adbles.com/info/mbc-abroad-watch-guide",
+      "href": "https://withmbc.imbc.com/center/opinion/best10/index.html",
+      "status": 0,
+      "error": "fetch failed",
+      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
     },
     {
       "severity": "low",
@@ -344,15 +363,6 @@
       "status": 0,
       "error": "The operation was aborted due to timeout",
       "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
-    },
-    {
-      "severity": "low",
-      "kind": "external-unreachable",
-      "page": "https://vpn.adbles.com/info/galaxy-secure-wifi-guide",
-      "href": "https://www.samsung.com/us/support/answer/ANS10003645",
-      "status": 503,
-      "error": null,
-      "note": "503 — 일시적일 수 있어 다음 회차에 다시 본다"
     },
     {
       "severity": "low",
